@@ -1,12 +1,12 @@
 {
   "lang": "tr",
-  "generated": "2026-11-30T02:26:51.504Z",
-  "total_datasets": 637,
-  "total_records": 612470,
+  "generated": "2026-11-30T02:27:00.638Z",
+  "total_datasets": 638,
+  "total_records": 612724,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "culture",
@@ -191,6 +191,34 @@
         "xlsx": {
           "name": "tr-ibbs2-bolgelerine-gore-tarla-urunleri-uretimi_TR.xlsx",
           "size": 18425
+        }
+      }
+    },
+    {
+      "id": "tr-ibbs2-bolgelerine-gore-zeytinlik-bag-meyve-alanlari",
+      "name": "İBBS-2 bölgelerine göre zeytinlik, bağ ve meyve alanları (2011–2024)",
+      "category": "agriculture",
+      "record_count": 254,
+      "columns": [
+        "bolge_illeri",
+        "ibbs2_kodu",
+        "yil",
+        "zeytinlik_bin_ha",
+        "bag_bin_ha",
+        "turuncgil_bin_ha",
+        "meyve_ve_sert_kabuklu_bin_ha"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_cpshr/default/table",
+      "updated": "2026-11",
+      "size": 62169,
+      "files": {
+        "csv": {
+          "name": "tr-ibbs2-bolgelerine-gore-zeytinlik-bag-meyve-alanlari_TR.csv",
+          "size": 15653
+        },
+        "xlsx": {
+          "name": "tr-ibbs2-bolgelerine-gore-zeytinlik-bag-meyve-alanlari_TR.xlsx",
+          "size": 14870
         }
       }
     },
