@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-01T02:17:42.132Z",
-  "total_datasets": 639,
-  "total_records": 612756,
+  "generated": "2026-12-01T02:17:51.652Z",
+  "total_datasets": 640,
+  "total_records": 613072,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "law",
@@ -12623,6 +12623,30 @@
         "xlsx": {
           "name": "tr-farsca-kokenli-sozcukler_TR.xlsx",
           "size": 25180
+        }
+      }
+    },
+    {
+      "id": "tr-fransizca-kokenli-sozcukler-turkce-karsiliklari",
+      "name": "Fransızca kökenli sözcükler ve Türkçe karşılıkları",
+      "category": "language",
+      "record_count": 316,
+      "columns": [
+        "sozcuk",
+        "turkce_karsiligi",
+        "fransizca_yazimi"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Türkçedeki_yabancı_kökenli_sözcüklerin_Türkçe_karşılıkları",
+      "updated": "2026-12",
+      "size": 41966,
+      "files": {
+        "csv": {
+          "name": "tr-fransizca-kokenli-sozcukler-turkce-karsiliklari_TR.csv",
+          "size": 13936
+        },
+        "xlsx": {
+          "name": "tr-fransizca-kokenli-sozcukler-turkce-karsiliklari_TR.xlsx",
+          "size": 17973
         }
       }
     },
