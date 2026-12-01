@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-01T02:17:51.652Z",
-  "total_datasets": 640,
-  "total_records": 613072,
+  "generated": "2026-12-01T02:18:00.934Z",
+  "total_datasets": 641,
+  "total_records": 613624,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "law",
@@ -12647,6 +12647,31 @@
         "xlsx": {
           "name": "tr-fransizca-kokenli-sozcukler-turkce-karsiliklari_TR.xlsx",
           "size": 17973
+        }
+      }
+    },
+    {
+      "id": "tr-turkce-yunanca-ortak-kelimeler",
+      "name": "Türkçe ve Yunancadaki ortak kelimeler",
+      "category": "language",
+      "record_count": 552,
+      "columns": [
+        "turkce",
+        "yunanca",
+        "ingilizce",
+        "koken_notu"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Türkçe_ve_Yunancadaki_ortak_kelimeler",
+      "updated": "2026-12",
+      "size": 84696,
+      "files": {
+        "csv": {
+          "name": "tr-turkce-yunanca-ortak-kelimeler_TR.csv",
+          "size": 34464
+        },
+        "xlsx": {
+          "name": "tr-turkce-yunanca-ortak-kelimeler_TR.xlsx",
+          "size": 34365
         }
       }
     },
