@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-02T02:30:38.578Z",
-  "total_datasets": 643,
-  "total_records": 613906,
+  "generated": "2026-12-02T02:30:47.892Z",
+  "total_datasets": 644,
+  "total_records": 614006,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "economy",
@@ -528,6 +528,31 @@
         "xlsx": {
           "name": "tr-kutuphaneler_TR.xlsx",
           "size": 54594
+        }
+      }
+    },
+    {
+      "id": "tr-meb-100-turk-edebiyatcisi",
+      "name": "MEB 100 Türk edebiyatçısı",
+      "category": "culture",
+      "record_count": 100,
+      "columns": [
+        "ad",
+        "yasami",
+        "meslekleri",
+        "onemli_eserleri"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/MEB_100_Türk_edebiyatçısı_listesi",
+      "updated": "2026-12",
+      "size": 17860,
+      "files": {
+        "csv": {
+          "name": "tr-meb-100-turk-edebiyatcisi_TR.csv",
+          "size": 7379
+        },
+        "xlsx": {
+          "name": "tr-meb-100-turk-edebiyatcisi_TR.xlsx",
+          "size": 12074
         }
       }
     },
