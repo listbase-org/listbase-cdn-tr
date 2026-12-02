@@ -1,0 +1,401 @@
+{
+  "id": "tr-istanbul-iskeleleri",
+  "name": "İstanbul'daki vapur iskeleleri",
+  "title": "İstanbul'daki vapur iskeleleri",
+  "description": "İstanbul'daki işletmedeki ve kullanım dışı vapur iskeleleri; bulunduğu ilçe, konum (Boğaz, Haliç, Marmara, Adalar) ve yakınındaki önemli yerler.",
+  "category": "transport",
+  "source": "https://tr.wikipedia.org/wiki/İstanbul'daki_iskeleler_listesi",
+  "source_url": "https://tr.wikipedia.org/wiki/İstanbul'daki_iskeleler_listesi",
+  "updated": "2026-12",
+  "record_count": 50,
+  "columns": [
+    {
+      "key": "iskele",
+      "label": "Iskele",
+      "type": "string"
+    },
+    {
+      "key": "ilce",
+      "label": "Ilce",
+      "type": "string"
+    },
+    {
+      "key": "konum",
+      "label": "Konum",
+      "type": "string"
+    },
+    {
+      "key": "durum",
+      "label": "Durum",
+      "type": "string"
+    },
+    {
+      "key": "yakin_yerler",
+      "label": "Yakin Yerler",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "iskele": "Anadoluhisarı",
+      "ilce": "Beykoz",
+      "konum": "Boğaz (Anadolu Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Muhaşşisinan Camii · Anadolu Hisarı · Anadolu Hisarı Mezarlığı"
+    },
+    {
+      "iskele": "Anadolukavağı",
+      "ilce": "Beykoz",
+      "konum": "Boğaz (Anadolu Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Midilli Ali Reis Camii · Mesaet Taylan İlköğretim Okulu · Cevriye Hatun Çeşmesi"
+    },
+    {
+      "iskele": "Arnavutköy",
+      "ilce": "Beşiktaş",
+      "konum": "Boğaz (Avrupa Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Tevfikiye Camii · Arnavutköy Parkı · Arnavutköy Tahsiarhis Rum Kilisesi"
+    },
+    {
+      "iskele": "Aşiyan",
+      "ilce": "Beşiktaş",
+      "konum": "Boğaz (Avrupa Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Aşiyan Mezarlığı"
+    },
+    {
+      "iskele": "Avcılar",
+      "ilce": "Avcılar",
+      "konum": "Marmara Denizi",
+      "durum": "işletmede",
+      "yakin_yerler": ""
+    },
+    {
+      "iskele": "Ayvansaray",
+      "ilce": "Fatih",
+      "konum": "Haliç (Batı Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Vlaherna Meryem Ana Kilisesi · İstanbul Topkapı Üniversitesi Balat Yerleşkesi --- Ayvansaray-Eyüpsultan Metrobüs İstasyonu 'na yaklaşık 1 km. yürüme mesafesi bulunmakta olup, istasyonlar arası aktarma imkânı yoktur."
+    },
+    {
+      "iskele": "Bakırköy",
+      "ilce": "Bakırköy",
+      "konum": "Bakırköy",
+      "durum": "işletmede",
+      "yakin_yerler": "Rauf Orbay Caddesi · Ataköy Marina · Galleria · Kennedy Caddesi"
+    },
+    {
+      "iskele": "Balat",
+      "ilce": "Fatih",
+      "konum": "Haliç (Batı Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Ahrida Sinagogu · Sveti Stefan Kilisesi"
+    },
+    {
+      "iskele": "Barbaros Hayrettin Paşa",
+      "ilce": "Beşiktaş",
+      "konum": "Boğaz (Avrupa Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Beşiktaş Meydanı · Büyük Beşiktaş Çarşısı · Beşiktaş Kültür Merkezi · Bahçeşehir Üniversitesi · Barbaros Bulvarı · Beşiktaş Anadolu Lisesi · Çırağan Palace Kempinski · Sinan Paşa Camii · Beşiktaş İETT Peronları"
+    },
+    {
+      "iskele": "Bebek",
+      "ilce": "Beşiktaş",
+      "konum": "Boğaz (Avrupa Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Bebek Hümayun-u Abad Camii · Bebek Parkı · Mısır'ın İstanbul Başkonsolosluğu (Hıdiva Yalısı) · Fuzuli Anıtı · Mısır'ın İstanbul Başkonsolosluğu"
+    },
+    {
+      "iskele": "Beşiktaş",
+      "ilce": "Beşiktaş",
+      "konum": "Boğaz (Avrupa Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Beşiktaş Meydanı · Büyük Beşiktaş Çarşısı · Beşiktaş Kültür Merkezi · Bahçeşehir Üniversitesi · Barbaros Bulvarı · Beşiktaş Anadolu Lisesi · Çırağan Palace Kempinski · Sinan Paşa Camii · Beşiktaş İETT Peronları"
+    },
+    {
+      "iskele": "Beykoz",
+      "ilce": "Beykoz",
+      "konum": "Boğaz (Anadolu Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Serbostani Mustafa Ağa Camii"
+    },
+    {
+      "iskele": "Beylerbeyi",
+      "ilce": "Üsküdar",
+      "konum": "Boğaz (Anadolu Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Beylerbeyi Camii · Beylerbeyi Sarayı · Beylerbeyi Abdullahağa Camii"
+    },
+    {
+      "iskele": "Bostancı",
+      "ilce": "Kadıköy",
+      "konum": "Boğaz (Anadolu Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Bağdat Caddesi · Bostancı Lunaparkı · Bostancı Sahili"
+    },
+    {
+      "iskele": "Burgazada",
+      "ilce": "Adalar",
+      "konum": "Adalar (Prens Adaları)",
+      "durum": "işletmede",
+      "yakin_yerler": ""
+    },
+    {
+      "iskele": "Büyükada",
+      "ilce": "Adalar",
+      "konum": "Adalar (Prens Adaları)",
+      "durum": "işletmede",
+      "yakin_yerler": ""
+    },
+    {
+      "iskele": "Büyükçekmece",
+      "ilce": "Büyükçekmece",
+      "konum": "Büyükçekmece",
+      "durum": "işletmede",
+      "yakin_yerler": "Mimar Sinan • Büyükçekmece Gölü • Kanuni Sultan Süleyman Köprüsü"
+    },
+    {
+      "iskele": "Büyükdere",
+      "ilce": "Sarıyer",
+      "konum": "Boğaz (Avrupa Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Kara Mehmet Kedhuda Camii · Fuat Paşa Yalısı"
+    },
+    {
+      "iskele": "Çengelköy",
+      "ilce": "Üsküdar",
+      "konum": "Boğaz (Anadolu Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Hamdullah Paşa Cami · Kuleli Askeri Lisesi"
+    },
+    {
+      "iskele": "Çubuklu",
+      "ilce": "Beykoz",
+      "konum": "Boğaz (Anadolu Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Çubuklu Merkez Halil Ağa Camii · Halil Ethem Paşa Yalısı · Çubuklu 29"
+    },
+    {
+      "iskele": "Eminönü",
+      "ilce": "Fatih",
+      "konum": "Boğaz (Avrupa Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Mısır Çarşısı · Galata Köprüsü · Yeni Cami · Eminönü İETT Peronları"
+    },
+    {
+      "iskele": "Emirgan",
+      "ilce": "Sarıyer",
+      "konum": "Boğaz (Avrupa Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Emirgan Hamid-i Evvel Camii · Sakıp Sabancı Müzesi"
+    },
+    {
+      "iskele": "Eyüpsultan",
+      "ilce": "Eyüpsultan",
+      "konum": "Haliç (Batı Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Feshane Kültür Merkezi · Eyüp Sultan Camii · Zal Mahmud Paşa Camii · İBB Eyüpsultan Kütüphanesi"
+    },
+    {
+      "iskele": "Fener",
+      "ilce": "Fatih",
+      "konum": "Haliç (Batı Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Yavuz Sultan Selim Camii · Ayakapı · Aya Yorgi Patrikhane Kilisesi · İstanbul Rum Ortodoks Patrikhanesi · Balat Oyuncak Müzesi"
+    },
+    {
+      "iskele": "Hasköy",
+      "ilce": "Beyoğlu",
+      "konum": "Haliç (Doğu Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Kiremitçi Ahmet Camii · Handan Ağa Kuşkonmaz Camii · Hasköy Parkı · Rahmi M. Koç Müzesi"
+    },
+    {
+      "iskele": "Heybeliada",
+      "ilce": "Adalar",
+      "konum": "Adalar (Prens Adaları)",
+      "durum": "işletmede",
+      "yakin_yerler": ""
+    },
+    {
+      "iskele": "İstinye",
+      "ilce": "Sarıyer",
+      "konum": "Boğaz (Avrupa Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "İstinye Devlet Hastanesi · Emirgân Korusu"
+    },
+    {
+      "iskele": "Kabataş",
+      "ilce": "Beyoğlu",
+      "konum": "Boğaz (Avrupa Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Kabataş Erkek Lisesi · Vodafone Park · Dolmabahçe Sarayı · Kabataş İETT Peronları"
+    },
+    {
+      "iskele": "Kadıköy",
+      "ilce": "Kadıköy",
+      "konum": "Boğaz (Anadolu Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Kadıköy Haldun Taner Sahnesi · Sultan III. Mustafa İskele Camii · Osmanağa Camii · Kadıköy İETT Peronları"
+    },
+    {
+      "iskele": "Kandilli",
+      "ilce": "Üsküdar",
+      "konum": "Boğaz (Anadolu Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Edip Efendi Yalisi · Adile Sultan Sarayı"
+    },
+    {
+      "iskele": "Kanlıca",
+      "ilce": "Beykoz",
+      "konum": "Boğaz (Anadolu Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "İskender Paşa Camii · Hacı Veysi Bey Hayratı · Kanlıca Mezarlığı"
+    },
+    {
+      "iskele": "Karaköy",
+      "ilce": "Beyoğlu",
+      "konum": "Boğaz (Avrupa Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Galata Köprüsü · Galata Kulesi"
+    },
+    {
+      "iskele": "Kasımpaşa",
+      "ilce": "Beyoğlu",
+      "konum": "Haliç (Doğu Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Güzelce Kasımpaşa Camii · Yusuf Ağah Camii · Cezayirli Gazi Hasan Paşa Camii · Kasımpaşa Astsubay Orduevi · Hz. Turabi Baba ve Türbesi"
+    },
+    {
+      "iskele": "Kınalıada",
+      "ilce": "Adalar",
+      "konum": "Adalar (Prens Adaları)",
+      "durum": "işletmede",
+      "yakin_yerler": ""
+    },
+    {
+      "iskele": "Kuruçeşme",
+      "ilce": "Beşiktaş",
+      "konum": "Boğaz (Avrupa Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Tezkereci Osman Efendi Camii · Kuruçeşme Mezarlığı · Kuruçeşme Parkı"
+    },
+    {
+      "iskele": "Kuzguncuk",
+      "ilce": "Üsküdar",
+      "konum": "Boğaz (Anadolu Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Kuzguncuk Camii · Kuzguncuk evleri"
+    },
+    {
+      "iskele": "Küçüksu",
+      "ilce": "Beykoz",
+      "konum": "Boğaz (Anadolu Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Mihrişah Valide Sultan Camii · Küçüksu Kasrı"
+    },
+    {
+      "iskele": "Maltepe",
+      "ilce": "Maltepe",
+      "konum": "Marmara Denizi",
+      "durum": "işletmede",
+      "yakin_yerler": ""
+    },
+    {
+      "iskele": "Moda",
+      "ilce": "Kadıköy",
+      "konum": "Boğaz (Anadolu Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Kütüphane ve kafe olarak da kullanılmakta"
+    },
+    {
+      "iskele": "Ortaköy",
+      "ilce": "Beşiktaş",
+      "konum": "Boğaz (Avrupa Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Ortaköy Camii · Kabataş Erkek Lisesi · Polis Evi Ortaköy Sosyal Tesisleri · Profitis İlias Rum Ortodoks Kilisesi · Esma Sultan Yalısı · Ortaköy Hamamı"
+    },
+    {
+      "iskele": "Paşabahçe",
+      "ilce": "Beykoz",
+      "konum": "Boğaz (Anadolu Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "3. Sultan Mustafa Camii · Paşabahçe Mezarlığı · Beykoz Devlet Hastanesi"
+    },
+    {
+      "iskele": "Poyraz",
+      "ilce": "Beykoz",
+      "konum": "Boğaz (Anadolu Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Poyrazköy Camii · Poyrazköy Kalesi · Poyrazköy Mezarlığı · Poyrazköy Limanı"
+    },
+    {
+      "iskele": "Rumelikavağı",
+      "ilce": "Sarıyer",
+      "konum": "Boğaz (Avrupa Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Rumeli Kavağı Ulu Camii · Rumeli Kavağı Spor Kulübü"
+    },
+    {
+      "iskele": "Sarıyer",
+      "ilce": "Sarıyer",
+      "konum": "Boğaz (Avrupa Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Ali Kethüda Camii"
+    },
+    {
+      "iskele": "Sedefadası",
+      "ilce": "Adalar",
+      "konum": "Adalar (Prens Adaları)",
+      "durum": "işletmede",
+      "yakin_yerler": ""
+    },
+    {
+      "iskele": "Sütlüce",
+      "ilce": "Beyoğlu",
+      "konum": "Haliç (Doğu Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Mihrişah Valide Sultan Camii · Haliç Kongre Merkezi · Sütlüce Mezarlığı · Sütlüce Parkı"
+    },
+    {
+      "iskele": "Üsküdar",
+      "ilce": "Üsküdar",
+      "konum": "Boğaz (Anadolu Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Üsküdar Meydanı · Mihrimah Sultan Camii · Şemsi Ahmet Paşa Camii · Yeni Valide Camii (Valide-i Cedid Camii) · Kız Kulesi · Üsküdar İETT Peronları"
+    },
+    {
+      "iskele": "Yenikapı",
+      "ilce": "Fatih",
+      "konum": "Marmara Denizi",
+      "durum": "işletmede",
+      "yakin_yerler": "Yenikapı Meydanı · Mimar Dr. Kadir Topbaş Gösteri ve Sanat Merkezi · Yenikapı İETT Peronları --- Aksaray Tramvay İstasyonu 'na yaklaşık 750 metre yürüme mesafesi olup, istasyonlar arasında aktarma imkânı yoktur."
+    },
+    {
+      "iskele": "Yeniköy",
+      "ilce": "Sarıyer",
+      "konum": "Boğaz (Avrupa Yakası)",
+      "durum": "işletmede",
+      "yakin_yerler": "Yeniköy Çarşı Merkez Camii · Panayia Rum Kilisesi · Said Halim Paşa Yalısı"
+    },
+    {
+      "iskele": "Haydarpaşa",
+      "ilce": "Kadıköy",
+      "konum": "Boğaz (Anadolu Yakası)",
+      "durum": "kullanım dışı",
+      "yakin_yerler": ""
+    }
+  ],
+  "meta": {
+    "title": "İstanbul'daki vapur iskeleleri - Free Download",
+    "description": "İstanbul'daki işletmedeki ve kullanım dışı vapur iskeleleri; bulunduğu ilçe, konum (Boğaz, Haliç, Marmara, Adalar) ve yakınındaki önemli yerler. Contains 50 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "İstanbul'daki vapur iskeleleri | ListBase",
+    "seo_description": "Download İstanbul'daki vapur iskeleleri — 50 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 50 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tr.wikipedia.org/wiki/İstanbul'daki_iskeleler_listesi"
+    ]
+  }
+}

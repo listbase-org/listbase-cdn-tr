@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-02T02:30:29.186Z",
-  "total_datasets": 642,
-  "total_records": 613856,
+  "generated": "2026-12-02T02:30:38.578Z",
+  "total_datasets": 643,
+  "total_records": 613906,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 48
+      "dataset_count": 49
     },
     {
       "id": "units",
@@ -16931,6 +16931,32 @@
         "xlsx": {
           "name": "tr-isparta-tcdd-istasyonlari_TR.xlsx",
           "size": 6932
+        }
+      }
+    },
+    {
+      "id": "tr-istanbul-iskeleleri",
+      "name": "İstanbul'daki vapur iskeleleri",
+      "category": "transport",
+      "record_count": 50,
+      "columns": [
+        "iskele",
+        "ilce",
+        "konum",
+        "durum",
+        "yakin_yerler"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/İstanbul'daki_iskeleler_listesi",
+      "updated": "2026-12",
+      "size": 13767,
+      "files": {
+        "csv": {
+          "name": "tr-istanbul-iskeleleri_TR.csv",
+          "size": 7139
+        },
+        "xlsx": {
+          "name": "tr-istanbul-iskeleleri_TR.xlsx",
+          "size": 9813
         }
       }
     },
