@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-01T02:18:00.934Z",
-  "total_datasets": 641,
-  "total_records": 613624,
+  "generated": "2026-12-02T02:30:29.186Z",
+  "total_datasets": 642,
+  "total_records": 613856,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "economy",
@@ -454,6 +454,30 @@
         "xlsx": {
           "name": "tr-en-yuksek-binalar_TR.xlsx",
           "size": 9708
+        }
+      }
+    },
+    {
+      "id": "tr-istanbul-camileri",
+      "name": "İstanbul'daki camiler",
+      "category": "culture",
+      "record_count": 232,
+      "columns": [
+        "cami",
+        "ilce",
+        "yapim_yili"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/İstanbul'daki_camiler_listesi",
+      "updated": "2026-12",
+      "size": 25641,
+      "files": {
+        "csv": {
+          "name": "tr-istanbul-camileri_TR.csv",
+          "size": 9698
+        },
+        "xlsx": {
+          "name": "tr-istanbul-camileri_TR.xlsx",
+          "size": 13361
         }
       }
     },
