@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-02T02:30:47.892Z",
-  "total_datasets": 644,
-  "total_records": 614006,
+  "generated": "2026-12-03T02:25:40.431Z",
+  "total_datasets": 645,
+  "total_records": 614098,
   "categories": [
     {
       "id": "agriculture",
@@ -66,7 +66,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "reference",
@@ -13326,6 +13326,57 @@
         "xlsx": {
           "name": "tr-disisleri-bakanlari_TR.xlsx",
           "size": 9433
+        }
+      }
+    },
+    {
+      "id": "tr-genel-secimlerde-illere-gore-milletvekili-sayilari",
+      "name": "Genel seçimlerde illere göre milletvekili sayıları (1920–2023)",
+      "category": "politics",
+      "record_count": 92,
+      "columns": [
+        "plaka",
+        "il",
+        "mv_1920",
+        "mv_1923",
+        "mv_1927",
+        "mv_1931",
+        "mv_1935",
+        "mv_1939",
+        "mv_1943",
+        "mv_1946",
+        "mv_1950",
+        "mv_1954",
+        "mv_1957",
+        "mv_1961",
+        "mv_1965",
+        "mv_1969",
+        "mv_1973",
+        "mv_1977",
+        "mv_1983",
+        "mv_1987",
+        "mv_1991",
+        "mv_1995",
+        "mv_1999",
+        "mv_2002",
+        "mv_2007",
+        "mv_2011",
+        "mv_2015_haziran",
+        "mv_2015_kasim",
+        "mv_2018",
+        "mv_2023"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Türkiye'de_genel_seçimler",
+      "updated": "2026-12",
+      "size": 62888,
+      "files": {
+        "csv": {
+          "name": "tr-genel-secimlerde-illere-gore-milletvekili-sayilari_TR.csv",
+          "size": 11703
+        },
+        "xlsx": {
+          "name": "tr-genel-secimlerde-illere-gore-milletvekili-sayilari_TR.xlsx",
+          "size": 16060
         }
       }
     },
