@@ -1,0 +1,191 @@
+{
+  "id": "tr-genel-secimlerde-secmen-ve-katilim",
+  "name": "Türkiye genel seçimlerinde seçmen sayısı ve katılım oranı (1950–2023)",
+  "title": "Türkiye genel seçimlerinde seçmen sayısı ve katılım oranı (1950–2023)",
+  "description": "Türkiye genel seçimlerinde (1950–2023) kayıtlı seçmen sayısı, kullanılan toplam oy, katılım oranı ve TBMM toplam milletvekili sayısı.",
+  "category": "politics",
+  "source": "https://tr.wikipedia.org/wiki/Türkiye'de_genel_seçimler",
+  "source_url": "https://tr.wikipedia.org/wiki/Türkiye'de_genel_seçimler",
+  "updated": "2026-12",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "secim",
+      "label": "Secim",
+      "type": "number"
+    },
+    {
+      "key": "toplam_milletvekili",
+      "label": "Toplam Milletvekili",
+      "type": "number"
+    },
+    {
+      "key": "kayitli_secmen",
+      "label": "Kayitli Secmen",
+      "type": "number"
+    },
+    {
+      "key": "toplam_oy",
+      "label": "Toplam Oy",
+      "type": "number"
+    },
+    {
+      "key": "katilim_orani_yuzde",
+      "label": "Katilim Orani Yuzde",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "secim": "1950",
+      "toplam_milletvekili": 477,
+      "kayitli_secmen": 8905743,
+      "toplam_oy": 7953085,
+      "katilim_orani_yuzde": 89.3
+    },
+    {
+      "secim": "1954",
+      "toplam_milletvekili": 537,
+      "kayitli_secmen": 10262063,
+      "toplam_oy": 9095617,
+      "katilim_orani_yuzde": 88.6
+    },
+    {
+      "secim": "1957",
+      "toplam_milletvekili": 602,
+      "kayitli_secmen": 12078623,
+      "toplam_oy": 9250949,
+      "katilim_orani_yuzde": 76.6
+    },
+    {
+      "secim": "1961",
+      "toplam_milletvekili": 450,
+      "kayitli_secmen": 12925395,
+      "toplam_oy": 10522716,
+      "katilim_orani_yuzde": 81.4
+    },
+    {
+      "secim": "1965",
+      "toplam_milletvekili": 450,
+      "kayitli_secmen": 13679753,
+      "toplam_oy": 9748678,
+      "katilim_orani_yuzde": 71.3
+    },
+    {
+      "secim": "1969",
+      "toplam_milletvekili": 450,
+      "kayitli_secmen": 14788552,
+      "toplam_oy": 9516035,
+      "katilim_orani_yuzde": 64.3
+    },
+    {
+      "secim": "1973",
+      "toplam_milletvekili": 450,
+      "kayitli_secmen": 16798164,
+      "toplam_oy": 11223843,
+      "katilim_orani_yuzde": 66.8
+    },
+    {
+      "secim": "1977",
+      "toplam_milletvekili": 450,
+      "kayitli_secmen": 21207303,
+      "toplam_oy": 15358210,
+      "katilim_orani_yuzde": 72.4
+    },
+    {
+      "secim": "1983",
+      "toplam_milletvekili": 400,
+      "kayitli_secmen": 19767366,
+      "toplam_oy": 18238362,
+      "katilim_orani_yuzde": 92.3
+    },
+    {
+      "secim": "1987",
+      "toplam_milletvekili": 450,
+      "kayitli_secmen": 26376926,
+      "toplam_oy": 24603541,
+      "katilim_orani_yuzde": 93.3
+    },
+    {
+      "secim": "1991",
+      "toplam_milletvekili": 450,
+      "kayitli_secmen": 29979123,
+      "toplam_oy": 25157089,
+      "katilim_orani_yuzde": 83.9
+    },
+    {
+      "secim": "1995",
+      "toplam_milletvekili": 550,
+      "kayitli_secmen": 34155981,
+      "toplam_oy": 29101469,
+      "katilim_orani_yuzde": 85.2
+    },
+    {
+      "secim": "1999",
+      "toplam_milletvekili": 550,
+      "kayitli_secmen": 37495217,
+      "toplam_oy": 32656070,
+      "katilim_orani_yuzde": 87.1
+    },
+    {
+      "secim": "2002",
+      "toplam_milletvekili": 550,
+      "kayitli_secmen": 41407027,
+      "toplam_oy": 32768161,
+      "katilim_orani_yuzde": 79.1
+    },
+    {
+      "secim": "2007",
+      "toplam_milletvekili": 550,
+      "kayitli_secmen": 42799303,
+      "toplam_oy": 36056293,
+      "katilim_orani_yuzde": 84.2
+    },
+    {
+      "secim": "2011",
+      "toplam_milletvekili": 550,
+      "kayitli_secmen": 52806322,
+      "toplam_oy": 43914948,
+      "katilim_orani_yuzde": 83.2
+    },
+    {
+      "secim": "2015 (Haziran)",
+      "toplam_milletvekili": 550,
+      "kayitli_secmen": 56608817,
+      "toplam_oy": 47507467,
+      "katilim_orani_yuzde": 83.9
+    },
+    {
+      "secim": "2015 (Kasım)",
+      "toplam_milletvekili": 550,
+      "kayitli_secmen": 56949009,
+      "toplam_oy": 48537695,
+      "katilim_orani_yuzde": 85.2
+    },
+    {
+      "secim": "2018",
+      "toplam_milletvekili": 600,
+      "kayitli_secmen": 59367469,
+      "toplam_oy": 51189444,
+      "katilim_orani_yuzde": 86.2
+    },
+    {
+      "secim": "2023",
+      "toplam_milletvekili": 600,
+      "kayitli_secmen": 64145504,
+      "toplam_oy": 55835895,
+      "katilim_orani_yuzde": 87.05
+    }
+  ],
+  "meta": {
+    "title": "Türkiye genel seçimlerinde seçmen sayısı ve katılım oranı (1950–2023) - Free Download",
+    "description": "Türkiye genel seçimlerinde (1950–2023) kayıtlı seçmen sayısı, kullanılan toplam oy, katılım oranı ve TBMM toplam milletvekili sayısı. Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Türkiye genel seçimlerinde seçmen sayısı ve katılım oranı (1950–2023) | ListBase",
+    "seo_description": "Download Türkiye genel seçimlerinde seçmen sayısı ve katılım oranı (1950–2023) — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tr.wikipedia.org/wiki/Türkiye'de_genel_seçimler"
+    ]
+  }
+}

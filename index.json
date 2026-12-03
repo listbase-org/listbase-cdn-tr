@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-03T02:25:40.431Z",
-  "total_datasets": 645,
-  "total_records": 614098,
+  "generated": "2026-12-03T02:25:49.416Z",
+  "total_datasets": 646,
+  "total_records": 614118,
   "categories": [
     {
       "id": "agriculture",
@@ -66,7 +66,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "reference",
@@ -13377,6 +13377,32 @@
         "xlsx": {
           "name": "tr-genel-secimlerde-illere-gore-milletvekili-sayilari_TR.xlsx",
           "size": 16060
+        }
+      }
+    },
+    {
+      "id": "tr-genel-secimlerde-secmen-ve-katilim",
+      "name": "Türkiye genel seçimlerinde seçmen sayısı ve katılım oranı (1950–2023)",
+      "category": "politics",
+      "record_count": 20,
+      "columns": [
+        "secim",
+        "toplam_milletvekili",
+        "kayitli_secmen",
+        "toplam_oy",
+        "katilim_orani_yuzde"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Türkiye'de_genel_seçimler",
+      "updated": "2026-12",
+      "size": 5370,
+      "files": {
+        "csv": {
+          "name": "tr-genel-secimlerde-secmen-ve-katilim_TR.csv",
+          "size": 937
+        },
+        "xlsx": {
+          "name": "tr-genel-secimlerde-secmen-ve-katilim_TR.xlsx",
+          "size": 7554
         }
       }
     },
