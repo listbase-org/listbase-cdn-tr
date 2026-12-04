@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-04T02:24:01.206Z",
-  "total_datasets": 647,
-  "total_records": 614134,
+  "generated": "2026-12-04T02:24:08.982Z",
+  "total_datasets": 648,
+  "total_records": 614180,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "geography",
@@ -6858,6 +6858,29 @@
         "xlsx": {
           "name": "tr-restoran-zincirleri_TR.xlsx",
           "size": 10199
+        }
+      }
+    },
+    {
+      "id": "tr-sanliurfa-mutfagi-yemekleri",
+      "name": "Şanlıurfa mutfağının yemekleri",
+      "category": "food",
+      "record_count": 46,
+      "columns": [
+        "yemek",
+        "kategori"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Şanlıurfa_mutfağı",
+      "updated": "2026-12",
+      "size": 5457,
+      "files": {
+        "csv": {
+          "name": "tr-sanliurfa-mutfagi-yemekleri_TR.csv",
+          "size": 1739
+        },
+        "xlsx": {
+          "name": "tr-sanliurfa-mutfagi-yemekleri_TR.xlsx",
+          "size": 7704
         }
       }
     },
