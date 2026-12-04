@@ -1,0 +1,184 @@
+{
+  "id": "tr-cezaevi-kapasitesi-ve-doluluk-2009-2024",
+  "name": "Türkiye'de ceza infaz kurumlarının kapasitesi ve doluluk oranı (2009–2024)",
+  "title": "Türkiye'de ceza infaz kurumlarının kapasitesi ve doluluk oranı (2009–2024)",
+  "description": "Türkiye'deki ceza infaz kurumlarının resmi kapasitesi ile fiilen bulunan hükümlü ve tutuklu sayısı (mutlak ve 100.000 kişi başına), hesaplanmış doluluk oranı ile, yıllara göre 2009–2024. Kaynak: Eurostat (crim_pris_cap).",
+  "category": "law",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/crim_pris_cap/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/crim_pris_cap/default/table",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "yil",
+      "label": "Yil",
+      "type": "number"
+    },
+    {
+      "key": "resmi_kapasite",
+      "label": "Resmi Kapasite",
+      "type": "number"
+    },
+    {
+      "key": "hukumlu_ve_tutuklu_sayisi",
+      "label": "Hukumlu Ve Tutuklu Sayisi",
+      "type": "number"
+    },
+    {
+      "key": "resmi_kapasite_yuz_bin_kisi_basina",
+      "label": "Resmi Kapasite Yuz Bin Kisi Basina",
+      "type": "number"
+    },
+    {
+      "key": "hukumlu_ve_tutuklu_sayisi_yuz_bin_kisi_basina",
+      "label": "Hukumlu Ve Tutuklu Sayisi Yuz Bin Kisi Basina",
+      "type": "number"
+    },
+    {
+      "key": "doluluk_orani_yuzde",
+      "label": "Doluluk Orani Yuzde",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "yil": 2009,
+      "resmi_kapasite": 106779,
+      "hukumlu_ve_tutuklu_sayisi": 116340,
+      "resmi_kapasite_yuz_bin_kisi_basina": 149.31,
+      "hukumlu_ve_tutuklu_sayisi_yuz_bin_kisi_basina": 162.67,
+      "doluluk_orani_yuzde": 109
+    },
+    {
+      "yil": 2010,
+      "resmi_kapasite": 114348,
+      "hukumlu_ve_tutuklu_sayisi": 120814,
+      "resmi_kapasite_yuz_bin_kisi_basina": 157.59,
+      "hukumlu_ve_tutuklu_sayisi_yuz_bin_kisi_basina": 166.5,
+      "doluluk_orani_yuzde": 105.7
+    },
+    {
+      "yil": 2011,
+      "resmi_kapasite": 116754,
+      "hukumlu_ve_tutuklu_sayisi": 128604,
+      "resmi_kapasite_yuz_bin_kisi_basina": 158.37,
+      "hukumlu_ve_tutuklu_sayisi_yuz_bin_kisi_basina": 174.44,
+      "doluluk_orani_yuzde": 110.1
+    },
+    {
+      "yil": 2012,
+      "resmi_kapasite": 142460,
+      "hukumlu_ve_tutuklu_sayisi": 136020,
+      "resmi_kapasite_yuz_bin_kisi_basina": 190.65,
+      "hukumlu_ve_tutuklu_sayisi_yuz_bin_kisi_basina": 182.03,
+      "doluluk_orani_yuzde": 95.5
+    },
+    {
+      "yil": 2013,
+      "resmi_kapasite": 154115,
+      "hukumlu_ve_tutuklu_sayisi": 145468,
+      "resmi_kapasite_yuz_bin_kisi_basina": 203.78,
+      "hukumlu_ve_tutuklu_sayisi_yuz_bin_kisi_basina": 192.36,
+      "doluluk_orani_yuzde": 94.4
+    },
+    {
+      "yil": 2014,
+      "resmi_kapasite": 163129,
+      "hukumlu_ve_tutuklu_sayisi": 159397,
+      "resmi_kapasite_yuz_bin_kisi_basina": 212.77,
+      "hukumlu_ve_tutuklu_sayisi_yuz_bin_kisi_basina": 206.98,
+      "doluluk_orani_yuzde": 97.7
+    },
+    {
+      "yil": 2015,
+      "resmi_kapasite": 177636,
+      "hukumlu_ve_tutuklu_sayisi": 178257,
+      "resmi_kapasite_yuz_bin_kisi_basina": 228.63,
+      "hukumlu_ve_tutuklu_sayisi_yuz_bin_kisi_basina": "",
+      "doluluk_orani_yuzde": 100.3
+    },
+    {
+      "yil": 2016,
+      "resmi_kapasite": 202675,
+      "hukumlu_ve_tutuklu_sayisi": 200727,
+      "resmi_kapasite_yuz_bin_kisi_basina": 257.39,
+      "hukumlu_ve_tutuklu_sayisi_yuz_bin_kisi_basina": 254.92,
+      "doluluk_orani_yuzde": 99
+    },
+    {
+      "yil": 2017,
+      "resmi_kapasite": 208780,
+      "hukumlu_ve_tutuklu_sayisi": 233415,
+      "resmi_kapasite_yuz_bin_kisi_basina": 261.58,
+      "hukumlu_ve_tutuklu_sayisi_yuz_bin_kisi_basina": 292.45,
+      "doluluk_orani_yuzde": 111.8
+    },
+    {
+      "yil": 2018,
+      "resmi_kapasite": 213862,
+      "hukumlu_ve_tutuklu_sayisi": 264842,
+      "resmi_kapasite_yuz_bin_kisi_basina": 264.65,
+      "hukumlu_ve_tutuklu_sayisi_yuz_bin_kisi_basina": 327.73,
+      "doluluk_orani_yuzde": 123.8
+    },
+    {
+      "yil": 2019,
+      "resmi_kapasite": 230210,
+      "hukumlu_ve_tutuklu_sayisi": 291546,
+      "resmi_kapasite_yuz_bin_kisi_basina": 280.73,
+      "hukumlu_ve_tutuklu_sayisi_yuz_bin_kisi_basina": 355.53,
+      "doluluk_orani_yuzde": 126.6
+    },
+    {
+      "yil": 2020,
+      "resmi_kapasite": 245200,
+      "hukumlu_ve_tutuklu_sayisi": 267883,
+      "resmi_kapasite_yuz_bin_kisi_basina": 294.87,
+      "hukumlu_ve_tutuklu_sayisi_yuz_bin_kisi_basina": 322.15,
+      "doluluk_orani_yuzde": 109.3
+    },
+    {
+      "yil": 2021,
+      "resmi_kapasite": 270068,
+      "hukumlu_ve_tutuklu_sayisi": 297860,
+      "resmi_kapasite_yuz_bin_kisi_basina": 322.99,
+      "hukumlu_ve_tutuklu_sayisi_yuz_bin_kisi_basina": 356.23,
+      "doluluk_orani_yuzde": 110.3
+    },
+    {
+      "yil": 2022,
+      "resmi_kapasite": 289974,
+      "hukumlu_ve_tutuklu_sayisi": 341294,
+      "resmi_kapasite_yuz_bin_kisi_basina": 342.43,
+      "hukumlu_ve_tutuklu_sayisi_yuz_bin_kisi_basina": 403.04,
+      "doluluk_orani_yuzde": 117.7
+    },
+    {
+      "yil": 2023,
+      "resmi_kapasite": 295992,
+      "hukumlu_ve_tutuklu_sayisi": 291911,
+      "resmi_kapasite_yuz_bin_kisi_basina": 347.08,
+      "hukumlu_ve_tutuklu_sayisi_yuz_bin_kisi_basina": 342.3,
+      "doluluk_orani_yuzde": 98.6
+    },
+    {
+      "yil": 2024,
+      "resmi_kapasite": 301397,
+      "hukumlu_ve_tutuklu_sayisi": 383663,
+      "resmi_kapasite_yuz_bin_kisi_basina": 353.04,
+      "hukumlu_ve_tutuklu_sayisi_yuz_bin_kisi_basina": 449.4,
+      "doluluk_orani_yuzde": 127.3
+    }
+  ],
+  "meta": {
+    "title": "Türkiye'de ceza infaz kurumlarının kapasitesi ve doluluk oranı (2009–2024) - Free Download",
+    "description": "Türkiye'deki ceza infaz kurumlarının resmi kapasitesi ile fiilen bulunan hükümlü ve tutuklu sayısı (mutlak ve 100.000 kişi başına), hesaplanmış doluluk oranı ile, yıllara göre 2009–2024. Kaynak: Eurostat (crim_pris_cap). Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Türkiye'de ceza infaz kurumlarının kapasitesi ve doluluk oranı (2009–2024) | ListBase",
+    "seo_description": "Download Türkiye'de ceza infaz kurumlarının kapasitesi ve doluluk oranı (2009–2024) — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/crim_pris_cap/default/table"
+    ]
+  }
+}

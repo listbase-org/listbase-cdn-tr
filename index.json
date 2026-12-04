@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-03T02:25:49.416Z",
-  "total_datasets": 646,
-  "total_records": 614118,
+  "generated": "2026-12-04T02:24:01.206Z",
+  "total_datasets": 647,
+  "total_records": 614134,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "math",
@@ -12854,6 +12854,33 @@
         "xlsx": {
           "name": "tr-ceza-infaz-kurumlari_TR.xlsx",
           "size": 9481
+        }
+      }
+    },
+    {
+      "id": "tr-cezaevi-kapasitesi-ve-doluluk-2009-2024",
+      "name": "Türkiye'de ceza infaz kurumlarının kapasitesi ve doluluk oranı (2009–2024)",
+      "category": "law",
+      "record_count": 16,
+      "columns": [
+        "yil",
+        "resmi_kapasite",
+        "hukumlu_ve_tutuklu_sayisi",
+        "resmi_kapasite_yuz_bin_kisi_basina",
+        "hukumlu_ve_tutuklu_sayisi_yuz_bin_kisi_basina",
+        "doluluk_orani_yuzde"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/crim_pris_cap/default/table",
+      "updated": "2026-12",
+      "size": 6568,
+      "files": {
+        "csv": {
+          "name": "tr-cezaevi-kapasitesi-ve-doluluk-2009-2024_TR.csv",
+          "size": 958
+        },
+        "xlsx": {
+          "name": "tr-cezaevi-kapasitesi-ve-doluluk-2009-2024_TR.xlsx",
+          "size": 7473
         }
       }
     },
