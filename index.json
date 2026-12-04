@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-04T02:24:17.571Z",
-  "total_datasets": 649,
-  "total_records": 614215,
+  "generated": "2026-12-04T02:24:25.745Z",
+  "total_datasets": 650,
+  "total_records": 614283,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "tech",
@@ -15616,6 +15616,37 @@
         "xlsx": {
           "name": "tr-izmir-tff-kulupleri_TR.xlsx",
           "size": 7496
+        }
+      }
+    },
+    {
+      "id": "tr-super-lig-sampiyonlari-ilk-uc",
+      "name": "Süper Lig şampiyonları ve ilk üç sıralaması (1959–2026)",
+      "category": "sports",
+      "record_count": 68,
+      "columns": [
+        "sezon",
+        "sampiyon",
+        "sampiyonluk_no",
+        "sampiyon_puan",
+        "ikinci",
+        "ikinci_puan",
+        "ucuncu",
+        "ucuncu_puan",
+        "galibiyet_puani",
+        "takim_basina_mac"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Süper_Lig_şampiyonları_listesi",
+      "updated": "2026-12",
+      "size": 22610,
+      "files": {
+        "csv": {
+          "name": "tr-super-lig-sampiyonlari-ilk-uc_TR.csv",
+          "size": 5592
+        },
+        "xlsx": {
+          "name": "tr-super-lig-sampiyonlari-ilk-uc_TR.xlsx",
+          "size": 10318
         }
       }
     },
