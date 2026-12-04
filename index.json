@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-04T02:24:08.982Z",
-  "total_datasets": 648,
-  "total_records": 614180,
+  "generated": "2026-12-04T02:24:17.571Z",
+  "total_datasets": 649,
+  "total_records": 614215,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "finance",
@@ -6442,6 +6442,35 @@
         "xlsx": {
           "name": "tr-nukleer-santraller_TR.xlsx",
           "size": 7386
+        }
+      }
+    },
+    {
+      "id": "tr-sera-gazi-emisyonlari-sektorlere-gore-1990-2024",
+      "name": "Türkiye'nin sektörlere göre sera gazı emisyonları (1990–2024)",
+      "category": "environment",
+      "record_count": 35,
+      "columns": [
+        "yil",
+        "enerji_mt_co2e",
+        "endustriyel_islemler_ve_urun_kullanimi_mt_co2e",
+        "tarim_mt_co2e",
+        "arazi_kullanimi_ormancilik_lulucf_mt_co2e",
+        "atik_mt_co2e",
+        "toplam_lulucf_haric_mt_co2e",
+        "net_toplam_lulucf_dahil_mt_co2e"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/env_air_gge/default/table",
+      "updated": "2026-12",
+      "size": 14770,
+      "files": {
+        "csv": {
+          "name": "tr-sera-gazi-emisyonlari-sektorlere-gore-1990-2024_TR.csv",
+          "size": 2538
+        },
+        "xlsx": {
+          "name": "tr-sera-gazi-emisyonlari-sektorlere-gore-1990-2024_TR.xlsx",
+          "size": 8733
         }
       }
     },

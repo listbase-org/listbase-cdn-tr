@@ -1,0 +1,416 @@
+{
+  "id": "tr-sera-gazi-emisyonlari-sektorlere-gore-1990-2024",
+  "name": "Türkiye'nin sektörlere göre sera gazı emisyonları (1990–2024)",
+  "title": "Türkiye'nin sektörlere göre sera gazı emisyonları (1990–2024)",
+  "description": "Türkiye'nin yıllık toplam sera gazı emisyonları (milyon ton CO2 eşdeğeri) sektörlere göre: enerji, endüstriyel işlemler ve ürün kullanımı, tarım, atık ile arazi kullanımı, arazi kullanım değişikliği ve ormancılık (LULUCF, negatif değer net yutak), 1990–2024. Toplamlar sektör değerlerinden hesaplanmıştır. Kaynak: Eurostat (env_air_gge, UNFCCC envanteri).",
+  "category": "environment",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/env_air_gge/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/env_air_gge/default/table",
+  "updated": "2026-12",
+  "record_count": 35,
+  "columns": [
+    {
+      "key": "yil",
+      "label": "Yil",
+      "type": "number"
+    },
+    {
+      "key": "enerji_mt_co2e",
+      "label": "Enerji Mt Co2e",
+      "type": "number"
+    },
+    {
+      "key": "endustriyel_islemler_ve_urun_kullanimi_mt_co2e",
+      "label": "Endustriyel Islemler Ve Urun Kullanimi Mt Co2e",
+      "type": "number"
+    },
+    {
+      "key": "tarim_mt_co2e",
+      "label": "Tarim Mt Co2e",
+      "type": "number"
+    },
+    {
+      "key": "arazi_kullanimi_ormancilik_lulucf_mt_co2e",
+      "label": "Arazi Kullanimi Ormancilik Lulucf Mt Co2e",
+      "type": "number"
+    },
+    {
+      "key": "atik_mt_co2e",
+      "label": "Atik Mt Co2e",
+      "type": "number"
+    },
+    {
+      "key": "toplam_lulucf_haric_mt_co2e",
+      "label": "Toplam Lulucf Haric Mt Co2e",
+      "type": "number"
+    },
+    {
+      "key": "net_toplam_lulucf_dahil_mt_co2e",
+      "label": "Net Toplam Lulucf Dahil Mt Co2e",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "yil": 1990,
+      "enerji_mt_co2e": 143.67,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 23.09,
+      "tarim_mt_co2e": 51.85,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -66.43,
+      "atik_mt_co2e": 10.32,
+      "toplam_lulucf_haric_mt_co2e": 228.93,
+      "net_toplam_lulucf_dahil_mt_co2e": 162.5
+    },
+    {
+      "yil": 1991,
+      "enerji_mt_co2e": 148.01,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 24.89,
+      "tarim_mt_co2e": 52.86,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -67.41,
+      "atik_mt_co2e": 10.65,
+      "toplam_lulucf_haric_mt_co2e": 236.41,
+      "net_toplam_lulucf_dahil_mt_co2e": 169
+    },
+    {
+      "yil": 1992,
+      "enerji_mt_co2e": 154.38,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 24.64,
+      "tarim_mt_co2e": 52.7,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -67.45,
+      "atik_mt_co2e": 10.98,
+      "toplam_lulucf_haric_mt_co2e": 242.7,
+      "net_toplam_lulucf_dahil_mt_co2e": 175.25
+    },
+    {
+      "yil": 1993,
+      "enerji_mt_co2e": 160.77,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 25.14,
+      "tarim_mt_co2e": 52.77,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -66.66,
+      "atik_mt_co2e": 11.33,
+      "toplam_lulucf_haric_mt_co2e": 250.01,
+      "net_toplam_lulucf_dahil_mt_co2e": 183.35
+    },
+    {
+      "yil": 1994,
+      "enerji_mt_co2e": 157.11,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 24.51,
+      "tarim_mt_co2e": 50.35,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -68.02,
+      "atik_mt_co2e": 11.68,
+      "toplam_lulucf_haric_mt_co2e": 243.65,
+      "net_toplam_lulucf_dahil_mt_co2e": 175.63
+    },
+    {
+      "yil": 1995,
+      "enerji_mt_co2e": 170.35,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 25.91,
+      "tarim_mt_co2e": 49.03,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -67.93,
+      "atik_mt_co2e": 12.11,
+      "toplam_lulucf_haric_mt_co2e": 257.4,
+      "net_toplam_lulucf_dahil_mt_co2e": 189.47
+    },
+    {
+      "yil": 1996,
+      "enerji_mt_co2e": 188.23,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 26.57,
+      "tarim_mt_co2e": 49.55,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -67.28,
+      "atik_mt_co2e": 12.52,
+      "toplam_lulucf_haric_mt_co2e": 276.87,
+      "net_toplam_lulucf_dahil_mt_co2e": 209.59
+    },
+    {
+      "yil": 1997,
+      "enerji_mt_co2e": 200.27,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 27.43,
+      "tarim_mt_co2e": 46.82,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -70.47,
+      "atik_mt_co2e": 13.14,
+      "toplam_lulucf_haric_mt_co2e": 287.66,
+      "net_toplam_lulucf_dahil_mt_co2e": 217.19
+    },
+    {
+      "yil": 1998,
+      "enerji_mt_co2e": 200.16,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 27.75,
+      "tarim_mt_co2e": 47.75,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -70.6,
+      "atik_mt_co2e": 13.56,
+      "toplam_lulucf_haric_mt_co2e": 289.22,
+      "net_toplam_lulucf_dahil_mt_co2e": 218.62
+    },
+    {
+      "yil": 1999,
+      "enerji_mt_co2e": 198.25,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 26.2,
+      "tarim_mt_co2e": 48.17,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -71.23,
+      "atik_mt_co2e": 14.1,
+      "toplam_lulucf_haric_mt_co2e": 286.72,
+      "net_toplam_lulucf_dahil_mt_co2e": 215.49
+    },
+    {
+      "yil": 2000,
+      "enerji_mt_co2e": 220.24,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 26.64,
+      "tarim_mt_co2e": 46.03,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -68.18,
+      "atik_mt_co2e": 14.61,
+      "toplam_lulucf_haric_mt_co2e": 307.52,
+      "net_toplam_lulucf_dahil_mt_co2e": 239.34
+    },
+    {
+      "yil": 2001,
+      "enerji_mt_co2e": 203.55,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 26.28,
+      "tarim_mt_co2e": 43.69,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -70.73,
+      "atik_mt_co2e": 15.13,
+      "toplam_lulucf_haric_mt_co2e": 288.65,
+      "net_toplam_lulucf_dahil_mt_co2e": 217.92
+    },
+    {
+      "yil": 2002,
+      "enerji_mt_co2e": 209.88,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 27.26,
+      "tarim_mt_co2e": 40.71,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -69.33,
+      "atik_mt_co2e": 15.62,
+      "toplam_lulucf_haric_mt_co2e": 293.47,
+      "net_toplam_lulucf_dahil_mt_co2e": 224.14
+    },
+    {
+      "yil": 2003,
+      "enerji_mt_co2e": 224.25,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 28.62,
+      "tarim_mt_co2e": 44.24,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -71.28,
+      "atik_mt_co2e": 16.08,
+      "toplam_lulucf_haric_mt_co2e": 313.19,
+      "net_toplam_lulucf_dahil_mt_co2e": 241.91
+    },
+    {
+      "yil": 2004,
+      "enerji_mt_co2e": 229.99,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 31.22,
+      "tarim_mt_co2e": 44.95,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -69.9,
+      "atik_mt_co2e": 16.59,
+      "toplam_lulucf_haric_mt_co2e": 322.75,
+      "net_toplam_lulucf_dahil_mt_co2e": 252.85
+    },
+    {
+      "yil": 2005,
+      "enerji_mt_co2e": 247.83,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 34.69,
+      "tarim_mt_co2e": 46.27,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -72.24,
+      "atik_mt_co2e": 16.99,
+      "toplam_lulucf_haric_mt_co2e": 345.78,
+      "net_toplam_lulucf_dahil_mt_co2e": 273.54
+    },
+    {
+      "yil": 2006,
+      "enerji_mt_co2e": 263.97,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 37.21,
+      "tarim_mt_co2e": 47.57,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -71.61,
+      "atik_mt_co2e": 17.47,
+      "toplam_lulucf_haric_mt_co2e": 366.22,
+      "net_toplam_lulucf_dahil_mt_co2e": 294.61
+    },
+    {
+      "yil": 2007,
+      "enerji_mt_co2e": 294.99,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 40.18,
+      "tarim_mt_co2e": 47.15,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -71.98,
+      "atik_mt_co2e": 17.77,
+      "toplam_lulucf_haric_mt_co2e": 400.09,
+      "net_toplam_lulucf_dahil_mt_co2e": 328.11
+    },
+    {
+      "yil": 2008,
+      "enerji_mt_co2e": 290.94,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 42.27,
+      "tarim_mt_co2e": 44.78,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -67.89,
+      "atik_mt_co2e": 17.92,
+      "toplam_lulucf_haric_mt_co2e": 395.91,
+      "net_toplam_lulucf_dahil_mt_co2e": 328.02
+    },
+    {
+      "yil": 2009,
+      "enerji_mt_co2e": 295.77,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 43.76,
+      "tarim_mt_co2e": 45.12,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -70.84,
+      "atik_mt_co2e": 17.97,
+      "toplam_lulucf_haric_mt_co2e": 402.62,
+      "net_toplam_lulucf_dahil_mt_co2e": 331.78
+    },
+    {
+      "yil": 2010,
+      "enerji_mt_co2e": 290.79,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 49.73,
+      "tarim_mt_co2e": 47.68,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -72.12,
+      "atik_mt_co2e": 18.21,
+      "toplam_lulucf_haric_mt_co2e": 406.41,
+      "net_toplam_lulucf_dahil_mt_co2e": 334.29
+    },
+    {
+      "yil": 2011,
+      "enerji_mt_co2e": 312.33,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 54.65,
+      "tarim_mt_co2e": 50.27,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -75.66,
+      "atik_mt_co2e": 18.6,
+      "toplam_lulucf_haric_mt_co2e": 435.85,
+      "net_toplam_lulucf_dahil_mt_co2e": 360.19
+    },
+    {
+      "yil": 2012,
+      "enerji_mt_co2e": 324.66,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 56.88,
+      "tarim_mt_co2e": 56.26,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -73.5,
+      "atik_mt_co2e": 18.45,
+      "toplam_lulucf_haric_mt_co2e": 456.25,
+      "net_toplam_lulucf_dahil_mt_co2e": 382.75
+    },
+    {
+      "yil": 2013,
+      "enerji_mt_co2e": 311.62,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 60.04,
+      "tarim_mt_co2e": 59.36,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -76.52,
+      "atik_mt_co2e": 17.44,
+      "toplam_lulucf_haric_mt_co2e": 448.46,
+      "net_toplam_lulucf_dahil_mt_co2e": 371.94
+    },
+    {
+      "yil": 2014,
+      "enerji_mt_co2e": 329.83,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 60.76,
+      "tarim_mt_co2e": 59.5,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -76.96,
+      "atik_mt_co2e": 17.25,
+      "toplam_lulucf_haric_mt_co2e": 467.34,
+      "net_toplam_lulucf_dahil_mt_co2e": 390.38
+    },
+    {
+      "yil": 2015,
+      "enerji_mt_co2e": 346.46,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 60.39,
+      "tarim_mt_co2e": 59.21,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -72.96,
+      "atik_mt_co2e": 17.87,
+      "toplam_lulucf_haric_mt_co2e": 483.93,
+      "net_toplam_lulucf_dahil_mt_co2e": 410.97
+    },
+    {
+      "yil": 2016,
+      "enerji_mt_co2e": 365.13,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 64.06,
+      "tarim_mt_co2e": 61.69,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -73.79,
+      "atik_mt_co2e": 17.4,
+      "toplam_lulucf_haric_mt_co2e": 508.28,
+      "net_toplam_lulucf_dahil_mt_co2e": 434.49
+    },
+    {
+      "yil": 2017,
+      "enerji_mt_co2e": 384.62,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 67.19,
+      "tarim_mt_co2e": 66.33,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -76.12,
+      "atik_mt_co2e": 17.02,
+      "toplam_lulucf_haric_mt_co2e": 535.16,
+      "net_toplam_lulucf_dahil_mt_co2e": 459.04
+    },
+    {
+      "yil": 2018,
+      "enerji_mt_co2e": 378.64,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 68.59,
+      "tarim_mt_co2e": 68.91,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -70.49,
+      "atik_mt_co2e": 17.33,
+      "toplam_lulucf_haric_mt_co2e": 533.47,
+      "net_toplam_lulucf_dahil_mt_co2e": 462.98
+    },
+    {
+      "yil": 2019,
+      "enerji_mt_co2e": 370.4,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 60.27,
+      "tarim_mt_co2e": 71.52,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -64.42,
+      "atik_mt_co2e": 16.56,
+      "toplam_lulucf_haric_mt_co2e": 518.75,
+      "net_toplam_lulucf_dahil_mt_co2e": 454.33
+    },
+    {
+      "yil": 2020,
+      "enerji_mt_co2e": 372,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 68.94,
+      "tarim_mt_co2e": 76.44,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -57.75,
+      "atik_mt_co2e": 16.59,
+      "toplam_lulucf_haric_mt_co2e": 533.97,
+      "net_toplam_lulucf_dahil_mt_co2e": 476.22
+    },
+    {
+      "yil": 2021,
+      "enerji_mt_co2e": 408.26,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 76.54,
+      "tarim_mt_co2e": 75.38,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -48.01,
+      "atik_mt_co2e": 15.11,
+      "toplam_lulucf_haric_mt_co2e": 575.29,
+      "net_toplam_lulucf_dahil_mt_co2e": 527.28
+    },
+    {
+      "yil": 2022,
+      "enerji_mt_co2e": 401.88,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 72.25,
+      "tarim_mt_co2e": 71.52,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -56.25,
+      "atik_mt_co2e": 15.65,
+      "toplam_lulucf_haric_mt_co2e": 561.3,
+      "net_toplam_lulucf_dahil_mt_co2e": 505.05
+    },
+    {
+      "yil": 2023,
+      "enerji_mt_co2e": 397.78,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 70.69,
+      "tarim_mt_co2e": 71.83,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -69.24,
+      "atik_mt_co2e": 14.86,
+      "toplam_lulucf_haric_mt_co2e": 555.16,
+      "net_toplam_lulucf_dahil_mt_co2e": 485.92
+    },
+    {
+      "yil": 2024,
+      "enerji_mt_co2e": 419.89,
+      "endustriyel_islemler_ve_urun_kullanimi_mt_co2e": 75.65,
+      "tarim_mt_co2e": 73.54,
+      "arazi_kullanimi_ormancilik_lulucf_mt_co2e": -67.09,
+      "atik_mt_co2e": 15.44,
+      "toplam_lulucf_haric_mt_co2e": 584.52,
+      "net_toplam_lulucf_dahil_mt_co2e": 517.43
+    }
+  ],
+  "meta": {
+    "title": "Türkiye'nin sektörlere göre sera gazı emisyonları (1990–2024) - Free Download",
+    "description": "Türkiye'nin yıllık toplam sera gazı emisyonları (milyon ton CO2 eşdeğeri) sektörlere göre: enerji, endüstriyel işlemler ve ürün kullanımı, tarım, atık ile arazi kullanımı, arazi kullanım değişikliği ve ormancılık (LULUCF, negatif değer net yutak), 1990–2024. Toplamlar sektör değerlerinden hesaplanmıştır. Kaynak: Eurostat (env_air_gge, UNFCCC envanteri). Contains 35 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Türkiye'nin sektörlere göre sera gazı emisyonları (1990–2024) | ListBase",
+    "seo_description": "Download Türkiye'nin sektörlere göre sera gazı emisyonları (1990–2024) — 35 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 35 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/env_air_gge/default/table"
+    ]
+  }
+}
