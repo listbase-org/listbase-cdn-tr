@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-05T02:25:49.647Z",
-  "total_datasets": 651,
-  "total_records": 614309,
+  "generated": "2026-12-05T02:25:58.898Z",
+  "total_datasets": 652,
+  "total_records": 614336,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "food",
@@ -6717,6 +6717,31 @@
         "xlsx": {
           "name": "tr-bankalar-aktif-buyuklugu-sube-sayisi_TR.xlsx",
           "size": 9455
+        }
+      }
+    },
+    {
+      "id": "tr-merkez-bankasi-baskanlari",
+      "name": "Türkiye Cumhuriyet Merkez Bankası başkanları",
+      "category": "finance",
+      "record_count": 27,
+      "columns": [
+        "sira",
+        "ad",
+        "gorev_baslangici",
+        "gorev_bitisi"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Türkiye_Cumhuriyet_Merkez_Bankası_başkanları_listesi",
+      "updated": "2026-12",
+      "size": 5690,
+      "files": {
+        "csv": {
+          "name": "tr-merkez-bankasi-baskanlari_TR.csv",
+          "size": 1570
+        },
+        "xlsx": {
+          "name": "tr-merkez-bankasi-baskanlari_TR.xlsx",
+          "size": 7992
         }
       }
     },
