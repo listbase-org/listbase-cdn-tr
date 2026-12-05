@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-05T02:25:58.898Z",
-  "total_datasets": 652,
-  "total_records": 614336,
+  "generated": "2026-12-05T02:26:28.743Z",
+  "total_datasets": 653,
+  "total_records": 614442,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "geography",
@@ -6846,6 +6846,30 @@
         "xlsx": {
           "name": "tr-kebap-cesitleri_TR.xlsx",
           "size": 8603
+        }
+      }
+    },
+    {
+      "id": "tr-kibris-turk-mutfagi-yemekleri",
+      "name": "Kıbrıs Türk mutfağı yemekleri",
+      "category": "food",
+      "record_count": 106,
+      "columns": [
+        "yemek",
+        "diger_adi",
+        "kategori"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Kıbrıs_Türk_mutfağı",
+      "updated": "2026-12",
+      "size": 13571,
+      "files": {
+        "csv": {
+          "name": "tr-kibris-turk-mutfagi-yemekleri_TR.csv",
+          "size": 4859
+        },
+        "xlsx": {
+          "name": "tr-kibris-turk-mutfagi-yemekleri_TR.xlsx",
+          "size": 9316
         }
       }
     },
