@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-04T02:24:25.745Z",
-  "total_datasets": 650,
-  "total_records": 614283,
+  "generated": "2026-12-05T02:25:49.647Z",
+  "total_datasets": 651,
+  "total_records": 614309,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "transport",
@@ -16417,6 +16417,40 @@
         "xlsx": {
           "name": "tr-hayvanat-bahceleri_TR.xlsx",
           "size": 8375
+        }
+      }
+    },
+    {
+      "id": "tr-ibbs2-bolgelerine-gore-turistik-tesislerde-geceleme-2015-2025",
+      "name": "İBBS-2 bölgelerine göre turistik konaklama tesislerinde geceleme sayısı (2015–2025)",
+      "category": "tourism",
+      "record_count": 26,
+      "columns": [
+        "ibbs2_kodu",
+        "bolge",
+        "geceleme_2015",
+        "geceleme_2016",
+        "geceleme_2018",
+        "geceleme_2019",
+        "geceleme_2020",
+        "geceleme_2021",
+        "geceleme_2022",
+        "geceleme_2023",
+        "geceleme_2024",
+        "geceleme_2025",
+        "yabanci_geceleme_2025"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/tour_occ_nin2/default/table",
+      "updated": "2026-12",
+      "size": 14892,
+      "files": {
+        "csv": {
+          "name": "tr-ibbs2-bolgelerine-gore-turistik-tesislerde-geceleme-2015-2025_TR.csv",
+          "size": 3968
+        },
+        "xlsx": {
+          "name": "tr-ibbs2-bolgelerine-gore-turistik-tesislerde-geceleme-2015-2025_TR.xlsx",
+          "size": 9889
         }
       }
     },
