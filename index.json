@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-05T02:26:28.743Z",
-  "total_datasets": 653,
-  "total_records": 614442,
+  "generated": "2026-12-06T02:30:31.564Z",
+  "total_datasets": 654,
+  "total_records": 614472,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "finance",
@@ -6356,6 +6356,33 @@
         "xlsx": {
           "name": "tr-elektrik-santralleri_TR.xlsx",
           "size": 18414
+        }
+      }
+    },
+    {
+      "id": "tr-kisi-basina-belediye-atiklari",
+      "name": "Türkiye'de kişi başına belediye atıkları (1995–2024)",
+      "category": "environment",
+      "record_count": 30,
+      "columns": [
+        "yil",
+        "olusan_kg_kisi",
+        "duzenli_depolama_ve_diger_kg_kisi",
+        "yakma_kg_kisi",
+        "enerji_geri_kazanimi_kg_kisi",
+        "kompost_ve_anaerobik_cururme_kg_kisi"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/env_wasmun/default/table",
+      "updated": "2026-12",
+      "size": 9075,
+      "files": {
+        "csv": {
+          "name": "tr-kisi-basina-belediye-atiklari_TR.csv",
+          "size": 1059
+        },
+        "xlsx": {
+          "name": "tr-kisi-basina-belediye-atiklari_TR.xlsx",
+          "size": 7640
         }
       }
     },
