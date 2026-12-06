@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-06T02:30:31.564Z",
-  "total_datasets": 654,
-  "total_records": 614472,
+  "generated": "2026-12-06T02:30:41.030Z",
+  "total_datasets": 655,
+  "total_records": 614485,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "history",
@@ -12215,6 +12215,42 @@
         "xlsx": {
           "name": "tr-ibbs2-bolgelerine-gore-hekim-ve-hastane-yatagi_TR.xlsx",
           "size": 11063
+        }
+      }
+    },
+    {
+      "id": "tr-olum-nedenlerine-gore-olumler",
+      "name": "Türkiye'de ölüm nedenlerine göre ölüm sayıları (2011–2023)",
+      "category": "health",
+      "record_count": 13,
+      "columns": [
+        "yil",
+        "toplam",
+        "dolasim_sistemi_hastaliklari",
+        "kotu_huylu_tumorler",
+        "solunum_sistemi_hastaliklari",
+        "endokrin_beslenme_metabolik",
+        "diyabet",
+        "sinir_sistemi_ve_duyu_organlari",
+        "alzheimer",
+        "sindirim_sistemi_hastaliklari",
+        "urogenital_sistem_hastaliklari",
+        "dis_nedenler",
+        "ulasim_kazalari",
+        "kasitli_kendine_zarar",
+        "covid19_virus_tanimlanmis"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/hlth_cd_aro/default/table",
+      "updated": "2026-12",
+      "size": 10726,
+      "files": {
+        "csv": {
+          "name": "tr-olum-nedenlerine-gore-olumler_TR.csv",
+          "size": 1838
+        },
+        "xlsx": {
+          "name": "tr-olum-nedenlerine-gore-olumler_TR.xlsx",
+          "size": 8245
         }
       }
     },

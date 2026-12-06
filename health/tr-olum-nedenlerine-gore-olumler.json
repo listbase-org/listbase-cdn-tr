@@ -1,0 +1,322 @@
+{
+  "id": "tr-olum-nedenlerine-gore-olumler",
+  "name": "Türkiye'de ölüm nedenlerine göre ölüm sayıları (2011–2023)",
+  "title": "Türkiye'de ölüm nedenlerine göre ölüm sayıları (2011–2023)",
+  "description": "Türkiye'de yıllara göre toplam ölüm sayısı ve başlıca ölüm nedenleri (ICD-10): dolaşım sistemi hastalıkları, kötü huylu tümörler, solunum sistemi hastalıkları, diyabet, Alzheimer, dış nedenler, ulaşım kazaları, kasıtlı kendine zarar ve COVID-19 (2011–2023). Kaynak: Eurostat (hlth_cd_aro), TÜİK verileri.",
+  "category": "health",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/hlth_cd_aro/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_cd_aro/default/table",
+  "updated": "2026-12",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "yil",
+      "label": "Yil",
+      "type": "number"
+    },
+    {
+      "key": "toplam",
+      "label": "Toplam",
+      "type": "number"
+    },
+    {
+      "key": "dolasim_sistemi_hastaliklari",
+      "label": "Dolasim Sistemi Hastaliklari",
+      "type": "number"
+    },
+    {
+      "key": "kotu_huylu_tumorler",
+      "label": "Kotu Huylu Tumorler",
+      "type": "number"
+    },
+    {
+      "key": "solunum_sistemi_hastaliklari",
+      "label": "Solunum Sistemi Hastaliklari",
+      "type": "number"
+    },
+    {
+      "key": "endokrin_beslenme_metabolik",
+      "label": "Endokrin Beslenme Metabolik",
+      "type": "number"
+    },
+    {
+      "key": "diyabet",
+      "label": "Diyabet",
+      "type": "number"
+    },
+    {
+      "key": "sinir_sistemi_ve_duyu_organlari",
+      "label": "Sinir Sistemi Ve Duyu Organlari",
+      "type": "number"
+    },
+    {
+      "key": "alzheimer",
+      "label": "Alzheimer",
+      "type": "number"
+    },
+    {
+      "key": "sindirim_sistemi_hastaliklari",
+      "label": "Sindirim Sistemi Hastaliklari",
+      "type": "number"
+    },
+    {
+      "key": "urogenital_sistem_hastaliklari",
+      "label": "Urogenital Sistem Hastaliklari",
+      "type": "number"
+    },
+    {
+      "key": "dis_nedenler",
+      "label": "Dis Nedenler",
+      "type": "number"
+    },
+    {
+      "key": "ulasim_kazalari",
+      "label": "Ulasim Kazalari",
+      "type": "number"
+    },
+    {
+      "key": "kasitli_kendine_zarar",
+      "label": "Kasitli Kendine Zarar",
+      "type": "number"
+    },
+    {
+      "key": "covid19_virus_tanimlanmis",
+      "label": "Covid19 Virus Tanimlanmis",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "yil": 2011,
+      "toplam": 312249,
+      "dolasim_sistemi_hastaliklari": 121143,
+      "kotu_huylu_tumorler": 65997,
+      "solunum_sistemi_hastaliklari": 31384,
+      "endokrin_beslenme_metabolik": 19634,
+      "diyabet": 16700,
+      "sinir_sistemi_ve_duyu_organlari": 11621,
+      "alzheimer": 6301,
+      "sindirim_sistemi_hastaliklari": 7916,
+      "urogenital_sistem_hastaliklari": 10094,
+      "dis_nedenler": 12690,
+      "ulasim_kazalari": 4462,
+      "kasitli_kendine_zarar": 1148,
+      "covid19_virus_tanimlanmis": 0
+    },
+    {
+      "yil": 2012,
+      "toplam": 320967,
+      "dolasim_sistemi_hastaliklari": 121739,
+      "kotu_huylu_tumorler": 67777,
+      "solunum_sistemi_hastaliklari": 31024,
+      "endokrin_beslenme_metabolik": 19255,
+      "diyabet": 16299,
+      "sinir_sistemi_ve_duyu_organlari": 13775,
+      "alzheimer": 7701,
+      "sindirim_sistemi_hastaliklari": 8362,
+      "urogenital_sistem_hastaliklari": 10548,
+      "dis_nedenler": 13173,
+      "ulasim_kazalari": 4120,
+      "kasitli_kendine_zarar": 1450,
+      "covid19_virus_tanimlanmis": 0
+    },
+    {
+      "yil": 2013,
+      "toplam": 360873,
+      "dolasim_sistemi_hastaliklari": 143071,
+      "kotu_huylu_tumorler": 74906,
+      "solunum_sistemi_hastaliklari": 35331,
+      "endokrin_beslenme_metabolik": 20092,
+      "diyabet": 16399,
+      "sinir_sistemi_ve_duyu_organlari": 14710,
+      "alzheimer": 8984,
+      "sindirim_sistemi_hastaliklari": 9503,
+      "urogenital_sistem_hastaliklari": 10806,
+      "dis_nedenler": 20409,
+      "ulasim_kazalari": 6985,
+      "kasitli_kendine_zarar": 1868,
+      "covid19_virus_tanimlanmis": 0
+    },
+    {
+      "yil": 2014,
+      "toplam": 383676,
+      "dolasim_sistemi_hastaliklari": 153649,
+      "kotu_huylu_tumorler": 76475,
+      "solunum_sistemi_hastaliklari": 40593,
+      "endokrin_beslenme_metabolik": 19430,
+      "diyabet": 15554,
+      "sinir_sistemi_ve_duyu_organlari": 16617,
+      "alzheimer": 10423,
+      "sindirim_sistemi_hastaliklari": 9988,
+      "urogenital_sistem_hastaliklari": 11985,
+      "dis_nedenler": 20155,
+      "ulasim_kazalari": 6424,
+      "kasitli_kendine_zarar": 1617,
+      "covid19_virus_tanimlanmis": 0
+    },
+    {
+      "yil": 2015,
+      "toplam": 397037,
+      "dolasim_sistemi_hastaliklari": 159194,
+      "kotu_huylu_tumorler": 77464,
+      "solunum_sistemi_hastaliklari": 43821,
+      "endokrin_beslenme_metabolik": 19803,
+      "diyabet": 15968,
+      "sinir_sistemi_ve_duyu_organlari": 19114,
+      "alzheimer": 12279,
+      "sindirim_sistemi_hastaliklari": 10103,
+      "urogenital_sistem_hastaliklari": 13439,
+      "dis_nedenler": 18936,
+      "ulasim_kazalari": 6714,
+      "kasitli_kendine_zarar": 1532,
+      "covid19_virus_tanimlanmis": 0
+    },
+    {
+      "yil": 2016,
+      "toplam": 420189,
+      "dolasim_sistemi_hastaliklari": 166069,
+      "kotu_huylu_tumorler": 79970,
+      "solunum_sistemi_hastaliklari": 49296,
+      "endokrin_beslenme_metabolik": 20731,
+      "diyabet": 16588,
+      "sinir_sistemi_ve_duyu_organlari": 20220,
+      "alzheimer": 13269,
+      "sindirim_sistemi_hastaliklari": 10267,
+      "urogenital_sistem_hastaliklari": 15234,
+      "dis_nedenler": 21473,
+      "ulasim_kazalari": 6970,
+      "kasitli_kendine_zarar": 1856,
+      "covid19_virus_tanimlanmis": 0
+    },
+    {
+      "yil": 2017,
+      "toplam": 423878,
+      "dolasim_sistemi_hastaliklari": 167265,
+      "kotu_huylu_tumorler": 80236,
+      "solunum_sistemi_hastaliklari": 50224,
+      "endokrin_beslenme_metabolik": 20219,
+      "diyabet": 15852,
+      "sinir_sistemi_ve_duyu_organlari": 20623,
+      "alzheimer": 13874,
+      "sindirim_sistemi_hastaliklari": 10187,
+      "urogenital_sistem_hastaliklari": 15547,
+      "dis_nedenler": 21533,
+      "ulasim_kazalari": 6909,
+      "kasitli_kendine_zarar": 2730,
+      "covid19_virus_tanimlanmis": 0
+    },
+    {
+      "yil": 2018,
+      "toplam": 422571,
+      "dolasim_sistemi_hastaliklari": 161181,
+      "kotu_huylu_tumorler": 80287,
+      "solunum_sistemi_hastaliklari": 52222,
+      "endokrin_beslenme_metabolik": 19880,
+      "diyabet": 15389,
+      "sinir_sistemi_ve_duyu_organlari": 20661,
+      "alzheimer": 14043,
+      "sindirim_sistemi_hastaliklari": 9909,
+      "urogenital_sistem_hastaliklari": 15829,
+      "dis_nedenler": 19705,
+      "ulasim_kazalari": 6413,
+      "kasitli_kendine_zarar": 3339,
+      "covid19_virus_tanimlanmis": 0
+    },
+    {
+      "yil": 2019,
+      "toplam": 431844,
+      "dolasim_sistemi_hastaliklari": 157595,
+      "kotu_huylu_tumorler": 77886,
+      "solunum_sistemi_hastaliklari": 56390,
+      "endokrin_beslenme_metabolik": 19042,
+      "diyabet": 14226,
+      "sinir_sistemi_ve_duyu_organlari": 19995,
+      "alzheimer": 13739,
+      "sindirim_sistemi_hastaliklari": 9931,
+      "urogenital_sistem_hastaliklari": 17396,
+      "dis_nedenler": 15994,
+      "ulasim_kazalari": 4872,
+      "kasitli_kendine_zarar": 3404,
+      "covid19_virus_tanimlanmis": 0
+    },
+    {
+      "yil": 2020,
+      "toplam": 503944,
+      "dolasim_sistemi_hastaliklari": 180623,
+      "kotu_huylu_tumorler": 77623,
+      "solunum_sistemi_hastaliklari": 80283,
+      "endokrin_beslenme_metabolik": 23401,
+      "diyabet": 17979,
+      "sinir_sistemi_ve_duyu_organlari": 20366,
+      "alzheimer": 13941,
+      "sindirim_sistemi_hastaliklari": 10100,
+      "urogenital_sistem_hastaliklari": 19582,
+      "dis_nedenler": 17735,
+      "ulasim_kazalari": 4627,
+      "kasitli_kendine_zarar": 3705,
+      "covid19_virus_tanimlanmis": 22272
+    },
+    {
+      "yil": 2021,
+      "toplam": 560796,
+      "dolasim_sistemi_hastaliklari": 186981,
+      "kotu_huylu_tumorler": 77441,
+      "solunum_sistemi_hastaliklari": 76125,
+      "endokrin_beslenme_metabolik": 23640,
+      "diyabet": 17510,
+      "sinir_sistemi_ve_duyu_organlari": 18575,
+      "alzheimer": 12415,
+      "sindirim_sistemi_hastaliklari": 11000,
+      "urogenital_sistem_hastaliklari": 20093,
+      "dis_nedenler": 18190,
+      "ulasim_kazalari": 4909,
+      "kasitli_kendine_zarar": 4187,
+      "covid19_virus_tanimlanmis": 65366
+    },
+    {
+      "yil": 2022,
+      "toplam": 501722,
+      "dolasim_sistemi_hastaliklari": 179751,
+      "kotu_huylu_tumorler": 75330,
+      "solunum_sistemi_hastaliklari": 69049,
+      "endokrin_beslenme_metabolik": 23022,
+      "diyabet": 16338,
+      "sinir_sistemi_ve_duyu_organlari": 18253,
+      "alzheimer": 12113,
+      "sindirim_sistemi_hastaliklari": 11215,
+      "urogenital_sistem_hastaliklari": 18845,
+      "dis_nedenler": 19658,
+      "ulasim_kazalari": 5131,
+      "kasitli_kendine_zarar": 4224,
+      "covid19_virus_tanimlanmis": 22096
+    },
+    {
+      "yil": 2023,
+      "toplam": 522561,
+      "dolasim_sistemi_hastaliklari": 175940,
+      "kotu_huylu_tumorler": 77598,
+      "solunum_sistemi_hastaliklari": 69885,
+      "endokrin_beslenme_metabolik": 22370,
+      "diyabet": 16109,
+      "sinir_sistemi_ve_duyu_organlari": 17706,
+      "alzheimer": 11680,
+      "sindirim_sistemi_hastaliklari": 11406,
+      "urogenital_sistem_hastaliklari": 19053,
+      "dis_nedenler": 66283,
+      "ulasim_kazalari": 6069,
+      "kasitli_kendine_zarar": 4099,
+      "covid19_virus_tanimlanmis": 1722
+    }
+  ],
+  "meta": {
+    "title": "Türkiye'de ölüm nedenlerine göre ölüm sayıları (2011–2023) - Free Download",
+    "description": "Türkiye'de yıllara göre toplam ölüm sayısı ve başlıca ölüm nedenleri (ICD-10): dolaşım sistemi hastalıkları, kötü huylu tümörler, solunum sistemi hastalıkları, diyabet, Alzheimer, dış nedenler, ulaşım kazaları, kasıtlı kendine zarar ve COVID-19 (2011–2023). Kaynak: Eurostat (hlth_cd_aro), TÜİK verileri. Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Türkiye'de ölüm nedenlerine göre ölüm sayıları (2011–2023) | ListBase",
+    "seo_description": "Download Türkiye'de ölüm nedenlerine göre ölüm sayıları (2011–2023) — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 15 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/hlth_cd_aro/default/table"
+    ]
+  }
+}
