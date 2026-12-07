@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-07T02:27:31.740Z",
-  "total_datasets": 658,
-  "total_records": 614840,
+  "generated": "2026-12-07T02:30:40.793Z",
+  "total_datasets": 659,
+  "total_records": 614941,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "education",
@@ -685,6 +685,35 @@
         "xlsx": {
           "name": "tr-ceyreklik-ekonomik-buyume_TR.xlsx",
           "size": 7335
+        }
+      }
+    },
+    {
+      "id": "tr-dis-ticaret-yillik-1923-2023",
+      "name": "Türkiye'nin yıllık dış ticareti (1923–2023)",
+      "category": "economy",
+      "record_count": 101,
+      "columns": [
+        "yil",
+        "ihracat_bin_usd",
+        "ihracat_degisim_yuzde",
+        "ithalat_bin_usd",
+        "ithalat_degisim_yuzde",
+        "dis_ticaret_dengesi_bin_usd",
+        "dis_ticaret_hacmi_bin_usd",
+        "ihracatin_ithalati_karsilama_orani_yuzde"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Türkiye'nin_dış_ticareti",
+      "updated": "2026-12",
+      "size": 34612,
+      "files": {
+        "csv": {
+          "name": "tr-dis-ticaret-yillik-1923-2023_TR.csv",
+          "size": 7042
+        },
+        "xlsx": {
+          "name": "tr-dis-ticaret-yillik-1923-2023_TR.xlsx",
+          "size": 12281
         }
       }
     },
