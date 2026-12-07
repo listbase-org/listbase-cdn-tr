@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-06T02:30:50.146Z",
-  "total_datasets": 656,
-  "total_records": 614545,
+  "generated": "2026-12-07T02:27:22.336Z",
+  "total_datasets": 657,
+  "total_records": 614756,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "language",
@@ -12479,6 +12479,30 @@
         "xlsx": {
           "name": "tr-kaleler_TR.xlsx",
           "size": 9725
+        }
+      }
+    },
+    {
+      "id": "tr-kaptan-i-deryalar",
+      "name": "Osmanlı kaptan-ı deryaları listesi",
+      "category": "history",
+      "record_count": 211,
+      "columns": [
+        "isim",
+        "gorev_baslangici",
+        "gorev_bitisi"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Kaptan-ı_deryalar_listesi",
+      "updated": "2026-12",
+      "size": 28014,
+      "files": {
+        "csv": {
+          "name": "tr-kaptan-i-deryalar_TR.csv",
+          "size": 10195
+        },
+        "xlsx": {
+          "name": "tr-kaptan-i-deryalar_TR.xlsx",
+          "size": 12859
         }
       }
     },
