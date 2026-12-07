@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-07T02:27:22.336Z",
-  "total_datasets": 657,
-  "total_records": 614756,
+  "generated": "2026-12-07T02:27:31.740Z",
+  "total_datasets": 658,
+  "total_records": 614840,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "food",
@@ -6826,6 +6826,38 @@
         "xlsx": {
           "name": "tr-turkiye-cumhuriyeti-banknotlari-emisyonlar_TR.xlsx",
           "size": 14887
+        }
+      }
+    },
+    {
+      "id": "tr-turkiye-cumhuriyeti-madeni-paralari",
+      "name": "Türkiye Cumhuriyeti madenî paraları (1924–günümüz)",
+      "category": "finance",
+      "record_count": 84,
+      "columns": [
+        "seri",
+        "kupur",
+        "cap_mm",
+        "kalinlik_mm",
+        "kutle_gr",
+        "alasim",
+        "kenar",
+        "on_yuz",
+        "arka_yuz",
+        "tedavul_baslangic",
+        "tedavulden_kalkis"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Türkiye_Cumhuriyeti_madenî_paraları",
+      "updated": "2026-12",
+      "size": 36309,
+      "files": {
+        "csv": {
+          "name": "tr-turkiye-cumhuriyeti-madeni-paralari_TR.csv",
+          "size": 15440
+        },
+        "xlsx": {
+          "name": "tr-turkiye-cumhuriyeti-madeni-paralari_TR.xlsx",
+          "size": 11911
         }
       }
     },
