@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-07T02:30:40.793Z",
-  "total_datasets": 659,
-  "total_records": 614941,
+  "generated": "2026-12-08T02:33:33.783Z",
+  "total_datasets": 660,
+  "total_records": 614979,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 49
+      "dataset_count": 50
     },
     {
       "id": "units",
@@ -17344,6 +17344,35 @@
         "xlsx": {
           "name": "tr-gaziantep-tcdd-istasyonlari_TR.xlsx",
           "size": 6924
+        }
+      }
+    },
+    {
+      "id": "tr-gumruk-kapilari",
+      "name": "Türkiye'nin kara ve demiryolu gümrük kapıları",
+      "category": "transport",
+      "record_count": 38,
+      "columns": [
+        "kapi",
+        "tur",
+        "konum",
+        "acilis_kapanis",
+        "komsu_ulke",
+        "karsi_kapi",
+        "karsi_konum",
+        "durum"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Türkiye'nin_gümrük_kapıları_listesi",
+      "updated": "2026-12",
+      "size": 12909,
+      "files": {
+        "csv": {
+          "name": "tr-gumruk-kapilari_TR.csv",
+          "size": 4609
+        },
+        "xlsx": {
+          "name": "tr-gumruk-kapilari_TR.xlsx",
+          "size": 9462
         }
       }
     },

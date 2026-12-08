@@ -1,0 +1,446 @@
+{
+  "id": "tr-gumruk-kapilari",
+  "name": "Türkiye'nin kara ve demiryolu gümrük kapıları",
+  "title": "Türkiye'nin kara ve demiryolu gümrük kapıları",
+  "description": "Türkiye'nin komşu ülkelerle olan karayolu ve demiryolu sınır gümrük kapıları: konum, açılış/kapanış tarihi, bağlandığı ülke, karşı taraftaki kapı ve konumu ile güncel durum (açık/kapalı).",
+  "category": "transport",
+  "source": "https://tr.wikipedia.org/wiki/Türkiye'nin_gümrük_kapıları_listesi",
+  "source_url": "https://tr.wikipedia.org/wiki/Türkiye'nin_gümrük_kapıları_listesi",
+  "updated": "2026-12",
+  "record_count": 38,
+  "columns": [
+    {
+      "key": "kapi",
+      "label": "Kapi",
+      "type": "string"
+    },
+    {
+      "key": "tur",
+      "label": "Tur",
+      "type": "string"
+    },
+    {
+      "key": "konum",
+      "label": "Konum",
+      "type": "string"
+    },
+    {
+      "key": "acilis_kapanis",
+      "label": "Acilis Kapanis",
+      "type": "string"
+    },
+    {
+      "key": "komsu_ulke",
+      "label": "Komsu Ulke",
+      "type": "string"
+    },
+    {
+      "key": "karsi_kapi",
+      "label": "Karsi Kapi",
+      "type": "string"
+    },
+    {
+      "key": "karsi_konum",
+      "label": "Karsi Konum",
+      "type": "string"
+    },
+    {
+      "key": "durum",
+      "label": "Durum",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "kapi": "Pazarkule",
+      "tur": "Karayolu",
+      "konum": "Karaağaç, Merkez, Edirne",
+      "acilis_kapanis": "20 Nisan 1952",
+      "komsu_ulke": "Yunanistan",
+      "karsi_kapi": "Kastanies",
+      "karsi_konum": "Kastanies (Kestanelik), Kumçiftliği, Evros ili",
+      "durum": "Açık"
+    },
+    {
+      "kapi": "İpsala",
+      "tur": "Karayolu",
+      "konum": "İpsala, Edirne",
+      "acilis_kapanis": "10 Temmuz 1961",
+      "komsu_ulke": "Yunanistan",
+      "karsi_kapi": "Kipi",
+      "karsi_konum": "Kipoi (Kipi), Ferecik, Evros ili",
+      "durum": "Açık"
+    },
+    {
+      "kapi": "Kapıkule",
+      "tur": "Karayolu",
+      "konum": "Kemalköy, Merkez, Edirne",
+      "acilis_kapanis": "4 Eylül 1953",
+      "komsu_ulke": "Bulgaristan",
+      "karsi_kapi": "Kapitan Andreevo",
+      "karsi_konum": "Kapitan Andreevo, Svilengrad, Haskovo, Hasköy ili",
+      "durum": "Açık"
+    },
+    {
+      "kapi": "Hamzabeyli",
+      "tur": "Karayolu",
+      "konum": "Hamzabeyli, Lalapaşa, Edirne",
+      "acilis_kapanis": "22 Kasım 2004",
+      "komsu_ulke": "Bulgaristan",
+      "karsi_kapi": "Lesovo",
+      "karsi_konum": "Lesovo, Elhovo, Yanbolu ili",
+      "durum": "Açık"
+    },
+    {
+      "kapi": "Dereköy",
+      "tur": "Karayolu",
+      "konum": "Dereköy, Merkez, Kırklareli",
+      "acilis_kapanis": "18 Temmuz 1969",
+      "komsu_ulke": "Bulgaristan",
+      "karsi_kapi": "Malko Tırnova",
+      "karsi_konum": "Tırnovacık, Burgaz ili",
+      "durum": "Açık"
+    },
+    {
+      "kapi": "Türkgözü",
+      "tur": "Karayolu",
+      "konum": "Türkgözü, Posof, Ardahan",
+      "acilis_kapanis": "12 Temmuz 1995",
+      "komsu_ulke": "Gürcistan",
+      "karsi_kapi": "Vale",
+      "karsi_konum": "Vale, Ahıska, Samtshe-Cavaheti",
+      "durum": "Açık"
+    },
+    {
+      "kapi": "Aktaş",
+      "tur": "Karayolu",
+      "konum": "Aktaş, Çıldır, Ardahan",
+      "acilis_kapanis": "24 Temmuz 1995",
+      "komsu_ulke": "Gürcistan",
+      "karsi_kapi": "Kartsakhi",
+      "karsi_konum": "Kartsakhi, Ahılkelek, Samtshe-Cavaheti",
+      "durum": "Açık"
+    },
+    {
+      "kapi": "Sarp",
+      "tur": "Karayolu",
+      "konum": "Sarp, Kemalpaşa, Artvin",
+      "acilis_kapanis": "31 Ağustos 1988",
+      "komsu_ulke": "Gürcistan",
+      "karsi_kapi": "Sarpi",
+      "karsi_konum": "Sarpi, Helvaçauri Belediyesi, Acara",
+      "durum": "Açık"
+    },
+    {
+      "kapi": "Dilucu",
+      "tur": "Karayolu",
+      "konum": "Gödekli, Aralık, Iğdır",
+      "acilis_kapanis": "20 Mayıs 1992",
+      "komsu_ulke": "Azerbaycan (Nahçıvan)",
+      "karsi_kapi": "Sederek",
+      "karsi_konum": "Sederek, Sederek Rayonu, Nahçıvan",
+      "durum": "Açık"
+    },
+    {
+      "kapi": "Gürbulak",
+      "tur": "Karayolu",
+      "konum": "Gürbulak, Doğubayazıt, Ağrı",
+      "acilis_kapanis": "4 Eylül 1953",
+      "komsu_ulke": "İran",
+      "karsi_kapi": "Bazergan",
+      "karsi_konum": "Bazergan, Bazergan bahşı, Maku şehristanı, Batı Azerbaycan Eyaleti",
+      "durum": "Açık"
+    },
+    {
+      "kapi": "Kapıköy",
+      "tur": "Karayolu",
+      "konum": "Kapıköy, Saray, Van",
+      "acilis_kapanis": "16 Nisan 2011",
+      "komsu_ulke": "İran",
+      "karsi_kapi": "Razi",
+      "karsi_konum": "Razi, Kotur dehestanı, Kotur bahşı, Hoy şehristanı, Batı Azerbaycan Eyaleti",
+      "durum": "Açık"
+    },
+    {
+      "kapi": "Esendere",
+      "tur": "Karayolu",
+      "konum": "Yüksekova, Hakkâri",
+      "acilis_kapanis": "15 Eylül 1964",
+      "komsu_ulke": "İran",
+      "karsi_kapi": "Sero",
+      "karsi_konum": "Sero, Sumay-e Beradust bahşı, Urmiye şehristanı, Batı Azerbaycan Eyaleti",
+      "durum": "Açık"
+    },
+    {
+      "kapi": "Karkamış",
+      "tur": "Karayolu",
+      "konum": "Gaziantep",
+      "acilis_kapanis": "4 Eylül 1953",
+      "komsu_ulke": "Suriye",
+      "karsi_kapi": "Cerablus",
+      "karsi_konum": "Cerablus",
+      "durum": "Açık"
+    },
+    {
+      "kapi": "Şemdinli-Derecik",
+      "tur": "Karayolu",
+      "konum": "Hakkâri",
+      "acilis_kapanis": "14 Şubat 2011",
+      "komsu_ulke": "Irak",
+      "karsi_kapi": "?",
+      "karsi_konum": "?",
+      "durum": "Açık"
+    },
+    {
+      "kapi": "Çukurca-Üzümlü",
+      "tur": "Karayolu",
+      "konum": "Hakkâri",
+      "acilis_kapanis": "7 Mayıs 2015",
+      "komsu_ulke": "Irak",
+      "karsi_kapi": "?",
+      "karsi_konum": "?",
+      "durum": "Açık"
+    },
+    {
+      "kapi": "Yayladağı",
+      "tur": "Karayolu",
+      "konum": "Yayladağı, Hatay",
+      "acilis_kapanis": "4 Eylül 1953",
+      "komsu_ulke": "Suriye",
+      "karsi_kapi": "Keseb",
+      "karsi_konum": "Keseb",
+      "durum": "Açık"
+    },
+    {
+      "kapi": "Cilvegözü",
+      "tur": "Karayolu",
+      "konum": "Reyhanlı, Hatay",
+      "acilis_kapanis": "4 Eylül 1953",
+      "komsu_ulke": "Suriye",
+      "karsi_kapi": "Bab el-Hava",
+      "karsi_konum": "?",
+      "durum": "Açık"
+    },
+    {
+      "kapi": "Öncüpınar",
+      "tur": "Karayolu",
+      "konum": "Kilis",
+      "acilis_kapanis": "4 Eylül 1953",
+      "komsu_ulke": "Suriye",
+      "karsi_kapi": "Bab es-Selame",
+      "karsi_konum": "Azez",
+      "durum": "Açık"
+    },
+    {
+      "kapi": "Çobanbey",
+      "tur": "Karayolu",
+      "konum": "Kilis",
+      "acilis_kapanis": "8 Şubat 2013",
+      "komsu_ulke": "Suriye",
+      "karsi_kapi": "Al-Raʿi",
+      "karsi_konum": "Çobanbey (Al-Raʿi), El-Bab, El-Bab ilçesi, Halep ili",
+      "durum": "Açık"
+    },
+    {
+      "kapi": "Nusaybin",
+      "tur": "Karayolu",
+      "konum": "Mardin",
+      "acilis_kapanis": "4 Eylül 1953",
+      "komsu_ulke": "Suriye",
+      "karsi_kapi": "Kamışlı",
+      "karsi_konum": "Kamışlı, Haseke ilçesi, Haseke ili",
+      "durum": "Kapalı"
+    },
+    {
+      "kapi": "Şenyurt",
+      "tur": "Karayolu",
+      "konum": "Mardin",
+      "acilis_kapanis": "4 Eylül 1953",
+      "komsu_ulke": "Suriye",
+      "karsi_kapi": "Derbesiye",
+      "karsi_konum": "Derbesiye",
+      "durum": "Kapalı"
+    },
+    {
+      "kapi": "Akçakale",
+      "tur": "Karayolu",
+      "konum": "Şanlıurfa",
+      "acilis_kapanis": "16 Ekim 1974",
+      "komsu_ulke": "Suriye",
+      "karsi_kapi": "Tel Abyad",
+      "karsi_konum": "Tel Abyad",
+      "durum": "Açık"
+    },
+    {
+      "kapi": "Ceylanpınar",
+      "tur": "Karayolu",
+      "konum": "Şanlıurfa",
+      "acilis_kapanis": "26 Mart 1999",
+      "komsu_ulke": "Suriye",
+      "karsi_kapi": "Resulayn",
+      "karsi_konum": "Resulayn",
+      "durum": "Açık"
+    },
+    {
+      "kapi": "Mürşitpınar",
+      "tur": "Karayolu",
+      "konum": "Şanlıurfa",
+      "acilis_kapanis": "8 Eylül 2010",
+      "komsu_ulke": "Suriye",
+      "karsi_kapi": "Ayn el-Arab",
+      "karsi_konum": "Ayn el-Arab",
+      "durum": "Kapalı (Sadece dini bayramlarda açık)"
+    },
+    {
+      "kapi": "Habur",
+      "tur": "Karayolu",
+      "konum": "Silopi, Şırnak",
+      "acilis_kapanis": "18 Temmuz 1969",
+      "komsu_ulke": "Irak",
+      "karsi_kapi": "Zaho-İbrahim Halil",
+      "karsi_konum": "?",
+      "durum": "Açık"
+    },
+    {
+      "kapi": "Gülyazı",
+      "tur": "Karayolu",
+      "konum": "Silopi, Şırnak",
+      "acilis_kapanis": "24 Ocak 2012",
+      "komsu_ulke": "Irak",
+      "karsi_kapi": "?",
+      "karsi_konum": "?",
+      "durum": "Kapalı"
+    },
+    {
+      "kapi": "Akyaka",
+      "tur": "Karayolu",
+      "konum": "Kars",
+      "acilis_kapanis": "1993",
+      "komsu_ulke": "Ermenistan",
+      "karsi_kapi": "Gümrü",
+      "karsi_konum": "Gümrü",
+      "durum": "Kapalı"
+    },
+    {
+      "kapi": "Alican",
+      "tur": "Karayolu",
+      "konum": "Karakoyunlu, Iğdır",
+      "acilis_kapanis": "1993",
+      "komsu_ulke": "Ermenistan",
+      "karsi_kapi": "Margara",
+      "karsi_konum": "?",
+      "durum": "Kapalı"
+    },
+    {
+      "kapi": "Borualan",
+      "tur": "Karayolu",
+      "konum": "Iğdır",
+      "acilis_kapanis": "1 Ocak 1985",
+      "komsu_ulke": "İran",
+      "karsi_kapi": "?",
+      "karsi_konum": "?",
+      "durum": "Kapalı"
+    },
+    {
+      "kapi": "Zeytindalı",
+      "tur": "Karayolu",
+      "konum": "Hatay",
+      "acilis_kapanis": "2019",
+      "komsu_ulke": "Suriye",
+      "karsi_kapi": "Hamam",
+      "karsi_konum": "Cinderes, Afrin",
+      "durum": "Açık"
+    },
+    {
+      "kapi": "Akyaka",
+      "tur": "Demiryolu",
+      "konum": "Kars",
+      "acilis_kapanis": "04.09.1953 - 11.07.1993",
+      "komsu_ulke": "Ermenistan",
+      "karsi_kapi": "Ahuryan",
+      "karsi_konum": "Gümrü",
+      "durum": "Kapalı"
+    },
+    {
+      "kapi": "Kapıkule",
+      "tur": "Demiryolu",
+      "konum": "Edirne",
+      "acilis_kapanis": "01.04.1988",
+      "komsu_ulke": "Bulgaristan",
+      "karsi_kapi": "Kapitan Andreevo",
+      "karsi_konum": "Kapitan Andreevo, Svilengrad, Haskovo, Hasköy ili",
+      "durum": "Açık"
+    },
+    {
+      "kapi": "Çıldır-Aktaş",
+      "tur": "Demiryolu",
+      "konum": "Ardahan",
+      "acilis_kapanis": "18.10.2015",
+      "komsu_ulke": "Gürcistan",
+      "karsi_kapi": "Kartsakhi",
+      "karsi_konum": "Kartsakhi, Ahılkelek, Samtshe-Cavaheti",
+      "durum": "Açık"
+    },
+    {
+      "kapi": "Kapıköy",
+      "tur": "Demiryolu",
+      "konum": "Van",
+      "acilis_kapanis": "07.10.1971",
+      "komsu_ulke": "İran",
+      "karsi_kapi": "Razi",
+      "karsi_konum": "Razi, Kotur dehestanı, Kotur bahşı, Hoy şehristanı, Batı Azerbaycan Eyaleti",
+      "durum": "Açık"
+    },
+    {
+      "kapi": "Uzunköprü",
+      "tur": "Demiryolu",
+      "konum": "Edirne",
+      "acilis_kapanis": "04.09.1953",
+      "komsu_ulke": "Yunanistan",
+      "karsi_kapi": "Pythion",
+      "karsi_konum": "Pythion, Kumçiftliği, Evros ili",
+      "durum": "Açık"
+    },
+    {
+      "kapi": "İslahiye",
+      "tur": "Demiryolu",
+      "konum": "Gaziantep",
+      "acilis_kapanis": "04.09.1953",
+      "komsu_ulke": "Suriye",
+      "karsi_kapi": "Meydan-ı Ekbez",
+      "karsi_konum": "Meydan-ı Ekbez, Raco nahiyesi, Afrin ilçesi, Halep ili",
+      "durum": "Kapalı"
+    },
+    {
+      "kapi": "Çobanbey",
+      "tur": "Demiryolu",
+      "konum": "Kilis",
+      "acilis_kapanis": "04.09.1953",
+      "komsu_ulke": "Suriye",
+      "karsi_kapi": "Al-Raʿi",
+      "karsi_konum": "Çobanbey (Al-Raʿi), El-Bab, El-Bab ilçesi, Halep ili",
+      "durum": "Açık"
+    },
+    {
+      "kapi": "Nusaybin",
+      "tur": "Demiryolu",
+      "konum": "Mardin",
+      "acilis_kapanis": "04.09.1953",
+      "komsu_ulke": "Suriye",
+      "karsi_kapi": "Kamışlı",
+      "karsi_konum": "Kamışlı, Haseke ilçesi, Haseke ili",
+      "durum": "Kapalı"
+    }
+  ],
+  "meta": {
+    "title": "Türkiye'nin kara ve demiryolu gümrük kapıları - Free Download",
+    "description": "Türkiye'nin komşu ülkelerle olan karayolu ve demiryolu sınır gümrük kapıları: konum, açılış/kapanış tarihi, bağlandığı ülke, karşı taraftaki kapı ve konumu ile güncel durum (açık/kapalı). Contains 38 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Türkiye'nin kara ve demiryolu gümrük kapıları | ListBase",
+    "seo_description": "Download Türkiye'nin kara ve demiryolu gümrük kapıları — 38 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 38 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tr.wikipedia.org/wiki/Türkiye'nin_gümrük_kapıları_listesi"
+    ]
+  }
+}
