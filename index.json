@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-08T02:33:33.783Z",
-  "total_datasets": 660,
-  "total_records": 614979,
+  "generated": "2026-12-08T02:33:42.135Z",
+  "total_datasets": 661,
+  "total_records": 615330,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "math",
@@ -13234,6 +13234,30 @@
         "xlsx": {
           "name": "tr-yargitay-baskanlari_TR.xlsx",
           "size": 7995
+        }
+      }
+    },
+    {
+      "id": "tr-yargitay-uyeleri",
+      "name": "Yargıtay üyeleri (güncel)",
+      "category": "law",
+      "record_count": 351,
+      "columns": [
+        "ad",
+        "secilis_tarihi",
+        "gorev_sonu"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Yargıtay_(Türkiye)",
+      "updated": "2026-12",
+      "size": 40444,
+      "files": {
+        "csv": {
+          "name": "tr-yargitay-uyeleri_TR.csv",
+          "size": 13809
+        },
+        "xlsx": {
+          "name": "tr-yargitay-uyeleri_TR.xlsx",
+          "size": 15443
         }
       }
     },
