@@ -1,0 +1,3880 @@
+{
+  "id": "tr-fm-radyo-frekanslari-illere-gore",
+  "name": "Türkiye'de illere göre FM radyo istasyonları ve frekansları",
+  "title": "Türkiye'de illere göre FM radyo istasyonları ve frekansları",
+  "description": "İstanbul, Ankara, İzmir, Bursa ve Kocaeli'de yayın yapan FM radyo istasyonları: il, frekans (MHz), istasyon adı, verici konumu ve kaynakta belirtildiği durumlarda yayın türü ile verici gücü.",
+  "category": "entertainment",
+  "source": "https://tr.wikipedia.org/wiki/Türkiye'deki_radyo_istasyonları_listesi",
+  "source_url": "https://tr.wikipedia.org/wiki/Türkiye'deki_radyo_istasyonları_listesi",
+  "updated": "2026-12",
+  "record_count": 478,
+  "columns": [
+    {
+      "key": "il",
+      "label": "Il",
+      "type": "string"
+    },
+    {
+      "key": "frekans_mhz",
+      "label": "Frekans Mhz",
+      "type": "number"
+    },
+    {
+      "key": "istasyon",
+      "label": "Istasyon",
+      "type": "string"
+    },
+    {
+      "key": "verici_konumu",
+      "label": "Verici Konumu",
+      "type": "string"
+    },
+    {
+      "key": "yayin_turu",
+      "label": "Yayin Turu",
+      "type": "string"
+    },
+    {
+      "key": "verici_gucu",
+      "label": "Verici Gucu",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 95.9,
+      "istasyon": "Gerçek Radyo",
+      "verici_konumu": "Avcılar",
+      "yayin_turu": "Arabesk müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 99.1,
+      "istasyon": "Küpe FM",
+      "verici_konumu": "Çatalca",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 101.5,
+      "istasyon": "TRT FM",
+      "verici_konumu": "Çatalca",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 87.6,
+      "istasyon": "TRT Radyo Arapça",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Arapça yayın",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 87.8,
+      "istasyon": "24 Radyo",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Haber, 24 TV ile ortak yayın",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 88,
+      "istasyon": "Radyo 34",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Türkçe pop, arabesk müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 88.2,
+      "istasyon": "TRT Radyo 3",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Dünya müzikleri; klasik, caz, pop, rock müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 88.4,
+      "istasyon": "Lalegül FM",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Dinî yayınlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 88.6,
+      "istasyon": "İstanbul FM",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 88.8,
+      "istasyon": "A Haber Radyo",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Haber",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 89,
+      "istasyon": "JoyTürk",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Türkçe pop, slow müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 89.2,
+      "istasyon": "Alem FM",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Türkçe pop müzik, radyo programları",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 89.4,
+      "istasyon": "Kalp FM",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Türkçe slow müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 89.6,
+      "istasyon": "Kafa Radyo",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Konuşan radyo, pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 89.8,
+      "istasyon": "Show Radyo",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Türkçe pop müzik, radyo programları",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 90,
+      "istasyon": "Radyo Viva",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 90.2,
+      "istasyon": "A Haber Radyo",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Haber",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 90.4,
+      "istasyon": "Habertürk Radyo",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Haber",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 90.6,
+      "istasyon": "Radyo 2000",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Arabesk müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 90.8,
+      "istasyon": "Süper FM",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 91,
+      "istasyon": "Radyo Alaturka",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Türk sanat müziği",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 91.2,
+      "istasyon": "Radyo 45'lik",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Nostaljik Türkçe pop",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 91.4,
+      "istasyon": "TRT FM",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 91.6,
+      "istasyon": "Kiss FM",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Yabancı pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 91.8,
+      "istasyon": "İstanbul'un Sesi",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Arabesk, fantezi müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 92,
+      "istasyon": "Kral FM",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Arabesk müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 92.2,
+      "istasyon": "Radyo Gol",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Spor yayınları",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 92.4,
+      "istasyon": "Lig Radyo",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Spor yayınları",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 92.6,
+      "istasyon": "CNN Türk Radyo",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Haber, CNN Türk TV ile ortak yayın",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 92.8,
+      "istasyon": "Bloomberg HT Radyo",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Ekonomi, haber & Yabancı müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 93,
+      "istasyon": "A Spor Radyo",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Spor yayınları",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 93.2,
+      "istasyon": "TGRT FM",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Haber, radyo programları",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 93.6,
+      "istasyon": "Radyo Turkuvaz",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 93.8,
+      "istasyon": "Radio FG",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Elektronik müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 94,
+      "istasyon": "Radyo Mars",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Türkçe rap müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 94.2,
+      "istasyon": "Türkiye Polis Radyosu",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Her türde müzik, karma yayınlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 94.4,
+      "istasyon": "Radyo Ekin",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Türk halk müziği",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 94.6,
+      "istasyon": "Misk FM",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Arapça yayın",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 94.8,
+      "istasyon": "Kral Pop Radyo",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 95.2,
+      "istasyon": "Diyanet Risalet Radyo",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Dinî yayınlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 95.4,
+      "istasyon": "Slow Türk",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Türkçe slow müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 95.6,
+      "istasyon": "TRT Radyo 1",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Çeşitli radyo programları",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 95.8,
+      "istasyon": "TRT World Radio",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "İngilizce programlar, haberler",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 96,
+      "istasyon": "Lounge FM",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "\"Lounge\" müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 96.2,
+      "istasyon": "Radyo Eksen",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Yabancı rock ve metal müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 96.6,
+      "istasyon": "Yön Radyo",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Türküler, Türk halk müziği",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 96.8,
+      "istasyon": "Yakut FM",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Dinî yayınlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 97,
+      "istasyon": "Radyo Fenerbahçe",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Fenerbahçe SK ile ilgili yayınlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 97.2,
+      "istasyon": "Metro FM",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Yabancı pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 97.6,
+      "istasyon": "Radyo Trio",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 97.8,
+      "istasyon": "Radyo Sputnik",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Çeşitli programlar, haber",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 98,
+      "istasyon": "Diyanet Radyo",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Dinî yayınlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 98.2,
+      "istasyon": "Karadeniz FM",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Karadeniz müzikleri",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 98.4,
+      "istasyon": "Best FM",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Nostaljik Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 98.6,
+      "istasyon": "NR1 Türk FM",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 98.8,
+      "istasyon": "Star Artı FM",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Arabesk-fantezi müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 99.2,
+      "istasyon": "Pal Nostalji",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Nostaljik Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 99.4,
+      "istasyon": "Sout al Khaleej FM",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Arapça yayın",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 99.6,
+      "istasyon": "TRT Radyo Haber",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Haber",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 99.8,
+      "istasyon": "Power Türk FM",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 100,
+      "istasyon": "Power FM",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Yabancı pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 100.2,
+      "istasyon": "Radyo Boombox",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Türkçe rap müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 100.4,
+      "istasyon": "Radyo Fenomen",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Yabancı pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 100.6,
+      "istasyon": "Joy FM",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Easy listening",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 101,
+      "istasyon": "Fenomen Türk",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 101.2,
+      "istasyon": "Semerkand Radyo",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Dinî yayınlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 101.4,
+      "istasyon": "CGTN Türk",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Dünya müziği",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 101.6,
+      "istasyon": "TRT Nağme",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Türk sanat müziği",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 101.8,
+      "istasyon": "Radyo Mega",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 102,
+      "istasyon": "TVNET Radyo",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Haber",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 102.2,
+      "istasyon": "Seyr FM",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Dinî yayınlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 102.4,
+      "istasyon": "NR1 FM",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Yabancı pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 102.6,
+      "istasyon": "Radyo Fıtrat",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Dinî yayınlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 102.8,
+      "istasyon": "NTV Radyo",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Haber, radyo programları & müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 103,
+      "istasyon": "Meteorolojinin Sesi Radyosu",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Hava durumu haberleri & canlı bağlantılar, müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 103.2,
+      "istasyon": "Özel FM",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Dinî yayınlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 103.4,
+      "istasyon": "TRT Türkü",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Türk halk müziği",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 103.6,
+      "istasyon": "Radyo Light",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Dinî yayınlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 103.8,
+      "istasyon": "X Radio",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Türkçe rap müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 104,
+      "istasyon": "Radyo D",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 104.2,
+      "istasyon": "Radyo Trafik İstanbul",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "İstanbul trafik bilgileri, müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 104.4,
+      "istasyon": "Radyo Ava",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Farsça yayın",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 104.6,
+      "istasyon": "Radyo 7",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Türkçe müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 104.8,
+      "istasyon": "Pal Doğa",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Türk halk müziği",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 105,
+      "istasyon": "Erkam Radyo",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Dinî yayınlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 105.2,
+      "istasyon": "Vav Radyo",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Dinî yayınlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 105.4,
+      "istasyon": "HT Spor",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Spor yayınları",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 105.6,
+      "istasyon": "Baba Radyo",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Arabesk müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 105.8,
+      "istasyon": "ST Endüstri Radyo",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Sanayi & iş dünyası konulu programlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 106,
+      "istasyon": "Pal Station",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Yabancı pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 106.2,
+      "istasyon": "Virgin Radio",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Türkçe rap müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 106.4,
+      "istasyon": "Diyanet Kur'an Radyo",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Dinî yayınlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 106.6,
+      "istasyon": "Pal FM",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 106.8,
+      "istasyon": "Radyo Bir",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 107,
+      "istasyon": "Radyo Seymen",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Ankara havaları",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 107.2,
+      "istasyon": "Radyo Spor",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Spor yayınları",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 107.4,
+      "istasyon": "Radyo Voyage",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "\"New age\" dünya müzikleri",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 107.6,
+      "istasyon": "Akra FM",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Dinî yayınlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 107.8,
+      "istasyon": "TRT Kurdî Radyo",
+      "verici_konumu": "K. Çamlıca",
+      "yayin_turu": "Kürtçe yayınlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 89.7,
+      "istasyon": "Küpe FM",
+      "verici_konumu": "Silivri",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 102.3,
+      "istasyon": "Metropol FM",
+      "verici_konumu": "Silivri",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 87.9,
+      "istasyon": "Bizim FM",
+      "verici_konumu": "Şile",
+      "yayin_turu": "Türkçe müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İstanbul",
+      "frekans_mhz": 93.9,
+      "istasyon": "TRT FM",
+      "verici_konumu": "Şile",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 87.5,
+      "istasyon": "Kafa Radyo",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Konuşan radyo, pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 87.7,
+      "istasyon": "Pal FM",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 88,
+      "istasyon": "TRT FM",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 88.2,
+      "istasyon": "Diyanet Kur'an Radyo",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Dinî yayınlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 88.4,
+      "istasyon": "Radyo Trafik Ankara",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Ankara trafik bilgileri",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 88.6,
+      "istasyon": "Radyo Karadeniz",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Türkçe karma müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 88.8,
+      "istasyon": "Show Radyo",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Türkçe pop müzik, programlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 89,
+      "istasyon": "CNN Türk Radyo",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Haber, CNN Türk TV ile ortak yayın",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 89.2,
+      "istasyon": "Dost FM",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Dinî yayınlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 89.4,
+      "istasyon": "Radyo Bek",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Türk sanat müziği",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 89.6,
+      "istasyon": "Radyo Bilim",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Yabancı pop, rock müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 89.8,
+      "istasyon": "Radyo 7",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Türkçe müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 90,
+      "istasyon": "A Haber Radyo",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Haber",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 90.2,
+      "istasyon": "Radyo Turkuvaz",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 90.4,
+      "istasyon": "Habertürk Radyo",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Haber",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 90.6,
+      "istasyon": "Radyo Gimsa",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Türkçe karma müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 90.8,
+      "istasyon": "Süper FM",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 91,
+      "istasyon": "Radyo İLEF",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Ankara Üniversitesi İletişim Fakültesi Radyosu",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 91.2,
+      "istasyon": "TRT Radyo 3",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Dünya müzikleri; klasik, caz, pop, rock müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 91.4,
+      "istasyon": "Pal Nostalji",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Nostaljik Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 91.6,
+      "istasyon": "Kalp FM",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Türkçe slow müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 91.8,
+      "istasyon": "Hedef Radyo",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Dinî yayınlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 92,
+      "istasyon": "Radyo Durak",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Ankara havaları",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 92.2,
+      "istasyon": "Radyo Seymen",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Ankara havaları",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 92.4,
+      "istasyon": "Meteorolojinin Sesi Radyosu",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Hava durumu haberleri & canlı bağlantılar, müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 92.7,
+      "istasyon": "Radyo Ses",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Dinî yayınlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 93,
+      "istasyon": "Radyo Vizyon",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 93.3,
+      "istasyon": "TRT Radyo 1",
+      "verici_konumu": "Elmadağ",
+      "yayin_turu": "Çeşitli radyo programları",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 93.6,
+      "istasyon": "Radyo Viva",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 93.8,
+      "istasyon": "Radyo 45'lik",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Nostaljik Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 94,
+      "istasyon": "Diyanet Risalet Radyo",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Dinî yayınlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 94.2,
+      "istasyon": "Radyo Beyaz",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 94.4,
+      "istasyon": "Ankara Polis Radyosu",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Türk sanat müziği",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 94.6,
+      "istasyon": "Diyanet Radyo",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Dinî yayınlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 94.8,
+      "istasyon": "Virgin Radio",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Türkçe rap müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 95,
+      "istasyon": "TRT Radyo Haber",
+      "verici_konumu": "Elmadağ",
+      "yayin_turu": "Haber",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 95.3,
+      "istasyon": "Slow Türk",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Türkçe slow müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 95.5,
+      "istasyon": "Türkiye Polis Radyosu",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Her türde müzik, karma yayınlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 95.8,
+      "istasyon": "Max FM",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Yabancı pop, rock müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 96,
+      "istasyon": "Ostim Radyo",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Türk halk müziği",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 96.2,
+      "istasyon": "Radyo Sputnik",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Çeşitli programlar, haber",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 96.4,
+      "istasyon": "A Spor Radyo",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Spor yayınları",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 96.6,
+      "istasyon": "Radyo Bilkent",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Bilkent Üniversitesi Radyosu",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 96.8,
+      "istasyon": "Park FM",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Arabesk, fantezi müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 97,
+      "istasyon": "Radyo Mars",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Türkçe rap müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 97.2,
+      "istasyon": "Metro FM",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Yabancı pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 97.5,
+      "istasyon": "NR1 Türk FM",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 97.7,
+      "istasyon": "Radyo Spor",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Spor yayınları",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 98,
+      "istasyon": "Radyo Shema",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Yabancı müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 98.3,
+      "istasyon": "Best FM",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Nostaljik Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 98.6,
+      "istasyon": "TRT Türkü",
+      "verici_konumu": "Elmadağ",
+      "yayin_turu": "Türk halk müziği",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 98.8,
+      "istasyon": "Radyo Fenomen",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Yabancı pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 99.1,
+      "istasyon": "Radyo Banko",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Ankara havaları",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 99.3,
+      "istasyon": "Pal Station",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Yabancı pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 99.5,
+      "istasyon": "Fenomen Türk",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 99.7,
+      "istasyon": "A Haber Radyo",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Haber",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 100,
+      "istasyon": "Power FM",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Yabancı pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 100.3,
+      "istasyon": "TRT FM",
+      "verici_konumu": "Elmadağ",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 100.5,
+      "istasyon": "İmaj Pop",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 100.7,
+      "istasyon": "ST Endüstri Radyo",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Sanayi & iş dünyası konulu programlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 100.9,
+      "istasyon": "Pal Doğa",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Türk halk müziği",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 101.1,
+      "istasyon": "Radyo Megasite",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Arabesk müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 101.3,
+      "istasyon": "Vav Radyo",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Dinî yayınlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 101.5,
+      "istasyon": "Number 1 FM",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Yabancı pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 101.8,
+      "istasyon": "Kral Pop Radyo",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 102.1,
+      "istasyon": "Aşk FM",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Arabesk müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 102.4,
+      "istasyon": "Kral FM",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Arabesk müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 102.6,
+      "istasyon": "Radyo Mega",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 102.8,
+      "istasyon": "TRT Nağme",
+      "verici_konumu": "Elmadağ",
+      "yayin_turu": "Türk sanat müziği",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 103.1,
+      "istasyon": "Radyo ODTÜ",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Orta Doğu Teknik Üniversitesi Radyosu",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 103.4,
+      "istasyon": "Heart FM",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Yabancı pop, slow müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 103.6,
+      "istasyon": "TRT Türkü",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Türk halk müziği",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 103.8,
+      "istasyon": "Radyo Su",
+      "verici_konumu": "Şentepe",
+      "yayin_turu": "Arabesk, fantezi müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 104,
+      "istasyon": "Radyo D",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 104.2,
+      "istasyon": "Radyo Başkent",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Başkent Üniversitesi Radyosu",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 104.4,
+      "istasyon": "TGRT FM",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Haber, radyo programları",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 104.7,
+      "istasyon": "NTV Radyo",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Haber, radyo programları & müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 104.9,
+      "istasyon": "Erkam Radyo",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Dinî yayınlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 105.1,
+      "istasyon": "Radyo Özgür",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Türk halk müziği",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 105.3,
+      "istasyon": "Alem FM",
+      "verici_konumu": "Şentepe",
+      "yayin_turu": "Türkçe pop müzik, radyo programları",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 105.6,
+      "istasyon": "TRT World Radio",
+      "verici_konumu": "Elmadağ",
+      "yayin_turu": "İngilizce programlar, haberler",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 105.8,
+      "istasyon": "Semerkand Radyo",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Dinî yayınlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 106,
+      "istasyon": "Joytürk",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Türkçe pop, slow müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 106.3,
+      "istasyon": "Lalegül FM",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Dinî yayınlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 106.5,
+      "istasyon": "Joy FM",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Easy listening",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 106.7,
+      "istasyon": "Radyo Nabız",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Sağlık programları & müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 106.9,
+      "istasyon": "Power Türk",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Türkçe pop müzik",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 107.1,
+      "istasyon": "Radyo Avrasya Türk",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Türk müziği",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 107.4,
+      "istasyon": "Akra FM",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Dinî yayınlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 107.6,
+      "istasyon": "24 Radyo",
+      "verici_konumu": "Çaldağ",
+      "yayin_turu": "Haber, 24 TV ile ortak yayın",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Ankara",
+      "frekans_mhz": 107.8,
+      "istasyon": "TRT Kurdî Radyo",
+      "verici_konumu": "Şentepe",
+      "yayin_turu": "Kürtçe yayınlar",
+      "verici_gucu": ""
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 87.5,
+      "istasyon": "Lider FM",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 87.7,
+      "istasyon": "Slow Türk",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 88,
+      "istasyon": "TRT Radyo 3",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 88.3,
+      "istasyon": "Erkam Radyo",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 88.5,
+      "istasyon": "Radyo Kordelya",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 89,
+      "istasyon": "Radyo 35",
+      "verici_konumu": "Dede Dağı",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 89.3,
+      "istasyon": "Alem FM",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 89.6,
+      "istasyon": "Show Radyo",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 89.8,
+      "istasyon": "TRT Nağme",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 90,
+      "istasyon": "İmbat FM",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 90.3,
+      "istasyon": "Diyanet Kur'an Radyo",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 90.5,
+      "istasyon": "Number 1 FM",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 90.8,
+      "istasyon": "Süper FM",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 91,
+      "istasyon": "Radyo Sputnik",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 91.2,
+      "istasyon": "TRT FM",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 91.5,
+      "istasyon": "Radyo Spor",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 91.8,
+      "istasyon": "Radyo Bro",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 92,
+      "istasyon": "TGRT FM",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 92.2,
+      "istasyon": "Dada Radyo",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 92.4,
+      "istasyon": "Meteorolojinin Sesi Radyosu",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 92.7,
+      "istasyon": "Radyo Ege",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 93,
+      "istasyon": "Radyo Seymen",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 93.3,
+      "istasyon": "Can Radyo",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 93.6,
+      "istasyon": "Batı Radyo",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 94,
+      "istasyon": "TRT Kurdî Radyo",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 94.2,
+      "istasyon": "İmbat Haber",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 94.5,
+      "istasyon": "Lalegül FM",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 94.7,
+      "istasyon": "TRT Radyo 1",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 95.2,
+      "istasyon": "A Haber Radyo",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 95.4,
+      "istasyon": "Ege FM",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 95.6,
+      "istasyon": "NTV Radyo",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 95.9,
+      "istasyon": "NR1 Türk",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 96.2,
+      "istasyon": "Kral FM",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 96.5,
+      "istasyon": "Kordon FM",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 96.7,
+      "istasyon": "Türkiye Polis Radyosu",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw,"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 96.9,
+      "istasyon": "Akra FM",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 97.2,
+      "istasyon": "Metro FM",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 97.7,
+      "istasyon": "Joy FM",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 98,
+      "istasyon": "Radyo Fenomen",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 98.4,
+      "istasyon": "Best FM",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 98.6,
+      "istasyon": "Radyo Mars",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 98.8,
+      "istasyon": "Diyanet Radyo",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 99.1,
+      "istasyon": "TRT Radyo Haber",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 99.3,
+      "istasyon": "Pal Nostalji",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 99.5,
+      "istasyon": "Fenomen Türk",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 99.7,
+      "istasyon": "Habertürk Radyo",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 100,
+      "istasyon": "Power FM",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 100.2,
+      "istasyon": "A Spor Radyo",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 100.5,
+      "istasyon": "TRT Türkü",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 100.8,
+      "istasyon": "Radyo Ege Kampüs",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 101,
+      "istasyon": "Radyo Turkuvaz",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 101.3,
+      "istasyon": "Radyo 7",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 101.8,
+      "istasyon": "Buca FM",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 102,
+      "istasyon": "Kafa Radyo",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 102.3,
+      "istasyon": "Semerkand Radyo",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 102.5,
+      "istasyon": "Radyo Trafik İzmir",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 102.8,
+      "istasyon": "Bayram FM",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 103.1,
+      "istasyon": "Virgin Radio (Türkiye)",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 103.4,
+      "istasyon": "Romantik Türk",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 103.7,
+      "istasyon": "Kalp FM",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 104,
+      "istasyon": "Radyo D",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 104.3,
+      "istasyon": "A Haber Radyo",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 104.5,
+      "istasyon": "Diyanet Risalet Radyo",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 105,
+      "istasyon": "Power Türk",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 105.3,
+      "istasyon": "Radio Port",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 105.5,
+      "istasyon": "Radyo Viva",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 105.7,
+      "istasyon": "Radyo Mega",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 106,
+      "istasyon": "Joy Türk",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 106.3,
+      "istasyon": "Kral Pop",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 106.5,
+      "istasyon": "CNN Türk Radyo",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 106.7,
+      "istasyon": "Vav Radyo",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 107,
+      "istasyon": "Radyo 45'lik",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 107.3,
+      "istasyon": "Pal Station",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 107.6,
+      "istasyon": "24 Radyo",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 107.9,
+      "istasyon": "Radyo Pause",
+      "verici_konumu": "Yamanlar",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 95,
+      "istasyon": "Radyo Sahil",
+      "verici_konumu": "Aliağa",
+      "yayin_turu": "",
+      "verici_gucu": "2,5 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 88.7,
+      "istasyon": "TRT Nağme",
+      "verici_konumu": "Karaburun",
+      "yayin_turu": "",
+      "verici_gucu": "5 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 90.8,
+      "istasyon": "TRT Radyo 1",
+      "verici_konumu": "Karaburun",
+      "yayin_turu": "",
+      "verici_gucu": "5 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 93.8,
+      "istasyon": "TRT FM",
+      "verici_konumu": "Karaburun",
+      "yayin_turu": "",
+      "verici_gucu": "5 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 98.2,
+      "istasyon": "Radyo Turkuvaz",
+      "verici_konumu": "Karaburun",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 100.2,
+      "istasyon": "TRT Radyo Haber",
+      "verici_konumu": "Karaburun",
+      "yayin_turu": "",
+      "verici_gucu": "5 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 101.6,
+      "istasyon": "TRT Türkü",
+      "verici_konumu": "Karaburun",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "İzmir",
+      "frekans_mhz": 104.7,
+      "istasyon": "Radyo Sahil Güvenlik",
+      "verici_konumu": "Karaburun",
+      "yayin_turu": "",
+      "verici_gucu": "15 kw"
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 88.6,
+      "istasyon": "Kalp FM",
+      "verici_konumu": "İnegöl",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 90.7,
+      "istasyon": "Radyo 45'lik",
+      "verici_konumu": "İnegöl",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 91.3,
+      "istasyon": "TRT Radyo Haber",
+      "verici_konumu": "İnegöl",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 92.4,
+      "istasyon": "Radyo Gençses",
+      "verici_konumu": "İnegöl",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 93.6,
+      "istasyon": "Diyanet Radyo",
+      "verici_konumu": "İnegöl",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 95.5,
+      "istasyon": "TRT FM",
+      "verici_konumu": "İnegöl",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 97.5,
+      "istasyon": "TRT Radyo 1",
+      "verici_konumu": "İnegöl",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 98.1,
+      "istasyon": "A Haber Radyo",
+      "verici_konumu": "İnegöl",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 99.5,
+      "istasyon": "TRT Nağme",
+      "verici_konumu": "İnegöl",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 100.2,
+      "istasyon": "Vav Radyo",
+      "verici_konumu": "İnegöl",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 101,
+      "istasyon": "TRT Türkü",
+      "verici_konumu": "İnegöl",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 101.6,
+      "istasyon": "Türkiye Polis Radyosu",
+      "verici_konumu": "İnegöl",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 102.1,
+      "istasyon": "Deniz FM",
+      "verici_konumu": "İnegöl",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 102.6,
+      "istasyon": "Semerkand Radyo",
+      "verici_konumu": "İnegöl",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 105,
+      "istasyon": "Erkam Radyo",
+      "verici_konumu": "İnegöl",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 107.6,
+      "istasyon": "Akra FM",
+      "verici_konumu": "İnegöl",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 90.3,
+      "istasyon": "Karacabey FM",
+      "verici_konumu": "Karacabey",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 106.9,
+      "istasyon": "Yörem FM",
+      "verici_konumu": "Karacabey",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 87.6,
+      "istasyon": "Habertürk Radyo",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 87.9,
+      "istasyon": "TRT Radyo 1",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 88.1,
+      "istasyon": "CNN Türk Radyo",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 88.3,
+      "istasyon": "Sancak FM",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 88.6,
+      "istasyon": "Kalp FM",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 88.8,
+      "istasyon": "A Haber Radyo",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 89.2,
+      "istasyon": "Alem FM",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 89.5,
+      "istasyon": "Radyo Şampiyon",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 89.8,
+      "istasyon": "Show Radyo",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 90,
+      "istasyon": "Radyo Viva",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 90.2,
+      "istasyon": "TRT Kurdi Radyo",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 90.5,
+      "istasyon": "Olay FM",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 90.8,
+      "istasyon": "Süper FM",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 91.1,
+      "istasyon": "TRT Radyo 3",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 91.3,
+      "istasyon": "Radyo 24 Bursa",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 91.5,
+      "istasyon": "Virgin Radio",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 91.7,
+      "istasyon": "Uludağ FM",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 92,
+      "istasyon": "Kral FM",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 92.3,
+      "istasyon": "Lig Radyo",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 92.6,
+      "istasyon": "Radyoaktif",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 92.9,
+      "istasyon": "A Spor Radyo",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 93.2,
+      "istasyon": "TGRT FM",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 93.4,
+      "istasyon": "Kafa Radyo",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 93.7,
+      "istasyon": "Diyanet Kur'an Radyo",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 94,
+      "istasyon": "Radyo Spor",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 94.2,
+      "istasyon": "Bursa'da Bugün",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 94.4,
+      "istasyon": "Radyo Türk",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 94.7,
+      "istasyon": "Fenomen Türk",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 94.9,
+      "istasyon": "TRT Nağme",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 95.1,
+      "istasyon": "TRT FM",
+      "verici_konumu": "Uludağ",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 95.4,
+      "istasyon": "Radyo Bu",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 95.6,
+      "istasyon": "Radyo S",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 95.9,
+      "istasyon": "Lalegül FM",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 96.3,
+      "istasyon": "Radyo 16",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 96.7,
+      "istasyon": "TRT Nağme",
+      "verici_konumu": "Uludağ",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 97,
+      "istasyon": "Radyo Fenerbahçe",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 97.2,
+      "istasyon": "Metro FM",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 97.6,
+      "istasyon": "Radyo Trio",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 97.9,
+      "istasyon": "Diyanet Radyo",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 98.2,
+      "istasyon": "Diyanet Risalet Radyo",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 98.4,
+      "istasyon": "Best FM",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 98.6,
+      "istasyon": "NR1 Türk",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 98.9,
+      "istasyon": "TRT FM",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 99.1,
+      "istasyon": "Radyo Line",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 99.3,
+      "istasyon": "Radyo Vizyon",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 99.5,
+      "istasyon": "TRT Türkü",
+      "verici_konumu": "Uludağ",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 99.8,
+      "istasyon": "Power Türk",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 100,
+      "istasyon": "Power FM",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 100.2,
+      "istasyon": "Vav Radyo",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 100.4,
+      "istasyon": "Radyo Fenomen",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 100.7,
+      "istasyon": "Radyo Turkuvaz",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 100.9,
+      "istasyon": "Kral Pop",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 101.2,
+      "istasyon": "Semerkand Radyo",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 101.4,
+      "istasyon": "Radyo Sputnik",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 101.6,
+      "istasyon": "Türkiye Polis Radyosu",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 101.9,
+      "istasyon": "Radyo Karadenizim",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 102.2,
+      "istasyon": "TRT Radyo Haber",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 102.4,
+      "istasyon": "Number One FM",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 102.6,
+      "istasyon": "Slow Türk",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 102.8,
+      "istasyon": "NTV Radyo",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 103,
+      "istasyon": "Meteorolojinin Sesi Radyosu",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 103.3,
+      "istasyon": "Radyo 45'lik",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 103.5,
+      "istasyon": "TRT Türkü",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 103.7,
+      "istasyon": "24 Radyo",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 104,
+      "istasyon": "Radyo D",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 104.3,
+      "istasyon": "Bursa Karadeniz FM",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 104.6,
+      "istasyon": "Radyo 7",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 105,
+      "istasyon": "Erkam Radyo",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 105.3,
+      "istasyon": "Radyo Venüs",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 105.5,
+      "istasyon": "Bursa FM",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 105.7,
+      "istasyon": "Pal Nostalji",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 106,
+      "istasyon": "Radyo Efebey",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 106.2,
+      "istasyon": "Joy Türk",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 106.4,
+      "istasyon": "Radyo Mars",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 106.7,
+      "istasyon": "Bayram FM",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 107.1,
+      "istasyon": "İstanbul FM",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 107.3,
+      "istasyon": "Radyo Nida",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 107.6,
+      "istasyon": "Akra FM",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 107.9,
+      "istasyon": "Radyo Gonca",
+      "verici_konumu": "Gündoğdu",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 89.1,
+      "istasyon": "TRT Radyo 1",
+      "verici_konumu": "Harmancık",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 95.8,
+      "istasyon": "TRT FM",
+      "verici_konumu": "Harmancık",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 97.9,
+      "istasyon": "TRT Nağme",
+      "verici_konumu": "Harmancık",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 90,
+      "istasyon": "Alem FM",
+      "verici_konumu": "Mustafakemalpaşa",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 93.8,
+      "istasyon": "Paşa FM",
+      "verici_konumu": "Mustafakemalpaşa",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 94.2,
+      "istasyon": "TRT Türkü",
+      "verici_konumu": "Mustafakemalpaşa",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 96.1,
+      "istasyon": "Dost FM",
+      "verici_konumu": "Mustafakemalpaşa",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 96.5,
+      "istasyon": "Radyo 14",
+      "verici_konumu": "Mustafakemalpaşa",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 96.8,
+      "istasyon": "Radyo 7",
+      "verici_konumu": "Mustafakemalpaşa",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 100.7,
+      "istasyon": "1001 FM",
+      "verici_konumu": "Mustafakemalpaşa",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 101,
+      "istasyon": "TRT Radyo 1",
+      "verici_konumu": "Mustafakemalpaşa",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 104.8,
+      "istasyon": "TRT FM",
+      "verici_konumu": "Mustafakemalpaşa",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 107.2,
+      "istasyon": "TRT Nağme",
+      "verici_konumu": "Mustafakemalpaşa",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 101.7,
+      "istasyon": "Powertürk FM",
+      "verici_konumu": "Uludağ (Oteller Bölgesi)",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 88.8,
+      "istasyon": "A Haber Radyo",
+      "verici_konumu": "Yenişehir",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 92.1,
+      "istasyon": "TRT FM",
+      "verici_konumu": "Yenişehir",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 96.5,
+      "istasyon": "TRT Radyo 1",
+      "verici_konumu": "Yenişehir",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 98.5,
+      "istasyon": "TRT Türkü",
+      "verici_konumu": "Yenişehir",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 101.2,
+      "istasyon": "Semerkand Radyo",
+      "verici_konumu": "Yenişehir",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 104.5,
+      "istasyon": "TRT Nağme",
+      "verici_konumu": "Yenişehir",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Bursa",
+      "frekans_mhz": 107.6,
+      "istasyon": "Akra FM",
+      "verici_konumu": "Yenişehir",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 87.9,
+      "istasyon": "Tempo FM",
+      "verici_konumu": "Gebze",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 91.1,
+      "istasyon": "Slow Türk",
+      "verici_konumu": "Gebze",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 91.7,
+      "istasyon": "Radyo Gül",
+      "verici_konumu": "Gebze",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 93.3,
+      "istasyon": "TRT Nağme",
+      "verici_konumu": "Gebze",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 95.1,
+      "istasyon": "Radyo 45'lik",
+      "verici_konumu": "Gebze",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 95.3,
+      "istasyon": "Gebze FM",
+      "verici_konumu": "Gebze",
+      "yayin_turu": "",
+      "verici_gucu": "8 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 98.9,
+      "istasyon": "Mesaj FM",
+      "verici_konumu": "Gebze",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 100.9,
+      "istasyon": "TRT FM",
+      "verici_konumu": "Gebze",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 101.9,
+      "istasyon": "Radyo Mavi",
+      "verici_konumu": "Gebze",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 102.6,
+      "istasyon": "Diyanet Radyo",
+      "verici_konumu": "Gebze",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 103.5,
+      "istasyon": "TRT Türkü",
+      "verici_konumu": "Gebze",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 104.3,
+      "istasyon": "Radyo Trend",
+      "verici_konumu": "Gebze",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 105,
+      "istasyon": "Erkam Radyo",
+      "verici_konumu": "Gebze",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 105.5,
+      "istasyon": "TRT Radyo 1",
+      "verici_konumu": "Gebze",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 106.9,
+      "istasyon": "Batı FM",
+      "verici_konumu": "Kandıra",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 94,
+      "istasyon": "Radyo Nova",
+      "verici_konumu": "Karamürsel",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 87.6,
+      "istasyon": "Habertürk Radyo",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 88.1,
+      "istasyon": "CNN Türk Radyo",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 88.3,
+      "istasyon": "Lalegül FM",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 88.5,
+      "istasyon": "Kalp FM",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 88.8,
+      "istasyon": "A Haber Radyo",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "5 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 89.2,
+      "istasyon": "Alem FM",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "2,5 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 89.5,
+      "istasyon": "Radyo Çağdaş",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 89.8,
+      "istasyon": "Show Radyo",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 90,
+      "istasyon": "Radyo Viva",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 90.2,
+      "istasyon": "Radyo Sputnik",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 90.5,
+      "istasyon": "TRT Radyo 1",
+      "verici_konumu": "Kartepe (Zirve)",
+      "yayin_turu": "",
+      "verici_gucu": "30 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 90.8,
+      "istasyon": "Süper FM",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 91.5,
+      "istasyon": "TRT Radyo Haber",
+      "verici_konumu": "Kartepe (Zirve)",
+      "yayin_turu": "",
+      "verici_gucu": "30 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 91.7,
+      "istasyon": "Radyo Gül",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 92,
+      "istasyon": "Kral FM",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 92.4,
+      "istasyon": "Radyo Fenomen",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "5 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 92.9,
+      "istasyon": "A Spor Radyo",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 93.2,
+      "istasyon": "TGRT FM",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 93.8,
+      "istasyon": "Diyanet Kur'an Radyo",
+      "verici_konumu": "Kartepe (Zirve)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 94.2,
+      "istasyon": "Slow Türk",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 94.4,
+      "istasyon": "Radyo Nikomedya",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "2 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 94.6,
+      "istasyon": "Türkiye Polis Radyosu",
+      "verici_konumu": "Kartepe (Zirve)",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 94.9,
+      "istasyon": "Radyo Ki",
+      "verici_konumu": "Kartepe (Zirve)",
+      "yayin_turu": "",
+      "verici_gucu": "2,5 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 95.1,
+      "istasyon": "Radyo 45'lik",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 95.6,
+      "istasyon": "Metro FM",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "2,5 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 95.8,
+      "istasyon": "Radyo Şirin",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "2,5 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 96.1,
+      "istasyon": "TRT FM",
+      "verici_konumu": "Kartepe (Zirve)",
+      "yayin_turu": "",
+      "verici_gucu": "30 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 96.3,
+      "istasyon": "Radyo Play",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 96.5,
+      "istasyon": "Radyo Mars",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 97,
+      "istasyon": "Radyo Fenerbahçe",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 97.3,
+      "istasyon": "İstanbul FM",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 97.6,
+      "istasyon": "Radyo Trio",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 97.9,
+      "istasyon": "TRT Kurdî Radyo",
+      "verici_konumu": "Kartepe (Zirve)",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 98.1,
+      "istasyon": "Raks FM",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 98.4,
+      "istasyon": "Best FM",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 98.6,
+      "istasyon": "NR1 Türk FM",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "5 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 98.9,
+      "istasyon": "Mesaj FM",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 99.2,
+      "istasyon": "Pal Nostalji",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 99.5,
+      "istasyon": "Diyanet Radyo",
+      "verici_konumu": "Kartepe (Zirve)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 99.8,
+      "istasyon": "Powertürk FM",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "2,5 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 100,
+      "istasyon": "Power FM",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "2,5 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 100.3,
+      "istasyon": "Piramit FM",
+      "verici_konumu": "Kartepe (Zirve)",
+      "yayin_turu": "",
+      "verici_gucu": "2,5 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 100.5,
+      "istasyon": "TRT Türkü",
+      "verici_konumu": "Kartepe (Zirve)",
+      "yayin_turu": "",
+      "verici_gucu": "30 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 100.7,
+      "istasyon": "24 Radyo",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 101.2,
+      "istasyon": "Semerkand Radyo",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 101.5,
+      "istasyon": "Kafa Radyo",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "2,5 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 101.7,
+      "istasyon": "TRT Nağme",
+      "verici_konumu": "Kartepe (Zirve)",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 101.9,
+      "istasyon": "Radyo Mavi",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 102.4,
+      "istasyon": "Number 1 FM",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "5 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 102.6,
+      "istasyon": "Vav Radyo",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 102.8,
+      "istasyon": "NTV Radyo",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 103,
+      "istasyon": "Meteorolojinin Sesi Radyosu",
+      "verici_konumu": "Kartepe (Zirve)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 103.3,
+      "istasyon": "Radyo Efebey",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 103.7,
+      "istasyon": "Radyo Gonca",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "2,5 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 104,
+      "istasyon": "Radyo D",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 104.3,
+      "istasyon": "Radyo Trend",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 104.6,
+      "istasyon": "Radyo 7",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 104.8,
+      "istasyon": "Radyo Seymen",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 105,
+      "istasyon": "Erkam Radyo",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 105.3,
+      "istasyon": "Radyo Karadeniz",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": ""
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 105.7,
+      "istasyon": "ST Endüstri Radyo",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 105.9,
+      "istasyon": "TRT Radyo 3",
+      "verici_konumu": "Kartepe (Zirve)",
+      "yayin_turu": "",
+      "verici_gucu": "30 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 106.2,
+      "istasyon": "Joy Türk",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 106.5,
+      "istasyon": "Kral Pop",
+      "verici_konumu": "Kartepe (Zirve)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 107.2,
+      "istasyon": "Radyo Spor",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 107.6,
+      "istasyon": "Akra FM",
+      "verici_konumu": "Kartepe (Suadiye)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    },
+    {
+      "il": "Kocaeli",
+      "frekans_mhz": 107.9,
+      "istasyon": "Diyanet Risalet Radyo",
+      "verici_konumu": "Kartepe (Zirve)",
+      "yayin_turu": "",
+      "verici_gucu": "1 kw"
+    }
+  ],
+  "meta": {
+    "title": "Türkiye'de illere göre FM radyo istasyonları ve frekansları - Free Download",
+    "description": "İstanbul, Ankara, İzmir, Bursa ve Kocaeli'de yayın yapan FM radyo istasyonları: il, frekans (MHz), istasyon adı, verici konumu ve kaynakta belirtildiği durumlarda yayın türü ile verici gücü. Contains 478 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Türkiye'de illere göre FM radyo istasyonları ve frekansları | ListBase",
+    "seo_description": "Download Türkiye'de illere göre FM radyo istasyonları ve frekansları — 478 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 478 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tr.wikipedia.org/wiki/Türkiye'deki_radyo_istasyonları_listesi"
+    ]
+  }
+}

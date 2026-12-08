@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-08T02:33:42.135Z",
-  "total_datasets": 661,
-  "total_records": 615330,
+  "generated": "2026-12-08T02:43:19.587Z",
+  "total_datasets": 662,
+  "total_records": 615808,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "environment",
@@ -6216,6 +6216,33 @@
         "xlsx": {
           "name": "tr-festivaller_TR.xlsx",
           "size": 8516
+        }
+      }
+    },
+    {
+      "id": "tr-fm-radyo-frekanslari-illere-gore",
+      "name": "Türkiye'de illere göre FM radyo istasyonları ve frekansları",
+      "category": "entertainment",
+      "record_count": 478,
+      "columns": [
+        "il",
+        "frekans_mhz",
+        "istasyon",
+        "verici_konumu",
+        "yayin_turu",
+        "verici_gucu"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Türkiye'deki_radyo_istasyonları_listesi",
+      "updated": "2026-12",
+      "size": 93564,
+      "files": {
+        "csv": {
+          "name": "tr-fm-radyo-frekanslari-illere-gore_TR.csv",
+          "size": 28880
+        },
+        "xlsx": {
+          "name": "tr-fm-radyo-frekanslari-illere-gore_TR.xlsx",
+          "size": 21255
         }
       }
     },
