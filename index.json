@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-09T02:29:41.652Z",
-  "total_datasets": 663,
-  "total_records": 615868,
+  "generated": "2026-12-09T02:29:50.665Z",
+  "total_datasets": 664,
+  "total_records": 615969,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tech",
@@ -15920,6 +15920,32 @@
         "xlsx": {
           "name": "tr-izmir-tff-kulupleri_TR.xlsx",
           "size": 7496
+        }
+      }
+    },
+    {
+      "id": "tr-kirkpinar-baspehlivanlari",
+      "name": "Kırkpınar Yağlı Güreşleri başpehlivanları (1924–günümüz)",
+      "category": "sports",
+      "record_count": 101,
+      "columns": [
+        "yil",
+        "kirkpinar_sayisi",
+        "baspehlivan",
+        "aciklama",
+        "notlar"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Kırkpınar_başpehlivanları_listesi",
+      "updated": "2026-12",
+      "size": 18434,
+      "files": {
+        "csv": {
+          "name": "tr-kirkpinar-baspehlivanlari_TR.csv",
+          "size": 5671
+        },
+        "xlsx": {
+          "name": "tr-kirkpinar-baspehlivanlari_TR.xlsx",
+          "size": 10166
         }
       }
     },
