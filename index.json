@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-08T02:43:19.587Z",
-  "total_datasets": 662,
-  "total_records": 615808,
+  "generated": "2026-12-09T02:29:41.652Z",
+  "total_datasets": 663,
+  "total_records": 615868,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tech",
@@ -15803,6 +15803,36 @@
         "xlsx": {
           "name": "tr-ankara-tff-kulupleri_TR.xlsx",
           "size": 7514
+        }
+      }
+    },
+    {
+      "id": "tr-basketbol-super-ligi-sampiyonlari",
+      "name": "Basketbol Süper Ligi şampiyonları (1966–günümüz)",
+      "category": "sports",
+      "record_count": 60,
+      "columns": [
+        "sezon",
+        "sampiyon",
+        "final_serisi",
+        "ikinci",
+        "ucuncu",
+        "normal_sezon_galibiyet_maglubiyet",
+        "basantrenor",
+        "sayi_krali",
+        "sampiyonluk_bicimi"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Basketbol_Süper_Ligi_şampiyonları_listesi",
+      "updated": "2026-12",
+      "size": 23569,
+      "files": {
+        "csv": {
+          "name": "tr-basketbol-super-ligi-sampiyonlari_TR.csv",
+          "size": 8036
+        },
+        "xlsx": {
+          "name": "tr-basketbol-super-ligi-sampiyonlari_TR.xlsx",
+          "size": 11164
         }
       }
     },
