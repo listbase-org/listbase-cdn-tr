@@ -1,0 +1,2613 @@
+{
+  "id": "tr-ibbs2-bolgelerine-gore-toplam-dogurganlik-hizi",
+  "name": "İBBS-2 bölgelerine göre toplam doğurganlık hızı (2008–2024)",
+  "title": "İBBS-2 bölgelerine göre toplam doğurganlık hızı (2008–2024)",
+  "description": "Türkiye'nin 26 İBBS-2 bölgesinde yıllara göre toplam doğurganlık hızı (kadın başına çocuk sayısı) ve doğum yapan annelerin medyan yaşı. Kaynak: Eurostat (demo_r_find2), TÜİK verilerine dayanır.",
+  "category": "society",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/demo_r_find2/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_r_find2/default/table",
+  "updated": "2026-12",
+  "record_count": 366,
+  "columns": [
+    {
+      "key": "ibbs2_kodu",
+      "label": "Ibbs2 Kodu",
+      "type": "string"
+    },
+    {
+      "key": "bolge_illeri",
+      "label": "Bolge Illeri",
+      "type": "string"
+    },
+    {
+      "key": "yil",
+      "label": "Yil",
+      "type": "number"
+    },
+    {
+      "key": "toplam_dogurganlik_hizi",
+      "label": "Toplam Dogurganlik Hizi",
+      "type": "number"
+    },
+    {
+      "key": "annenin_medyan_yasi",
+      "label": "Annenin Medyan Yasi",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "ibbs2_kodu": "TR10",
+      "bolge_illeri": "İstanbul",
+      "yil": 2008,
+      "toplam_dogurganlik_hizi": 1.86,
+      "annenin_medyan_yasi": 27.3
+    },
+    {
+      "ibbs2_kodu": "TR10",
+      "bolge_illeri": "İstanbul",
+      "yil": 2009,
+      "toplam_dogurganlik_hizi": 1.76,
+      "annenin_medyan_yasi": 27.7
+    },
+    {
+      "ibbs2_kodu": "TR10",
+      "bolge_illeri": "İstanbul",
+      "yil": 2010,
+      "toplam_dogurganlik_hizi": 1.74,
+      "annenin_medyan_yasi": 28.1
+    },
+    {
+      "ibbs2_kodu": "TR10",
+      "bolge_illeri": "İstanbul",
+      "yil": 2011,
+      "toplam_dogurganlik_hizi": 1.71,
+      "annenin_medyan_yasi": 28.2
+    },
+    {
+      "ibbs2_kodu": "TR10",
+      "bolge_illeri": "İstanbul",
+      "yil": 2012,
+      "toplam_dogurganlik_hizi": 1.79,
+      "annenin_medyan_yasi": 28.5
+    },
+    {
+      "ibbs2_kodu": "TR10",
+      "bolge_illeri": "İstanbul",
+      "yil": 2013,
+      "toplam_dogurganlik_hizi": 1.79,
+      "annenin_medyan_yasi": 28.7
+    },
+    {
+      "ibbs2_kodu": "TR10",
+      "bolge_illeri": "İstanbul",
+      "yil": 2014,
+      "toplam_dogurganlik_hizi": 1.87,
+      "annenin_medyan_yasi": 28.9
+    },
+    {
+      "ibbs2_kodu": "TR10",
+      "bolge_illeri": "İstanbul",
+      "yil": 2015,
+      "toplam_dogurganlik_hizi": 1.87,
+      "annenin_medyan_yasi": 29
+    },
+    {
+      "ibbs2_kodu": "TR10",
+      "bolge_illeri": "İstanbul",
+      "yil": 2016,
+      "toplam_dogurganlik_hizi": 1.85,
+      "annenin_medyan_yasi": 29.2
+    },
+    {
+      "ibbs2_kodu": "TR10",
+      "bolge_illeri": "İstanbul",
+      "yil": 2017,
+      "toplam_dogurganlik_hizi": 1.79,
+      "annenin_medyan_yasi": 29.3
+    },
+    {
+      "ibbs2_kodu": "TR10",
+      "bolge_illeri": "İstanbul",
+      "yil": 2018,
+      "toplam_dogurganlik_hizi": 1.72,
+      "annenin_medyan_yasi": 29.5
+    },
+    {
+      "ibbs2_kodu": "TR10",
+      "bolge_illeri": "İstanbul",
+      "yil": 2019,
+      "toplam_dogurganlik_hizi": 1.59,
+      "annenin_medyan_yasi": 29.6
+    },
+    {
+      "ibbs2_kodu": "TR10",
+      "bolge_illeri": "İstanbul",
+      "yil": 2020,
+      "toplam_dogurganlik_hizi": 1.47,
+      "annenin_medyan_yasi": 29.7
+    },
+    {
+      "ibbs2_kodu": "TR10",
+      "bolge_illeri": "İstanbul",
+      "yil": 2022,
+      "toplam_dogurganlik_hizi": 1.29,
+      "annenin_medyan_yasi": 29.9
+    },
+    {
+      "ibbs2_kodu": "TR10",
+      "bolge_illeri": "İstanbul",
+      "yil": 2024,
+      "toplam_dogurganlik_hizi": 1.2,
+      "annenin_medyan_yasi": 30
+    },
+    {
+      "ibbs2_kodu": "TR21",
+      "bolge_illeri": "Tekirdağ, Edirne, Kırklareli",
+      "yil": 2009,
+      "toplam_dogurganlik_hizi": 1.56,
+      "annenin_medyan_yasi": 27
+    },
+    {
+      "ibbs2_kodu": "TR21",
+      "bolge_illeri": "Tekirdağ, Edirne, Kırklareli",
+      "yil": 2010,
+      "toplam_dogurganlik_hizi": 1.52,
+      "annenin_medyan_yasi": 27.3
+    },
+    {
+      "ibbs2_kodu": "TR21",
+      "bolge_illeri": "Tekirdağ, Edirne, Kırklareli",
+      "yil": 2011,
+      "toplam_dogurganlik_hizi": 1.57,
+      "annenin_medyan_yasi": 27.3
+    },
+    {
+      "ibbs2_kodu": "TR21",
+      "bolge_illeri": "Tekirdağ, Edirne, Kırklareli",
+      "yil": 2012,
+      "toplam_dogurganlik_hizi": 1.64,
+      "annenin_medyan_yasi": 27.6
+    },
+    {
+      "ibbs2_kodu": "TR21",
+      "bolge_illeri": "Tekirdağ, Edirne, Kırklareli",
+      "yil": 2013,
+      "toplam_dogurganlik_hizi": 1.65,
+      "annenin_medyan_yasi": 27.8
+    },
+    {
+      "ibbs2_kodu": "TR21",
+      "bolge_illeri": "Tekirdağ, Edirne, Kırklareli",
+      "yil": 2014,
+      "toplam_dogurganlik_hizi": 1.7,
+      "annenin_medyan_yasi": 27.9
+    },
+    {
+      "ibbs2_kodu": "TR21",
+      "bolge_illeri": "Tekirdağ, Edirne, Kırklareli",
+      "yil": 2015,
+      "toplam_dogurganlik_hizi": 1.76,
+      "annenin_medyan_yasi": 28.1
+    },
+    {
+      "ibbs2_kodu": "TR21",
+      "bolge_illeri": "Tekirdağ, Edirne, Kırklareli",
+      "yil": 2016,
+      "toplam_dogurganlik_hizi": 1.74,
+      "annenin_medyan_yasi": 28.1
+    },
+    {
+      "ibbs2_kodu": "TR21",
+      "bolge_illeri": "Tekirdağ, Edirne, Kırklareli",
+      "yil": 2017,
+      "toplam_dogurganlik_hizi": 1.74,
+      "annenin_medyan_yasi": 28.3
+    },
+    {
+      "ibbs2_kodu": "TR21",
+      "bolge_illeri": "Tekirdağ, Edirne, Kırklareli",
+      "yil": 2018,
+      "toplam_dogurganlik_hizi": 1.72,
+      "annenin_medyan_yasi": 28.4
+    },
+    {
+      "ibbs2_kodu": "TR21",
+      "bolge_illeri": "Tekirdağ, Edirne, Kırklareli",
+      "yil": 2019,
+      "toplam_dogurganlik_hizi": 1.61,
+      "annenin_medyan_yasi": 28.5
+    },
+    {
+      "ibbs2_kodu": "TR21",
+      "bolge_illeri": "Tekirdağ, Edirne, Kırklareli",
+      "yil": 2020,
+      "toplam_dogurganlik_hizi": 1.53,
+      "annenin_medyan_yasi": 28.5
+    },
+    {
+      "ibbs2_kodu": "TR21",
+      "bolge_illeri": "Tekirdağ, Edirne, Kırklareli",
+      "yil": 2022,
+      "toplam_dogurganlik_hizi": 1.44,
+      "annenin_medyan_yasi": 28.6
+    },
+    {
+      "ibbs2_kodu": "TR21",
+      "bolge_illeri": "Tekirdağ, Edirne, Kırklareli",
+      "yil": 2024,
+      "toplam_dogurganlik_hizi": 1.34,
+      "annenin_medyan_yasi": 28.7
+    },
+    {
+      "ibbs2_kodu": "TR22",
+      "bolge_illeri": "Balıkesir, Çanakkale",
+      "yil": 2009,
+      "toplam_dogurganlik_hizi": 1.52,
+      "annenin_medyan_yasi": 26.8
+    },
+    {
+      "ibbs2_kodu": "TR22",
+      "bolge_illeri": "Balıkesir, Çanakkale",
+      "yil": 2010,
+      "toplam_dogurganlik_hizi": 1.51,
+      "annenin_medyan_yasi": 27
+    },
+    {
+      "ibbs2_kodu": "TR22",
+      "bolge_illeri": "Balıkesir, Çanakkale",
+      "yil": 2011,
+      "toplam_dogurganlik_hizi": 1.56,
+      "annenin_medyan_yasi": 27.2
+    },
+    {
+      "ibbs2_kodu": "TR22",
+      "bolge_illeri": "Balıkesir, Çanakkale",
+      "yil": 2012,
+      "toplam_dogurganlik_hizi": 1.6,
+      "annenin_medyan_yasi": 27.5
+    },
+    {
+      "ibbs2_kodu": "TR22",
+      "bolge_illeri": "Balıkesir, Çanakkale",
+      "yil": 2013,
+      "toplam_dogurganlik_hizi": 1.6,
+      "annenin_medyan_yasi": 27.6
+    },
+    {
+      "ibbs2_kodu": "TR22",
+      "bolge_illeri": "Balıkesir, Çanakkale",
+      "yil": 2014,
+      "toplam_dogurganlik_hizi": 1.66,
+      "annenin_medyan_yasi": 28
+    },
+    {
+      "ibbs2_kodu": "TR22",
+      "bolge_illeri": "Balıkesir, Çanakkale",
+      "yil": 2015,
+      "toplam_dogurganlik_hizi": 1.61,
+      "annenin_medyan_yasi": 28
+    },
+    {
+      "ibbs2_kodu": "TR22",
+      "bolge_illeri": "Balıkesir, Çanakkale",
+      "yil": 2016,
+      "toplam_dogurganlik_hizi": 1.63,
+      "annenin_medyan_yasi": 28.1
+    },
+    {
+      "ibbs2_kodu": "TR22",
+      "bolge_illeri": "Balıkesir, Çanakkale",
+      "yil": 2017,
+      "toplam_dogurganlik_hizi": 1.63,
+      "annenin_medyan_yasi": 28.4
+    },
+    {
+      "ibbs2_kodu": "TR22",
+      "bolge_illeri": "Balıkesir, Çanakkale",
+      "yil": 2018,
+      "toplam_dogurganlik_hizi": 1.6,
+      "annenin_medyan_yasi": 28.4
+    },
+    {
+      "ibbs2_kodu": "TR22",
+      "bolge_illeri": "Balıkesir, Çanakkale",
+      "yil": 2019,
+      "toplam_dogurganlik_hizi": 1.51,
+      "annenin_medyan_yasi": 28.5
+    },
+    {
+      "ibbs2_kodu": "TR22",
+      "bolge_illeri": "Balıkesir, Çanakkale",
+      "yil": 2020,
+      "toplam_dogurganlik_hizi": 1.45,
+      "annenin_medyan_yasi": 28.5
+    },
+    {
+      "ibbs2_kodu": "TR22",
+      "bolge_illeri": "Balıkesir, Çanakkale",
+      "yil": 2022,
+      "toplam_dogurganlik_hizi": 1.37,
+      "annenin_medyan_yasi": 28.6
+    },
+    {
+      "ibbs2_kodu": "TR22",
+      "bolge_illeri": "Balıkesir, Çanakkale",
+      "yil": 2024,
+      "toplam_dogurganlik_hizi": 1.29,
+      "annenin_medyan_yasi": 28.7
+    },
+    {
+      "ibbs2_kodu": "TR31",
+      "bolge_illeri": "İzmir",
+      "yil": 2009,
+      "toplam_dogurganlik_hizi": 1.56,
+      "annenin_medyan_yasi": 27.5
+    },
+    {
+      "ibbs2_kodu": "TR31",
+      "bolge_illeri": "İzmir",
+      "yil": 2010,
+      "toplam_dogurganlik_hizi": 1.52,
+      "annenin_medyan_yasi": 27.8
+    },
+    {
+      "ibbs2_kodu": "TR31",
+      "bolge_illeri": "İzmir",
+      "yil": 2011,
+      "toplam_dogurganlik_hizi": 1.55,
+      "annenin_medyan_yasi": 28
+    },
+    {
+      "ibbs2_kodu": "TR31",
+      "bolge_illeri": "İzmir",
+      "yil": 2012,
+      "toplam_dogurganlik_hizi": 1.64,
+      "annenin_medyan_yasi": 28.2
+    },
+    {
+      "ibbs2_kodu": "TR31",
+      "bolge_illeri": "İzmir",
+      "yil": 2013,
+      "toplam_dogurganlik_hizi": 1.63,
+      "annenin_medyan_yasi": 28.4
+    },
+    {
+      "ibbs2_kodu": "TR31",
+      "bolge_illeri": "İzmir",
+      "yil": 2014,
+      "toplam_dogurganlik_hizi": 1.71,
+      "annenin_medyan_yasi": 28.6
+    },
+    {
+      "ibbs2_kodu": "TR31",
+      "bolge_illeri": "İzmir",
+      "yil": 2015,
+      "toplam_dogurganlik_hizi": 1.71,
+      "annenin_medyan_yasi": 28.8
+    },
+    {
+      "ibbs2_kodu": "TR31",
+      "bolge_illeri": "İzmir",
+      "yil": 2016,
+      "toplam_dogurganlik_hizi": 1.68,
+      "annenin_medyan_yasi": 28.9
+    },
+    {
+      "ibbs2_kodu": "TR31",
+      "bolge_illeri": "İzmir",
+      "yil": 2017,
+      "toplam_dogurganlik_hizi": 1.66,
+      "annenin_medyan_yasi": 29
+    },
+    {
+      "ibbs2_kodu": "TR31",
+      "bolge_illeri": "İzmir",
+      "yil": 2018,
+      "toplam_dogurganlik_hizi": 1.59,
+      "annenin_medyan_yasi": 29.2
+    },
+    {
+      "ibbs2_kodu": "TR31",
+      "bolge_illeri": "İzmir",
+      "yil": 2019,
+      "toplam_dogurganlik_hizi": 1.48,
+      "annenin_medyan_yasi": 29.2
+    },
+    {
+      "ibbs2_kodu": "TR31",
+      "bolge_illeri": "İzmir",
+      "yil": 2020,
+      "toplam_dogurganlik_hizi": 1.39,
+      "annenin_medyan_yasi": 29.3
+    },
+    {
+      "ibbs2_kodu": "TR31",
+      "bolge_illeri": "İzmir",
+      "yil": 2022,
+      "toplam_dogurganlik_hizi": 1.31,
+      "annenin_medyan_yasi": 29.5
+    },
+    {
+      "ibbs2_kodu": "TR31",
+      "bolge_illeri": "İzmir",
+      "yil": 2024,
+      "toplam_dogurganlik_hizi": 1.17,
+      "annenin_medyan_yasi": 29.7
+    },
+    {
+      "ibbs2_kodu": "TR32",
+      "bolge_illeri": "Aydın, Denizli, Muğla",
+      "yil": 2009,
+      "toplam_dogurganlik_hizi": 1.73,
+      "annenin_medyan_yasi": 26.8
+    },
+    {
+      "ibbs2_kodu": "TR32",
+      "bolge_illeri": "Aydın, Denizli, Muğla",
+      "yil": 2010,
+      "toplam_dogurganlik_hizi": 1.67,
+      "annenin_medyan_yasi": 27.1
+    },
+    {
+      "ibbs2_kodu": "TR32",
+      "bolge_illeri": "Aydın, Denizli, Muğla",
+      "yil": 2011,
+      "toplam_dogurganlik_hizi": 1.68,
+      "annenin_medyan_yasi": 27.3
+    },
+    {
+      "ibbs2_kodu": "TR32",
+      "bolge_illeri": "Aydın, Denizli, Muğla",
+      "yil": 2012,
+      "toplam_dogurganlik_hizi": 1.76,
+      "annenin_medyan_yasi": 27.5
+    },
+    {
+      "ibbs2_kodu": "TR32",
+      "bolge_illeri": "Aydın, Denizli, Muğla",
+      "yil": 2013,
+      "toplam_dogurganlik_hizi": 1.75,
+      "annenin_medyan_yasi": 27.8
+    },
+    {
+      "ibbs2_kodu": "TR32",
+      "bolge_illeri": "Aydın, Denizli, Muğla",
+      "yil": 2014,
+      "toplam_dogurganlik_hizi": 1.82,
+      "annenin_medyan_yasi": 28.1
+    },
+    {
+      "ibbs2_kodu": "TR32",
+      "bolge_illeri": "Aydın, Denizli, Muğla",
+      "yil": 2015,
+      "toplam_dogurganlik_hizi": 1.82,
+      "annenin_medyan_yasi": 28.2
+    },
+    {
+      "ibbs2_kodu": "TR32",
+      "bolge_illeri": "Aydın, Denizli, Muğla",
+      "yil": 2016,
+      "toplam_dogurganlik_hizi": 1.79,
+      "annenin_medyan_yasi": 28.4
+    },
+    {
+      "ibbs2_kodu": "TR32",
+      "bolge_illeri": "Aydın, Denizli, Muğla",
+      "yil": 2017,
+      "toplam_dogurganlik_hizi": 1.79,
+      "annenin_medyan_yasi": 28.5
+    },
+    {
+      "ibbs2_kodu": "TR32",
+      "bolge_illeri": "Aydın, Denizli, Muğla",
+      "yil": 2018,
+      "toplam_dogurganlik_hizi": 1.71,
+      "annenin_medyan_yasi": 28.7
+    },
+    {
+      "ibbs2_kodu": "TR32",
+      "bolge_illeri": "Aydın, Denizli, Muğla",
+      "yil": 2019,
+      "toplam_dogurganlik_hizi": 1.61,
+      "annenin_medyan_yasi": 28.8
+    },
+    {
+      "ibbs2_kodu": "TR32",
+      "bolge_illeri": "Aydın, Denizli, Muğla",
+      "yil": 2020,
+      "toplam_dogurganlik_hizi": 1.54,
+      "annenin_medyan_yasi": 28.8
+    },
+    {
+      "ibbs2_kodu": "TR32",
+      "bolge_illeri": "Aydın, Denizli, Muğla",
+      "yil": 2022,
+      "toplam_dogurganlik_hizi": 1.44,
+      "annenin_medyan_yasi": 28.9
+    },
+    {
+      "ibbs2_kodu": "TR32",
+      "bolge_illeri": "Aydın, Denizli, Muğla",
+      "yil": 2024,
+      "toplam_dogurganlik_hizi": 1.32,
+      "annenin_medyan_yasi": 29
+    },
+    {
+      "ibbs2_kodu": "TR33",
+      "bolge_illeri": "Manisa, Afyonkarahisar, Kütahya, Uşak",
+      "yil": 2009,
+      "toplam_dogurganlik_hizi": 1.78,
+      "annenin_medyan_yasi": 25.8
+    },
+    {
+      "ibbs2_kodu": "TR33",
+      "bolge_illeri": "Manisa, Afyonkarahisar, Kütahya, Uşak",
+      "yil": 2010,
+      "toplam_dogurganlik_hizi": 1.76,
+      "annenin_medyan_yasi": 26.2
+    },
+    {
+      "ibbs2_kodu": "TR33",
+      "bolge_illeri": "Manisa, Afyonkarahisar, Kütahya, Uşak",
+      "yil": 2011,
+      "toplam_dogurganlik_hizi": 1.77,
+      "annenin_medyan_yasi": 26.4
+    },
+    {
+      "ibbs2_kodu": "TR33",
+      "bolge_illeri": "Manisa, Afyonkarahisar, Kütahya, Uşak",
+      "yil": 2012,
+      "toplam_dogurganlik_hizi": 1.81,
+      "annenin_medyan_yasi": 26.6
+    },
+    {
+      "ibbs2_kodu": "TR33",
+      "bolge_illeri": "Manisa, Afyonkarahisar, Kütahya, Uşak",
+      "yil": 2013,
+      "toplam_dogurganlik_hizi": 1.81,
+      "annenin_medyan_yasi": 26.9
+    },
+    {
+      "ibbs2_kodu": "TR33",
+      "bolge_illeri": "Manisa, Afyonkarahisar, Kütahya, Uşak",
+      "yil": 2014,
+      "toplam_dogurganlik_hizi": 1.87,
+      "annenin_medyan_yasi": 27.2
+    },
+    {
+      "ibbs2_kodu": "TR33",
+      "bolge_illeri": "Manisa, Afyonkarahisar, Kütahya, Uşak",
+      "yil": 2015,
+      "toplam_dogurganlik_hizi": 1.87,
+      "annenin_medyan_yasi": 27.4
+    },
+    {
+      "ibbs2_kodu": "TR33",
+      "bolge_illeri": "Manisa, Afyonkarahisar, Kütahya, Uşak",
+      "yil": 2016,
+      "toplam_dogurganlik_hizi": 1.82,
+      "annenin_medyan_yasi": 27.5
+    },
+    {
+      "ibbs2_kodu": "TR33",
+      "bolge_illeri": "Manisa, Afyonkarahisar, Kütahya, Uşak",
+      "yil": 2017,
+      "toplam_dogurganlik_hizi": 1.79,
+      "annenin_medyan_yasi": 27.6
+    },
+    {
+      "ibbs2_kodu": "TR33",
+      "bolge_illeri": "Manisa, Afyonkarahisar, Kütahya, Uşak",
+      "yil": 2018,
+      "toplam_dogurganlik_hizi": 1.74,
+      "annenin_medyan_yasi": 27.7
+    },
+    {
+      "ibbs2_kodu": "TR33",
+      "bolge_illeri": "Manisa, Afyonkarahisar, Kütahya, Uşak",
+      "yil": 2019,
+      "toplam_dogurganlik_hizi": 1.66,
+      "annenin_medyan_yasi": 27.8
+    },
+    {
+      "ibbs2_kodu": "TR33",
+      "bolge_illeri": "Manisa, Afyonkarahisar, Kütahya, Uşak",
+      "yil": 2020,
+      "toplam_dogurganlik_hizi": 1.59,
+      "annenin_medyan_yasi": 28
+    },
+    {
+      "ibbs2_kodu": "TR33",
+      "bolge_illeri": "Manisa, Afyonkarahisar, Kütahya, Uşak",
+      "yil": 2022,
+      "toplam_dogurganlik_hizi": 1.5,
+      "annenin_medyan_yasi": 28
+    },
+    {
+      "ibbs2_kodu": "TR33",
+      "bolge_illeri": "Manisa, Afyonkarahisar, Kütahya, Uşak",
+      "yil": 2024,
+      "toplam_dogurganlik_hizi": 1.4,
+      "annenin_medyan_yasi": 28.2
+    },
+    {
+      "ibbs2_kodu": "TR41",
+      "bolge_illeri": "Bursa, Eskişehir, Bilecik",
+      "yil": 2009,
+      "toplam_dogurganlik_hizi": 1.68,
+      "annenin_medyan_yasi": 27.2
+    },
+    {
+      "ibbs2_kodu": "TR41",
+      "bolge_illeri": "Bursa, Eskişehir, Bilecik",
+      "yil": 2010,
+      "toplam_dogurganlik_hizi": 1.65,
+      "annenin_medyan_yasi": 27.5
+    },
+    {
+      "ibbs2_kodu": "TR41",
+      "bolge_illeri": "Bursa, Eskişehir, Bilecik",
+      "yil": 2011,
+      "toplam_dogurganlik_hizi": 1.64,
+      "annenin_medyan_yasi": 27.6
+    },
+    {
+      "ibbs2_kodu": "TR41",
+      "bolge_illeri": "Bursa, Eskişehir, Bilecik",
+      "yil": 2012,
+      "toplam_dogurganlik_hizi": 1.74,
+      "annenin_medyan_yasi": 27.9
+    },
+    {
+      "ibbs2_kodu": "TR41",
+      "bolge_illeri": "Bursa, Eskişehir, Bilecik",
+      "yil": 2013,
+      "toplam_dogurganlik_hizi": 1.75,
+      "annenin_medyan_yasi": 28.1
+    },
+    {
+      "ibbs2_kodu": "TR41",
+      "bolge_illeri": "Bursa, Eskişehir, Bilecik",
+      "yil": 2014,
+      "toplam_dogurganlik_hizi": 1.81,
+      "annenin_medyan_yasi": 28.3
+    },
+    {
+      "ibbs2_kodu": "TR41",
+      "bolge_illeri": "Bursa, Eskişehir, Bilecik",
+      "yil": 2015,
+      "toplam_dogurganlik_hizi": 1.82,
+      "annenin_medyan_yasi": 28.6
+    },
+    {
+      "ibbs2_kodu": "TR41",
+      "bolge_illeri": "Bursa, Eskişehir, Bilecik",
+      "yil": 2016,
+      "toplam_dogurganlik_hizi": 1.82,
+      "annenin_medyan_yasi": 28.6
+    },
+    {
+      "ibbs2_kodu": "TR41",
+      "bolge_illeri": "Bursa, Eskişehir, Bilecik",
+      "yil": 2017,
+      "toplam_dogurganlik_hizi": 1.8,
+      "annenin_medyan_yasi": 28.7
+    },
+    {
+      "ibbs2_kodu": "TR41",
+      "bolge_illeri": "Bursa, Eskişehir, Bilecik",
+      "yil": 2018,
+      "toplam_dogurganlik_hizi": 1.77,
+      "annenin_medyan_yasi": 28.8
+    },
+    {
+      "ibbs2_kodu": "TR41",
+      "bolge_illeri": "Bursa, Eskişehir, Bilecik",
+      "yil": 2019,
+      "toplam_dogurganlik_hizi": 1.66,
+      "annenin_medyan_yasi": 29
+    },
+    {
+      "ibbs2_kodu": "TR41",
+      "bolge_illeri": "Bursa, Eskişehir, Bilecik",
+      "yil": 2020,
+      "toplam_dogurganlik_hizi": 1.57,
+      "annenin_medyan_yasi": 29
+    },
+    {
+      "ibbs2_kodu": "TR41",
+      "bolge_illeri": "Bursa, Eskişehir, Bilecik",
+      "yil": 2022,
+      "toplam_dogurganlik_hizi": 1.43,
+      "annenin_medyan_yasi": 29.2
+    },
+    {
+      "ibbs2_kodu": "TR41",
+      "bolge_illeri": "Bursa, Eskişehir, Bilecik",
+      "yil": 2024,
+      "toplam_dogurganlik_hizi": 1.32,
+      "annenin_medyan_yasi": 29.3
+    },
+    {
+      "ibbs2_kodu": "TR42",
+      "bolge_illeri": "Kocaeli, Sakarya, Düzce, Bolu, Yalova",
+      "yil": 2009,
+      "toplam_dogurganlik_hizi": 1.85,
+      "annenin_medyan_yasi": 27.1
+    },
+    {
+      "ibbs2_kodu": "TR42",
+      "bolge_illeri": "Kocaeli, Sakarya, Düzce, Bolu, Yalova",
+      "yil": 2010,
+      "toplam_dogurganlik_hizi": 1.79,
+      "annenin_medyan_yasi": 27.5
+    },
+    {
+      "ibbs2_kodu": "TR42",
+      "bolge_illeri": "Kocaeli, Sakarya, Düzce, Bolu, Yalova",
+      "yil": 2011,
+      "toplam_dogurganlik_hizi": 1.78,
+      "annenin_medyan_yasi": 27.7
+    },
+    {
+      "ibbs2_kodu": "TR42",
+      "bolge_illeri": "Kocaeli, Sakarya, Düzce, Bolu, Yalova",
+      "yil": 2012,
+      "toplam_dogurganlik_hizi": 1.84,
+      "annenin_medyan_yasi": 28
+    },
+    {
+      "ibbs2_kodu": "TR42",
+      "bolge_illeri": "Kocaeli, Sakarya, Düzce, Bolu, Yalova",
+      "yil": 2013,
+      "toplam_dogurganlik_hizi": 1.84,
+      "annenin_medyan_yasi": 28.1
+    },
+    {
+      "ibbs2_kodu": "TR42",
+      "bolge_illeri": "Kocaeli, Sakarya, Düzce, Bolu, Yalova",
+      "yil": 2014,
+      "toplam_dogurganlik_hizi": 1.94,
+      "annenin_medyan_yasi": 28.3
+    },
+    {
+      "ibbs2_kodu": "TR42",
+      "bolge_illeri": "Kocaeli, Sakarya, Düzce, Bolu, Yalova",
+      "yil": 2015,
+      "toplam_dogurganlik_hizi": 1.95,
+      "annenin_medyan_yasi": 28.4
+    },
+    {
+      "ibbs2_kodu": "TR42",
+      "bolge_illeri": "Kocaeli, Sakarya, Düzce, Bolu, Yalova",
+      "yil": 2016,
+      "toplam_dogurganlik_hizi": 1.96,
+      "annenin_medyan_yasi": 28.6
+    },
+    {
+      "ibbs2_kodu": "TR42",
+      "bolge_illeri": "Kocaeli, Sakarya, Düzce, Bolu, Yalova",
+      "yil": 2017,
+      "toplam_dogurganlik_hizi": 1.93,
+      "annenin_medyan_yasi": 28.6
+    },
+    {
+      "ibbs2_kodu": "TR42",
+      "bolge_illeri": "Kocaeli, Sakarya, Düzce, Bolu, Yalova",
+      "yil": 2018,
+      "toplam_dogurganlik_hizi": 1.89,
+      "annenin_medyan_yasi": 28.8
+    },
+    {
+      "ibbs2_kodu": "TR42",
+      "bolge_illeri": "Kocaeli, Sakarya, Düzce, Bolu, Yalova",
+      "yil": 2019,
+      "toplam_dogurganlik_hizi": 1.78,
+      "annenin_medyan_yasi": 28.9
+    },
+    {
+      "ibbs2_kodu": "TR42",
+      "bolge_illeri": "Kocaeli, Sakarya, Düzce, Bolu, Yalova",
+      "yil": 2020,
+      "toplam_dogurganlik_hizi": 1.64,
+      "annenin_medyan_yasi": 28.9
+    },
+    {
+      "ibbs2_kodu": "TR42",
+      "bolge_illeri": "Kocaeli, Sakarya, Düzce, Bolu, Yalova",
+      "yil": 2022,
+      "toplam_dogurganlik_hizi": 1.53,
+      "annenin_medyan_yasi": 29.1
+    },
+    {
+      "ibbs2_kodu": "TR42",
+      "bolge_illeri": "Kocaeli, Sakarya, Düzce, Bolu, Yalova",
+      "yil": 2024,
+      "toplam_dogurganlik_hizi": 1.41,
+      "annenin_medyan_yasi": 29.3
+    },
+    {
+      "ibbs2_kodu": "TR51",
+      "bolge_illeri": "Ankara",
+      "yil": 2009,
+      "toplam_dogurganlik_hizi": 1.67,
+      "annenin_medyan_yasi": 27.2
+    },
+    {
+      "ibbs2_kodu": "TR51",
+      "bolge_illeri": "Ankara",
+      "yil": 2010,
+      "toplam_dogurganlik_hizi": 1.63,
+      "annenin_medyan_yasi": 27.6
+    },
+    {
+      "ibbs2_kodu": "TR51",
+      "bolge_illeri": "Ankara",
+      "yil": 2011,
+      "toplam_dogurganlik_hizi": 1.64,
+      "annenin_medyan_yasi": 27.8
+    },
+    {
+      "ibbs2_kodu": "TR51",
+      "bolge_illeri": "Ankara",
+      "yil": 2012,
+      "toplam_dogurganlik_hizi": 1.67,
+      "annenin_medyan_yasi": 28.1
+    },
+    {
+      "ibbs2_kodu": "TR51",
+      "bolge_illeri": "Ankara",
+      "yil": 2013,
+      "toplam_dogurganlik_hizi": 1.69,
+      "annenin_medyan_yasi": 28.3
+    },
+    {
+      "ibbs2_kodu": "TR51",
+      "bolge_illeri": "Ankara",
+      "yil": 2014,
+      "toplam_dogurganlik_hizi": 1.76,
+      "annenin_medyan_yasi": 28.6
+    },
+    {
+      "ibbs2_kodu": "TR51",
+      "bolge_illeri": "Ankara",
+      "yil": 2015,
+      "toplam_dogurganlik_hizi": 1.76,
+      "annenin_medyan_yasi": 28.8
+    },
+    {
+      "ibbs2_kodu": "TR51",
+      "bolge_illeri": "Ankara",
+      "yil": 2016,
+      "toplam_dogurganlik_hizi": 1.73,
+      "annenin_medyan_yasi": 28.9
+    },
+    {
+      "ibbs2_kodu": "TR51",
+      "bolge_illeri": "Ankara",
+      "yil": 2017,
+      "toplam_dogurganlik_hizi": 1.71,
+      "annenin_medyan_yasi": 29
+    },
+    {
+      "ibbs2_kodu": "TR51",
+      "bolge_illeri": "Ankara",
+      "yil": 2018,
+      "toplam_dogurganlik_hizi": 1.65,
+      "annenin_medyan_yasi": 29.1
+    },
+    {
+      "ibbs2_kodu": "TR51",
+      "bolge_illeri": "Ankara",
+      "yil": 2019,
+      "toplam_dogurganlik_hizi": 1.53,
+      "annenin_medyan_yasi": 29.3
+    },
+    {
+      "ibbs2_kodu": "TR51",
+      "bolge_illeri": "Ankara",
+      "yil": 2020,
+      "toplam_dogurganlik_hizi": 1.42,
+      "annenin_medyan_yasi": 29.3
+    },
+    {
+      "ibbs2_kodu": "TR51",
+      "bolge_illeri": "Ankara",
+      "yil": 2022,
+      "toplam_dogurganlik_hizi": 1.28,
+      "annenin_medyan_yasi": 29.5
+    },
+    {
+      "ibbs2_kodu": "TR51",
+      "bolge_illeri": "Ankara",
+      "yil": 2024,
+      "toplam_dogurganlik_hizi": 1.15,
+      "annenin_medyan_yasi": 29.7
+    },
+    {
+      "ibbs2_kodu": "TR52",
+      "bolge_illeri": "Konya, Karaman",
+      "yil": 2009,
+      "toplam_dogurganlik_hizi": 2.13,
+      "annenin_medyan_yasi": 26.1
+    },
+    {
+      "ibbs2_kodu": "TR52",
+      "bolge_illeri": "Konya, Karaman",
+      "yil": 2010,
+      "toplam_dogurganlik_hizi": 2.07,
+      "annenin_medyan_yasi": 26.4
+    },
+    {
+      "ibbs2_kodu": "TR52",
+      "bolge_illeri": "Konya, Karaman",
+      "yil": 2011,
+      "toplam_dogurganlik_hizi": 2.1,
+      "annenin_medyan_yasi": 26.7
+    },
+    {
+      "ibbs2_kodu": "TR52",
+      "bolge_illeri": "Konya, Karaman",
+      "yil": 2012,
+      "toplam_dogurganlik_hizi": 2.15,
+      "annenin_medyan_yasi": 26.8
+    },
+    {
+      "ibbs2_kodu": "TR52",
+      "bolge_illeri": "Konya, Karaman",
+      "yil": 2013,
+      "toplam_dogurganlik_hizi": 2.15,
+      "annenin_medyan_yasi": 27.1
+    },
+    {
+      "ibbs2_kodu": "TR52",
+      "bolge_illeri": "Konya, Karaman",
+      "yil": 2014,
+      "toplam_dogurganlik_hizi": 2.21,
+      "annenin_medyan_yasi": 27.4
+    },
+    {
+      "ibbs2_kodu": "TR52",
+      "bolge_illeri": "Konya, Karaman",
+      "yil": 2015,
+      "toplam_dogurganlik_hizi": 2.18,
+      "annenin_medyan_yasi": 27.6
+    },
+    {
+      "ibbs2_kodu": "TR52",
+      "bolge_illeri": "Konya, Karaman",
+      "yil": 2016,
+      "toplam_dogurganlik_hizi": 2.16,
+      "annenin_medyan_yasi": 27.6
+    },
+    {
+      "ibbs2_kodu": "TR52",
+      "bolge_illeri": "Konya, Karaman",
+      "yil": 2017,
+      "toplam_dogurganlik_hizi": 2.11,
+      "annenin_medyan_yasi": 27.7
+    },
+    {
+      "ibbs2_kodu": "TR52",
+      "bolge_illeri": "Konya, Karaman",
+      "yil": 2018,
+      "toplam_dogurganlik_hizi": 2.05,
+      "annenin_medyan_yasi": 27.9
+    },
+    {
+      "ibbs2_kodu": "TR52",
+      "bolge_illeri": "Konya, Karaman",
+      "yil": 2019,
+      "toplam_dogurganlik_hizi": 1.92,
+      "annenin_medyan_yasi": 27.8
+    },
+    {
+      "ibbs2_kodu": "TR52",
+      "bolge_illeri": "Konya, Karaman",
+      "yil": 2020,
+      "toplam_dogurganlik_hizi": 1.83,
+      "annenin_medyan_yasi": 27.9
+    },
+    {
+      "ibbs2_kodu": "TR52",
+      "bolge_illeri": "Konya, Karaman",
+      "yil": 2022,
+      "toplam_dogurganlik_hizi": 1.73,
+      "annenin_medyan_yasi": 27.9
+    },
+    {
+      "ibbs2_kodu": "TR52",
+      "bolge_illeri": "Konya, Karaman",
+      "yil": 2024,
+      "toplam_dogurganlik_hizi": 1.58,
+      "annenin_medyan_yasi": 28.3
+    },
+    {
+      "ibbs2_kodu": "TR61",
+      "bolge_illeri": "Antalya, Isparta, Burdur",
+      "yil": 2009,
+      "toplam_dogurganlik_hizi": 1.86,
+      "annenin_medyan_yasi": 27.4
+    },
+    {
+      "ibbs2_kodu": "TR61",
+      "bolge_illeri": "Antalya, Isparta, Burdur",
+      "yil": 2010,
+      "toplam_dogurganlik_hizi": 1.8,
+      "annenin_medyan_yasi": 27.7
+    },
+    {
+      "ibbs2_kodu": "TR61",
+      "bolge_illeri": "Antalya, Isparta, Burdur",
+      "yil": 2011,
+      "toplam_dogurganlik_hizi": 1.79,
+      "annenin_medyan_yasi": 27.9
+    },
+    {
+      "ibbs2_kodu": "TR61",
+      "bolge_illeri": "Antalya, Isparta, Burdur",
+      "yil": 2012,
+      "toplam_dogurganlik_hizi": 1.85,
+      "annenin_medyan_yasi": 28
+    },
+    {
+      "ibbs2_kodu": "TR61",
+      "bolge_illeri": "Antalya, Isparta, Burdur",
+      "yil": 2013,
+      "toplam_dogurganlik_hizi": 1.83,
+      "annenin_medyan_yasi": 28.3
+    },
+    {
+      "ibbs2_kodu": "TR61",
+      "bolge_illeri": "Antalya, Isparta, Burdur",
+      "yil": 2014,
+      "toplam_dogurganlik_hizi": 1.9,
+      "annenin_medyan_yasi": 28.5
+    },
+    {
+      "ibbs2_kodu": "TR61",
+      "bolge_illeri": "Antalya, Isparta, Burdur",
+      "yil": 2015,
+      "toplam_dogurganlik_hizi": 1.91,
+      "annenin_medyan_yasi": 28.6
+    },
+    {
+      "ibbs2_kodu": "TR61",
+      "bolge_illeri": "Antalya, Isparta, Burdur",
+      "yil": 2016,
+      "toplam_dogurganlik_hizi": 1.88,
+      "annenin_medyan_yasi": 28.8
+    },
+    {
+      "ibbs2_kodu": "TR61",
+      "bolge_illeri": "Antalya, Isparta, Burdur",
+      "yil": 2017,
+      "toplam_dogurganlik_hizi": 1.8,
+      "annenin_medyan_yasi": 28.9
+    },
+    {
+      "ibbs2_kodu": "TR61",
+      "bolge_illeri": "Antalya, Isparta, Burdur",
+      "yil": 2018,
+      "toplam_dogurganlik_hizi": 1.71,
+      "annenin_medyan_yasi": 29.1
+    },
+    {
+      "ibbs2_kodu": "TR61",
+      "bolge_illeri": "Antalya, Isparta, Burdur",
+      "yil": 2019,
+      "toplam_dogurganlik_hizi": 1.59,
+      "annenin_medyan_yasi": 29.1
+    },
+    {
+      "ibbs2_kodu": "TR61",
+      "bolge_illeri": "Antalya, Isparta, Burdur",
+      "yil": 2020,
+      "toplam_dogurganlik_hizi": 1.51,
+      "annenin_medyan_yasi": 29.1
+    },
+    {
+      "ibbs2_kodu": "TR61",
+      "bolge_illeri": "Antalya, Isparta, Burdur",
+      "yil": 2022,
+      "toplam_dogurganlik_hizi": 1.37,
+      "annenin_medyan_yasi": 29.3
+    },
+    {
+      "ibbs2_kodu": "TR61",
+      "bolge_illeri": "Antalya, Isparta, Burdur",
+      "yil": 2024,
+      "toplam_dogurganlik_hizi": 1.26,
+      "annenin_medyan_yasi": 29.4
+    },
+    {
+      "ibbs2_kodu": "TR62",
+      "bolge_illeri": "Adana, Mersin",
+      "yil": 2009,
+      "toplam_dogurganlik_hizi": 2.11,
+      "annenin_medyan_yasi": 27.2
+    },
+    {
+      "ibbs2_kodu": "TR62",
+      "bolge_illeri": "Adana, Mersin",
+      "yil": 2010,
+      "toplam_dogurganlik_hizi": 2.07,
+      "annenin_medyan_yasi": 27.5
+    },
+    {
+      "ibbs2_kodu": "TR62",
+      "bolge_illeri": "Adana, Mersin",
+      "yil": 2011,
+      "toplam_dogurganlik_hizi": 2.06,
+      "annenin_medyan_yasi": 27.5
+    },
+    {
+      "ibbs2_kodu": "TR62",
+      "bolge_illeri": "Adana, Mersin",
+      "yil": 2012,
+      "toplam_dogurganlik_hizi": 2.15,
+      "annenin_medyan_yasi": 27.8
+    },
+    {
+      "ibbs2_kodu": "TR62",
+      "bolge_illeri": "Adana, Mersin",
+      "yil": 2013,
+      "toplam_dogurganlik_hizi": 2.18,
+      "annenin_medyan_yasi": 28
+    },
+    {
+      "ibbs2_kodu": "TR62",
+      "bolge_illeri": "Adana, Mersin",
+      "yil": 2014,
+      "toplam_dogurganlik_hizi": 2.27,
+      "annenin_medyan_yasi": 28.1
+    },
+    {
+      "ibbs2_kodu": "TR62",
+      "bolge_illeri": "Adana, Mersin",
+      "yil": 2015,
+      "toplam_dogurganlik_hizi": 2.25,
+      "annenin_medyan_yasi": 28.2
+    },
+    {
+      "ibbs2_kodu": "TR62",
+      "bolge_illeri": "Adana, Mersin",
+      "yil": 2016,
+      "toplam_dogurganlik_hizi": 2.21,
+      "annenin_medyan_yasi": 28.3
+    },
+    {
+      "ibbs2_kodu": "TR62",
+      "bolge_illeri": "Adana, Mersin",
+      "yil": 2017,
+      "toplam_dogurganlik_hizi": 2.16,
+      "annenin_medyan_yasi": 28.4
+    },
+    {
+      "ibbs2_kodu": "TR62",
+      "bolge_illeri": "Adana, Mersin",
+      "yil": 2018,
+      "toplam_dogurganlik_hizi": 2.08,
+      "annenin_medyan_yasi": 28.5
+    },
+    {
+      "ibbs2_kodu": "TR62",
+      "bolge_illeri": "Adana, Mersin",
+      "yil": 2019,
+      "toplam_dogurganlik_hizi": 1.94,
+      "annenin_medyan_yasi": 28.6
+    },
+    {
+      "ibbs2_kodu": "TR62",
+      "bolge_illeri": "Adana, Mersin",
+      "yil": 2020,
+      "toplam_dogurganlik_hizi": 1.82,
+      "annenin_medyan_yasi": 28.5
+    },
+    {
+      "ibbs2_kodu": "TR62",
+      "bolge_illeri": "Adana, Mersin",
+      "yil": 2022,
+      "toplam_dogurganlik_hizi": 1.76,
+      "annenin_medyan_yasi": 28.7
+    },
+    {
+      "ibbs2_kodu": "TR62",
+      "bolge_illeri": "Adana, Mersin",
+      "yil": 2024,
+      "toplam_dogurganlik_hizi": 1.59,
+      "annenin_medyan_yasi": 28.8
+    },
+    {
+      "ibbs2_kodu": "TR63",
+      "bolge_illeri": "Hatay, Kahramanmaraş, Osmaniye",
+      "yil": 2009,
+      "toplam_dogurganlik_hizi": 2.6,
+      "annenin_medyan_yasi": 26.3
+    },
+    {
+      "ibbs2_kodu": "TR63",
+      "bolge_illeri": "Hatay, Kahramanmaraş, Osmaniye",
+      "yil": 2010,
+      "toplam_dogurganlik_hizi": 2.56,
+      "annenin_medyan_yasi": 26.6
+    },
+    {
+      "ibbs2_kodu": "TR63",
+      "bolge_illeri": "Hatay, Kahramanmaraş, Osmaniye",
+      "yil": 2011,
+      "toplam_dogurganlik_hizi": 2.53,
+      "annenin_medyan_yasi": 26.7
+    },
+    {
+      "ibbs2_kodu": "TR63",
+      "bolge_illeri": "Hatay, Kahramanmaraş, Osmaniye",
+      "yil": 2012,
+      "toplam_dogurganlik_hizi": 2.61,
+      "annenin_medyan_yasi": 27
+    },
+    {
+      "ibbs2_kodu": "TR63",
+      "bolge_illeri": "Hatay, Kahramanmaraş, Osmaniye",
+      "yil": 2013,
+      "toplam_dogurganlik_hizi": 2.63,
+      "annenin_medyan_yasi": 27.2
+    },
+    {
+      "ibbs2_kodu": "TR63",
+      "bolge_illeri": "Hatay, Kahramanmaraş, Osmaniye",
+      "yil": 2014,
+      "toplam_dogurganlik_hizi": 2.72,
+      "annenin_medyan_yasi": 27.5
+    },
+    {
+      "ibbs2_kodu": "TR63",
+      "bolge_illeri": "Hatay, Kahramanmaraş, Osmaniye",
+      "yil": 2015,
+      "toplam_dogurganlik_hizi": 2.65,
+      "annenin_medyan_yasi": 27.7
+    },
+    {
+      "ibbs2_kodu": "TR63",
+      "bolge_illeri": "Hatay, Kahramanmaraş, Osmaniye",
+      "yil": 2016,
+      "toplam_dogurganlik_hizi": 2.61,
+      "annenin_medyan_yasi": 27.7
+    },
+    {
+      "ibbs2_kodu": "TR63",
+      "bolge_illeri": "Hatay, Kahramanmaraş, Osmaniye",
+      "yil": 2017,
+      "toplam_dogurganlik_hizi": 2.53,
+      "annenin_medyan_yasi": 27.7
+    },
+    {
+      "ibbs2_kodu": "TR63",
+      "bolge_illeri": "Hatay, Kahramanmaraş, Osmaniye",
+      "yil": 2018,
+      "toplam_dogurganlik_hizi": 2.42,
+      "annenin_medyan_yasi": 27.8
+    },
+    {
+      "ibbs2_kodu": "TR63",
+      "bolge_illeri": "Hatay, Kahramanmaraş, Osmaniye",
+      "yil": 2019,
+      "toplam_dogurganlik_hizi": 2.3,
+      "annenin_medyan_yasi": 27.8
+    },
+    {
+      "ibbs2_kodu": "TR63",
+      "bolge_illeri": "Hatay, Kahramanmaraş, Osmaniye",
+      "yil": 2020,
+      "toplam_dogurganlik_hizi": 2.14,
+      "annenin_medyan_yasi": 27.7
+    },
+    {
+      "ibbs2_kodu": "TR63",
+      "bolge_illeri": "Hatay, Kahramanmaraş, Osmaniye",
+      "yil": 2022,
+      "toplam_dogurganlik_hizi": 2,
+      "annenin_medyan_yasi": 27.9
+    },
+    {
+      "ibbs2_kodu": "TR63",
+      "bolge_illeri": "Hatay, Kahramanmaraş, Osmaniye",
+      "yil": 2024,
+      "toplam_dogurganlik_hizi": 1.82,
+      "annenin_medyan_yasi": 27.8
+    },
+    {
+      "ibbs2_kodu": "TR71",
+      "bolge_illeri": "Kırıkkale, Aksaray, Niğde, Nevşehir, Kırşehir",
+      "yil": 2009,
+      "toplam_dogurganlik_hizi": 2.13,
+      "annenin_medyan_yasi": 25.5
+    },
+    {
+      "ibbs2_kodu": "TR71",
+      "bolge_illeri": "Kırıkkale, Aksaray, Niğde, Nevşehir, Kırşehir",
+      "yil": 2010,
+      "toplam_dogurganlik_hizi": 2.02,
+      "annenin_medyan_yasi": 25.8
+    },
+    {
+      "ibbs2_kodu": "TR71",
+      "bolge_illeri": "Kırıkkale, Aksaray, Niğde, Nevşehir, Kırşehir",
+      "yil": 2011,
+      "toplam_dogurganlik_hizi": 2,
+      "annenin_medyan_yasi": 26
+    },
+    {
+      "ibbs2_kodu": "TR71",
+      "bolge_illeri": "Kırıkkale, Aksaray, Niğde, Nevşehir, Kırşehir",
+      "yil": 2012,
+      "toplam_dogurganlik_hizi": 2.01,
+      "annenin_medyan_yasi": 26.4
+    },
+    {
+      "ibbs2_kodu": "TR71",
+      "bolge_illeri": "Kırıkkale, Aksaray, Niğde, Nevşehir, Kırşehir",
+      "yil": 2013,
+      "toplam_dogurganlik_hizi": 2,
+      "annenin_medyan_yasi": 26.7
+    },
+    {
+      "ibbs2_kodu": "TR71",
+      "bolge_illeri": "Kırıkkale, Aksaray, Niğde, Nevşehir, Kırşehir",
+      "yil": 2014,
+      "toplam_dogurganlik_hizi": 2.08,
+      "annenin_medyan_yasi": 27
+    },
+    {
+      "ibbs2_kodu": "TR71",
+      "bolge_illeri": "Kırıkkale, Aksaray, Niğde, Nevşehir, Kırşehir",
+      "yil": 2015,
+      "toplam_dogurganlik_hizi": 2.02,
+      "annenin_medyan_yasi": 27.2
+    },
+    {
+      "ibbs2_kodu": "TR71",
+      "bolge_illeri": "Kırıkkale, Aksaray, Niğde, Nevşehir, Kırşehir",
+      "yil": 2016,
+      "toplam_dogurganlik_hizi": 2,
+      "annenin_medyan_yasi": 27.3
+    },
+    {
+      "ibbs2_kodu": "TR71",
+      "bolge_illeri": "Kırıkkale, Aksaray, Niğde, Nevşehir, Kırşehir",
+      "yil": 2017,
+      "toplam_dogurganlik_hizi": 1.93,
+      "annenin_medyan_yasi": 27.4
+    },
+    {
+      "ibbs2_kodu": "TR71",
+      "bolge_illeri": "Kırıkkale, Aksaray, Niğde, Nevşehir, Kırşehir",
+      "yil": 2018,
+      "toplam_dogurganlik_hizi": 1.87,
+      "annenin_medyan_yasi": 27.5
+    },
+    {
+      "ibbs2_kodu": "TR71",
+      "bolge_illeri": "Kırıkkale, Aksaray, Niğde, Nevşehir, Kırşehir",
+      "yil": 2019,
+      "toplam_dogurganlik_hizi": 1.77,
+      "annenin_medyan_yasi": 27.5
+    },
+    {
+      "ibbs2_kodu": "TR71",
+      "bolge_illeri": "Kırıkkale, Aksaray, Niğde, Nevşehir, Kırşehir",
+      "yil": 2020,
+      "toplam_dogurganlik_hizi": 1.67,
+      "annenin_medyan_yasi": 27.6
+    },
+    {
+      "ibbs2_kodu": "TR71",
+      "bolge_illeri": "Kırıkkale, Aksaray, Niğde, Nevşehir, Kırşehir",
+      "yil": 2022,
+      "toplam_dogurganlik_hizi": 1.58,
+      "annenin_medyan_yasi": 27.6
+    },
+    {
+      "ibbs2_kodu": "TR71",
+      "bolge_illeri": "Kırıkkale, Aksaray, Niğde, Nevşehir, Kırşehir",
+      "yil": 2024,
+      "toplam_dogurganlik_hizi": 1.44,
+      "annenin_medyan_yasi": 27.8
+    },
+    {
+      "ibbs2_kodu": "TR72",
+      "bolge_illeri": "Kayseri, Sivas, Yozgat",
+      "yil": 2009,
+      "toplam_dogurganlik_hizi": 2.17,
+      "annenin_medyan_yasi": 25.9
+    },
+    {
+      "ibbs2_kodu": "TR72",
+      "bolge_illeri": "Kayseri, Sivas, Yozgat",
+      "yil": 2010,
+      "toplam_dogurganlik_hizi": 2.07,
+      "annenin_medyan_yasi": 26.2
+    },
+    {
+      "ibbs2_kodu": "TR72",
+      "bolge_illeri": "Kayseri, Sivas, Yozgat",
+      "yil": 2011,
+      "toplam_dogurganlik_hizi": 2.07,
+      "annenin_medyan_yasi": 26.5
+    },
+    {
+      "ibbs2_kodu": "TR72",
+      "bolge_illeri": "Kayseri, Sivas, Yozgat",
+      "yil": 2012,
+      "toplam_dogurganlik_hizi": 2.07,
+      "annenin_medyan_yasi": 26.9
+    },
+    {
+      "ibbs2_kodu": "TR72",
+      "bolge_illeri": "Kayseri, Sivas, Yozgat",
+      "yil": 2013,
+      "toplam_dogurganlik_hizi": 2.04,
+      "annenin_medyan_yasi": 27.1
+    },
+    {
+      "ibbs2_kodu": "TR72",
+      "bolge_illeri": "Kayseri, Sivas, Yozgat",
+      "yil": 2014,
+      "toplam_dogurganlik_hizi": 2.12,
+      "annenin_medyan_yasi": 27.4
+    },
+    {
+      "ibbs2_kodu": "TR72",
+      "bolge_illeri": "Kayseri, Sivas, Yozgat",
+      "yil": 2015,
+      "toplam_dogurganlik_hizi": 2.09,
+      "annenin_medyan_yasi": 27.7
+    },
+    {
+      "ibbs2_kodu": "TR72",
+      "bolge_illeri": "Kayseri, Sivas, Yozgat",
+      "yil": 2016,
+      "toplam_dogurganlik_hizi": 2.05,
+      "annenin_medyan_yasi": 27.8
+    },
+    {
+      "ibbs2_kodu": "TR72",
+      "bolge_illeri": "Kayseri, Sivas, Yozgat",
+      "yil": 2017,
+      "toplam_dogurganlik_hizi": 1.98,
+      "annenin_medyan_yasi": 28
+    },
+    {
+      "ibbs2_kodu": "TR72",
+      "bolge_illeri": "Kayseri, Sivas, Yozgat",
+      "yil": 2018,
+      "toplam_dogurganlik_hizi": 1.88,
+      "annenin_medyan_yasi": 28.2
+    },
+    {
+      "ibbs2_kodu": "TR72",
+      "bolge_illeri": "Kayseri, Sivas, Yozgat",
+      "yil": 2019,
+      "toplam_dogurganlik_hizi": 1.78,
+      "annenin_medyan_yasi": 28.2
+    },
+    {
+      "ibbs2_kodu": "TR72",
+      "bolge_illeri": "Kayseri, Sivas, Yozgat",
+      "yil": 2020,
+      "toplam_dogurganlik_hizi": 1.66,
+      "annenin_medyan_yasi": 28.3
+    },
+    {
+      "ibbs2_kodu": "TR72",
+      "bolge_illeri": "Kayseri, Sivas, Yozgat",
+      "yil": 2022,
+      "toplam_dogurganlik_hizi": 1.54,
+      "annenin_medyan_yasi": 28.4
+    },
+    {
+      "ibbs2_kodu": "TR72",
+      "bolge_illeri": "Kayseri, Sivas, Yozgat",
+      "yil": 2024,
+      "toplam_dogurganlik_hizi": 1.42,
+      "annenin_medyan_yasi": 28.8
+    },
+    {
+      "ibbs2_kodu": "TR81",
+      "bolge_illeri": "Zonguldak, Karabük, Bartın",
+      "yil": 2009,
+      "toplam_dogurganlik_hizi": 1.69,
+      "annenin_medyan_yasi": 26.6
+    },
+    {
+      "ibbs2_kodu": "TR81",
+      "bolge_illeri": "Zonguldak, Karabük, Bartın",
+      "yil": 2010,
+      "toplam_dogurganlik_hizi": 1.63,
+      "annenin_medyan_yasi": 27
+    },
+    {
+      "ibbs2_kodu": "TR81",
+      "bolge_illeri": "Zonguldak, Karabük, Bartın",
+      "yil": 2011,
+      "toplam_dogurganlik_hizi": 1.59,
+      "annenin_medyan_yasi": 27.2
+    },
+    {
+      "ibbs2_kodu": "TR81",
+      "bolge_illeri": "Zonguldak, Karabük, Bartın",
+      "yil": 2012,
+      "toplam_dogurganlik_hizi": 1.57,
+      "annenin_medyan_yasi": 27.5
+    },
+    {
+      "ibbs2_kodu": "TR81",
+      "bolge_illeri": "Zonguldak, Karabük, Bartın",
+      "yil": 2013,
+      "toplam_dogurganlik_hizi": 1.57,
+      "annenin_medyan_yasi": 28
+    },
+    {
+      "ibbs2_kodu": "TR81",
+      "bolge_illeri": "Zonguldak, Karabük, Bartın",
+      "yil": 2014,
+      "toplam_dogurganlik_hizi": 1.59,
+      "annenin_medyan_yasi": 28.2
+    },
+    {
+      "ibbs2_kodu": "TR81",
+      "bolge_illeri": "Zonguldak, Karabük, Bartın",
+      "yil": 2015,
+      "toplam_dogurganlik_hizi": 1.55,
+      "annenin_medyan_yasi": 28.5
+    },
+    {
+      "ibbs2_kodu": "TR81",
+      "bolge_illeri": "Zonguldak, Karabük, Bartın",
+      "yil": 2016,
+      "toplam_dogurganlik_hizi": 1.48,
+      "annenin_medyan_yasi": 28.7
+    },
+    {
+      "ibbs2_kodu": "TR81",
+      "bolge_illeri": "Zonguldak, Karabük, Bartın",
+      "yil": 2017,
+      "toplam_dogurganlik_hizi": 1.46,
+      "annenin_medyan_yasi": 28.6
+    },
+    {
+      "ibbs2_kodu": "TR81",
+      "bolge_illeri": "Zonguldak, Karabük, Bartın",
+      "yil": 2018,
+      "toplam_dogurganlik_hizi": 1.44,
+      "annenin_medyan_yasi": 28.8
+    },
+    {
+      "ibbs2_kodu": "TR81",
+      "bolge_illeri": "Zonguldak, Karabük, Bartın",
+      "yil": 2019,
+      "toplam_dogurganlik_hizi": 1.38,
+      "annenin_medyan_yasi": 29
+    },
+    {
+      "ibbs2_kodu": "TR81",
+      "bolge_illeri": "Zonguldak, Karabük, Bartın",
+      "yil": 2020,
+      "toplam_dogurganlik_hizi": 1.31,
+      "annenin_medyan_yasi": 28.9
+    },
+    {
+      "ibbs2_kodu": "TR81",
+      "bolge_illeri": "Zonguldak, Karabük, Bartın",
+      "yil": 2022,
+      "toplam_dogurganlik_hizi": 1.2,
+      "annenin_medyan_yasi": 28.9
+    },
+    {
+      "ibbs2_kodu": "TR81",
+      "bolge_illeri": "Zonguldak, Karabük, Bartın",
+      "yil": 2024,
+      "toplam_dogurganlik_hizi": 1.15,
+      "annenin_medyan_yasi": 29.2
+    },
+    {
+      "ibbs2_kodu": "TR82",
+      "bolge_illeri": "Kastamonu, Çankırı, Sinop",
+      "yil": 2009,
+      "toplam_dogurganlik_hizi": 1.81,
+      "annenin_medyan_yasi": 26.2
+    },
+    {
+      "ibbs2_kodu": "TR82",
+      "bolge_illeri": "Kastamonu, Çankırı, Sinop",
+      "yil": 2010,
+      "toplam_dogurganlik_hizi": 1.76,
+      "annenin_medyan_yasi": 26.4
+    },
+    {
+      "ibbs2_kodu": "TR82",
+      "bolge_illeri": "Kastamonu, Çankırı, Sinop",
+      "yil": 2011,
+      "toplam_dogurganlik_hizi": 1.73,
+      "annenin_medyan_yasi": 26.8
+    },
+    {
+      "ibbs2_kodu": "TR82",
+      "bolge_illeri": "Kastamonu, Çankırı, Sinop",
+      "yil": 2012,
+      "toplam_dogurganlik_hizi": 1.76,
+      "annenin_medyan_yasi": 27.1
+    },
+    {
+      "ibbs2_kodu": "TR82",
+      "bolge_illeri": "Kastamonu, Çankırı, Sinop",
+      "yil": 2013,
+      "toplam_dogurganlik_hizi": 1.71,
+      "annenin_medyan_yasi": 27.5
+    },
+    {
+      "ibbs2_kodu": "TR82",
+      "bolge_illeri": "Kastamonu, Çankırı, Sinop",
+      "yil": 2014,
+      "toplam_dogurganlik_hizi": 1.7,
+      "annenin_medyan_yasi": 27.6
+    },
+    {
+      "ibbs2_kodu": "TR82",
+      "bolge_illeri": "Kastamonu, Çankırı, Sinop",
+      "yil": 2015,
+      "toplam_dogurganlik_hizi": 1.68,
+      "annenin_medyan_yasi": 27.9
+    },
+    {
+      "ibbs2_kodu": "TR82",
+      "bolge_illeri": "Kastamonu, Çankırı, Sinop",
+      "yil": 2016,
+      "toplam_dogurganlik_hizi": 1.67,
+      "annenin_medyan_yasi": 28
+    },
+    {
+      "ibbs2_kodu": "TR82",
+      "bolge_illeri": "Kastamonu, Çankırı, Sinop",
+      "yil": 2017,
+      "toplam_dogurganlik_hizi": 1.61,
+      "annenin_medyan_yasi": 28.1
+    },
+    {
+      "ibbs2_kodu": "TR82",
+      "bolge_illeri": "Kastamonu, Çankırı, Sinop",
+      "yil": 2018,
+      "toplam_dogurganlik_hizi": 1.6,
+      "annenin_medyan_yasi": 28.2
+    },
+    {
+      "ibbs2_kodu": "TR82",
+      "bolge_illeri": "Kastamonu, Çankırı, Sinop",
+      "yil": 2019,
+      "toplam_dogurganlik_hizi": 1.56,
+      "annenin_medyan_yasi": 28.3
+    },
+    {
+      "ibbs2_kodu": "TR82",
+      "bolge_illeri": "Kastamonu, Çankırı, Sinop",
+      "yil": 2020,
+      "toplam_dogurganlik_hizi": 1.52,
+      "annenin_medyan_yasi": 28.5
+    },
+    {
+      "ibbs2_kodu": "TR82",
+      "bolge_illeri": "Kastamonu, Çankırı, Sinop",
+      "yil": 2022,
+      "toplam_dogurganlik_hizi": 1.43,
+      "annenin_medyan_yasi": 28.5
+    },
+    {
+      "ibbs2_kodu": "TR82",
+      "bolge_illeri": "Kastamonu, Çankırı, Sinop",
+      "yil": 2024,
+      "toplam_dogurganlik_hizi": 1.32,
+      "annenin_medyan_yasi": 28.7
+    },
+    {
+      "ibbs2_kodu": "TR83",
+      "bolge_illeri": "Samsun, Tokat, Çorum, Amasya",
+      "yil": 2009,
+      "toplam_dogurganlik_hizi": 1.89,
+      "annenin_medyan_yasi": 26.1
+    },
+    {
+      "ibbs2_kodu": "TR83",
+      "bolge_illeri": "Samsun, Tokat, Çorum, Amasya",
+      "yil": 2010,
+      "toplam_dogurganlik_hizi": 1.83,
+      "annenin_medyan_yasi": 26.4
+    },
+    {
+      "ibbs2_kodu": "TR83",
+      "bolge_illeri": "Samsun, Tokat, Çorum, Amasya",
+      "yil": 2011,
+      "toplam_dogurganlik_hizi": 1.79,
+      "annenin_medyan_yasi": 26.7
+    },
+    {
+      "ibbs2_kodu": "TR83",
+      "bolge_illeri": "Samsun, Tokat, Çorum, Amasya",
+      "yil": 2012,
+      "toplam_dogurganlik_hizi": 1.83,
+      "annenin_medyan_yasi": 27
+    },
+    {
+      "ibbs2_kodu": "TR83",
+      "bolge_illeri": "Samsun, Tokat, Çorum, Amasya",
+      "yil": 2013,
+      "toplam_dogurganlik_hizi": 1.82,
+      "annenin_medyan_yasi": 27.4
+    },
+    {
+      "ibbs2_kodu": "TR83",
+      "bolge_illeri": "Samsun, Tokat, Çorum, Amasya",
+      "yil": 2014,
+      "toplam_dogurganlik_hizi": 1.85,
+      "annenin_medyan_yasi": 27.5
+    },
+    {
+      "ibbs2_kodu": "TR83",
+      "bolge_illeri": "Samsun, Tokat, Çorum, Amasya",
+      "yil": 2015,
+      "toplam_dogurganlik_hizi": 1.8,
+      "annenin_medyan_yasi": 27.8
+    },
+    {
+      "ibbs2_kodu": "TR83",
+      "bolge_illeri": "Samsun, Tokat, Çorum, Amasya",
+      "yil": 2016,
+      "toplam_dogurganlik_hizi": 1.77,
+      "annenin_medyan_yasi": 28.1
+    },
+    {
+      "ibbs2_kodu": "TR83",
+      "bolge_illeri": "Samsun, Tokat, Çorum, Amasya",
+      "yil": 2017,
+      "toplam_dogurganlik_hizi": 1.75,
+      "annenin_medyan_yasi": 28.1
+    },
+    {
+      "ibbs2_kodu": "TR83",
+      "bolge_illeri": "Samsun, Tokat, Çorum, Amasya",
+      "yil": 2018,
+      "toplam_dogurganlik_hizi": 1.71,
+      "annenin_medyan_yasi": 28.4
+    },
+    {
+      "ibbs2_kodu": "TR83",
+      "bolge_illeri": "Samsun, Tokat, Çorum, Amasya",
+      "yil": 2019,
+      "toplam_dogurganlik_hizi": 1.64,
+      "annenin_medyan_yasi": 28.4
+    },
+    {
+      "ibbs2_kodu": "TR83",
+      "bolge_illeri": "Samsun, Tokat, Çorum, Amasya",
+      "yil": 2020,
+      "toplam_dogurganlik_hizi": 1.5,
+      "annenin_medyan_yasi": 28.4
+    },
+    {
+      "ibbs2_kodu": "TR83",
+      "bolge_illeri": "Samsun, Tokat, Çorum, Amasya",
+      "yil": 2022,
+      "toplam_dogurganlik_hizi": 1.39,
+      "annenin_medyan_yasi": 28.7
+    },
+    {
+      "ibbs2_kodu": "TR83",
+      "bolge_illeri": "Samsun, Tokat, Çorum, Amasya",
+      "yil": 2024,
+      "toplam_dogurganlik_hizi": 1.31,
+      "annenin_medyan_yasi": 28.9
+    },
+    {
+      "ibbs2_kodu": "TR90",
+      "bolge_illeri": "Trabzon, Ordu, Giresun, Rize, Artvin, Gümüşhane",
+      "yil": 2008,
+      "toplam_dogurganlik_hizi": 1.77,
+      "annenin_medyan_yasi": 27.1
+    },
+    {
+      "ibbs2_kodu": "TR90",
+      "bolge_illeri": "Trabzon, Ordu, Giresun, Rize, Artvin, Gümüşhane",
+      "yil": 2009,
+      "toplam_dogurganlik_hizi": 1.85,
+      "annenin_medyan_yasi": 27.3
+    },
+    {
+      "ibbs2_kodu": "TR90",
+      "bolge_illeri": "Trabzon, Ordu, Giresun, Rize, Artvin, Gümüşhane",
+      "yil": 2010,
+      "toplam_dogurganlik_hizi": 1.79,
+      "annenin_medyan_yasi": 27.5
+    },
+    {
+      "ibbs2_kodu": "TR90",
+      "bolge_illeri": "Trabzon, Ordu, Giresun, Rize, Artvin, Gümüşhane",
+      "yil": 2011,
+      "toplam_dogurganlik_hizi": 1.76,
+      "annenin_medyan_yasi": 27.8
+    },
+    {
+      "ibbs2_kodu": "TR90",
+      "bolge_illeri": "Trabzon, Ordu, Giresun, Rize, Artvin, Gümüşhane",
+      "yil": 2012,
+      "toplam_dogurganlik_hizi": 1.77,
+      "annenin_medyan_yasi": 28.1
+    },
+    {
+      "ibbs2_kodu": "TR90",
+      "bolge_illeri": "Trabzon, Ordu, Giresun, Rize, Artvin, Gümüşhane",
+      "yil": 2013,
+      "toplam_dogurganlik_hizi": 1.76,
+      "annenin_medyan_yasi": 28.3
+    },
+    {
+      "ibbs2_kodu": "TR90",
+      "bolge_illeri": "Trabzon, Ordu, Giresun, Rize, Artvin, Gümüşhane",
+      "yil": 2014,
+      "toplam_dogurganlik_hizi": 1.79,
+      "annenin_medyan_yasi": 28.6
+    },
+    {
+      "ibbs2_kodu": "TR90",
+      "bolge_illeri": "Trabzon, Ordu, Giresun, Rize, Artvin, Gümüşhane",
+      "yil": 2015,
+      "toplam_dogurganlik_hizi": 1.77,
+      "annenin_medyan_yasi": 28.7
+    },
+    {
+      "ibbs2_kodu": "TR90",
+      "bolge_illeri": "Trabzon, Ordu, Giresun, Rize, Artvin, Gümüşhane",
+      "yil": 2016,
+      "toplam_dogurganlik_hizi": 1.76,
+      "annenin_medyan_yasi": 28.9
+    },
+    {
+      "ibbs2_kodu": "TR90",
+      "bolge_illeri": "Trabzon, Ordu, Giresun, Rize, Artvin, Gümüşhane",
+      "yil": 2017,
+      "toplam_dogurganlik_hizi": 1.71,
+      "annenin_medyan_yasi": 29
+    },
+    {
+      "ibbs2_kodu": "TR90",
+      "bolge_illeri": "Trabzon, Ordu, Giresun, Rize, Artvin, Gümüşhane",
+      "yil": 2018,
+      "toplam_dogurganlik_hizi": 1.68,
+      "annenin_medyan_yasi": 29.2
+    },
+    {
+      "ibbs2_kodu": "TR90",
+      "bolge_illeri": "Trabzon, Ordu, Giresun, Rize, Artvin, Gümüşhane",
+      "yil": 2019,
+      "toplam_dogurganlik_hizi": 1.6,
+      "annenin_medyan_yasi": 29.3
+    },
+    {
+      "ibbs2_kodu": "TR90",
+      "bolge_illeri": "Trabzon, Ordu, Giresun, Rize, Artvin, Gümüşhane",
+      "yil": 2020,
+      "toplam_dogurganlik_hizi": 1.52,
+      "annenin_medyan_yasi": 29.3
+    },
+    {
+      "ibbs2_kodu": "TR90",
+      "bolge_illeri": "Trabzon, Ordu, Giresun, Rize, Artvin, Gümüşhane",
+      "yil": 2022,
+      "toplam_dogurganlik_hizi": 1.39,
+      "annenin_medyan_yasi": 29.6
+    },
+    {
+      "ibbs2_kodu": "TR90",
+      "bolge_illeri": "Trabzon, Ordu, Giresun, Rize, Artvin, Gümüşhane",
+      "yil": 2024,
+      "toplam_dogurganlik_hizi": 1.3,
+      "annenin_medyan_yasi": 29.9
+    },
+    {
+      "ibbs2_kodu": "TRA1",
+      "bolge_illeri": "Erzurum, Erzincan, Bayburt",
+      "yil": 2009,
+      "toplam_dogurganlik_hizi": 2.36,
+      "annenin_medyan_yasi": 26.7
+    },
+    {
+      "ibbs2_kodu": "TRA1",
+      "bolge_illeri": "Erzurum, Erzincan, Bayburt",
+      "yil": 2010,
+      "toplam_dogurganlik_hizi": 2.29,
+      "annenin_medyan_yasi": 26.8
+    },
+    {
+      "ibbs2_kodu": "TRA1",
+      "bolge_illeri": "Erzurum, Erzincan, Bayburt",
+      "yil": 2011,
+      "toplam_dogurganlik_hizi": 2.35,
+      "annenin_medyan_yasi": 27.1
+    },
+    {
+      "ibbs2_kodu": "TRA1",
+      "bolge_illeri": "Erzurum, Erzincan, Bayburt",
+      "yil": 2012,
+      "toplam_dogurganlik_hizi": 2.34,
+      "annenin_medyan_yasi": 27.3
+    },
+    {
+      "ibbs2_kodu": "TRA1",
+      "bolge_illeri": "Erzurum, Erzincan, Bayburt",
+      "yil": 2013,
+      "toplam_dogurganlik_hizi": 2.32,
+      "annenin_medyan_yasi": 27.6
+    },
+    {
+      "ibbs2_kodu": "TRA1",
+      "bolge_illeri": "Erzurum, Erzincan, Bayburt",
+      "yil": 2014,
+      "toplam_dogurganlik_hizi": 2.39,
+      "annenin_medyan_yasi": 27.7
+    },
+    {
+      "ibbs2_kodu": "TRA1",
+      "bolge_illeri": "Erzurum, Erzincan, Bayburt",
+      "yil": 2015,
+      "toplam_dogurganlik_hizi": 2.33,
+      "annenin_medyan_yasi": 27.9
+    },
+    {
+      "ibbs2_kodu": "TRA1",
+      "bolge_illeri": "Erzurum, Erzincan, Bayburt",
+      "yil": 2016,
+      "toplam_dogurganlik_hizi": 2.29,
+      "annenin_medyan_yasi": 28
+    },
+    {
+      "ibbs2_kodu": "TRA1",
+      "bolge_illeri": "Erzurum, Erzincan, Bayburt",
+      "yil": 2017,
+      "toplam_dogurganlik_hizi": 2.21,
+      "annenin_medyan_yasi": 28
+    },
+    {
+      "ibbs2_kodu": "TRA1",
+      "bolge_illeri": "Erzurum, Erzincan, Bayburt",
+      "yil": 2018,
+      "toplam_dogurganlik_hizi": 2.08,
+      "annenin_medyan_yasi": 28.3
+    },
+    {
+      "ibbs2_kodu": "TRA1",
+      "bolge_illeri": "Erzurum, Erzincan, Bayburt",
+      "yil": 2019,
+      "toplam_dogurganlik_hizi": 2.01,
+      "annenin_medyan_yasi": 28.2
+    },
+    {
+      "ibbs2_kodu": "TRA1",
+      "bolge_illeri": "Erzurum, Erzincan, Bayburt",
+      "yil": 2020,
+      "toplam_dogurganlik_hizi": 1.88,
+      "annenin_medyan_yasi": 28.1
+    },
+    {
+      "ibbs2_kodu": "TRA1",
+      "bolge_illeri": "Erzurum, Erzincan, Bayburt",
+      "yil": 2022,
+      "toplam_dogurganlik_hizi": 1.67,
+      "annenin_medyan_yasi": 28.5
+    },
+    {
+      "ibbs2_kodu": "TRA1",
+      "bolge_illeri": "Erzurum, Erzincan, Bayburt",
+      "yil": 2024,
+      "toplam_dogurganlik_hizi": 1.49,
+      "annenin_medyan_yasi": 29.1
+    },
+    {
+      "ibbs2_kodu": "TRA2",
+      "bolge_illeri": "Ağrı, Kars, Iğdır, Ardahan",
+      "yil": 2009,
+      "toplam_dogurganlik_hizi": 3.44,
+      "annenin_medyan_yasi": 25.7
+    },
+    {
+      "ibbs2_kodu": "TRA2",
+      "bolge_illeri": "Ağrı, Kars, Iğdır, Ardahan",
+      "yil": 2010,
+      "toplam_dogurganlik_hizi": 3.4,
+      "annenin_medyan_yasi": 26
+    },
+    {
+      "ibbs2_kodu": "TRA2",
+      "bolge_illeri": "Ağrı, Kars, Iğdır, Ardahan",
+      "yil": 2011,
+      "toplam_dogurganlik_hizi": 3.38,
+      "annenin_medyan_yasi": 25.9
+    },
+    {
+      "ibbs2_kodu": "TRA2",
+      "bolge_illeri": "Ağrı, Kars, Iğdır, Ardahan",
+      "yil": 2012,
+      "toplam_dogurganlik_hizi": 3.36,
+      "annenin_medyan_yasi": 26.2
+    },
+    {
+      "ibbs2_kodu": "TRA2",
+      "bolge_illeri": "Ağrı, Kars, Iğdır, Ardahan",
+      "yil": 2013,
+      "toplam_dogurganlik_hizi": 3.29,
+      "annenin_medyan_yasi": 26.1
+    },
+    {
+      "ibbs2_kodu": "TRA2",
+      "bolge_illeri": "Ağrı, Kars, Iğdır, Ardahan",
+      "yil": 2014,
+      "toplam_dogurganlik_hizi": 3.34,
+      "annenin_medyan_yasi": 26.1
+    },
+    {
+      "ibbs2_kodu": "TRA2",
+      "bolge_illeri": "Ağrı, Kars, Iğdır, Ardahan",
+      "yil": 2015,
+      "toplam_dogurganlik_hizi": 3.21,
+      "annenin_medyan_yasi": 26.2
+    },
+    {
+      "ibbs2_kodu": "TRA2",
+      "bolge_illeri": "Ağrı, Kars, Iğdır, Ardahan",
+      "yil": 2016,
+      "toplam_dogurganlik_hizi": 3.13,
+      "annenin_medyan_yasi": 26.2
+    },
+    {
+      "ibbs2_kodu": "TRA2",
+      "bolge_illeri": "Ağrı, Kars, Iğdır, Ardahan",
+      "yil": 2017,
+      "toplam_dogurganlik_hizi": 3.06,
+      "annenin_medyan_yasi": 26.2
+    },
+    {
+      "ibbs2_kodu": "TRA2",
+      "bolge_illeri": "Ağrı, Kars, Iğdır, Ardahan",
+      "yil": 2018,
+      "toplam_dogurganlik_hizi": 2.81,
+      "annenin_medyan_yasi": 26.2
+    },
+    {
+      "ibbs2_kodu": "TRA2",
+      "bolge_illeri": "Ağrı, Kars, Iğdır, Ardahan",
+      "yil": 2019,
+      "toplam_dogurganlik_hizi": 2.71,
+      "annenin_medyan_yasi": 26.3
+    },
+    {
+      "ibbs2_kodu": "TRA2",
+      "bolge_illeri": "Ağrı, Kars, Iğdır, Ardahan",
+      "yil": 2020,
+      "toplam_dogurganlik_hizi": 2.48,
+      "annenin_medyan_yasi": 26.4
+    },
+    {
+      "ibbs2_kodu": "TRA2",
+      "bolge_illeri": "Ağrı, Kars, Iğdır, Ardahan",
+      "yil": 2022,
+      "toplam_dogurganlik_hizi": 2.18,
+      "annenin_medyan_yasi": 27
+    },
+    {
+      "ibbs2_kodu": "TRA2",
+      "bolge_illeri": "Ağrı, Kars, Iğdır, Ardahan",
+      "yil": 2024,
+      "toplam_dogurganlik_hizi": 1.87,
+      "annenin_medyan_yasi": 27.4
+    },
+    {
+      "ibbs2_kodu": "TRB1",
+      "bolge_illeri": "Malatya, Elazığ, Bingöl, Tunceli",
+      "yil": 2009,
+      "toplam_dogurganlik_hizi": 2.1,
+      "annenin_medyan_yasi": 27.5
+    },
+    {
+      "ibbs2_kodu": "TRB1",
+      "bolge_illeri": "Malatya, Elazığ, Bingöl, Tunceli",
+      "yil": 2010,
+      "toplam_dogurganlik_hizi": 2.04,
+      "annenin_medyan_yasi": 27.8
+    },
+    {
+      "ibbs2_kodu": "TRB1",
+      "bolge_illeri": "Malatya, Elazığ, Bingöl, Tunceli",
+      "yil": 2011,
+      "toplam_dogurganlik_hizi": 2.03,
+      "annenin_medyan_yasi": 27.9
+    },
+    {
+      "ibbs2_kodu": "TRB1",
+      "bolge_illeri": "Malatya, Elazığ, Bingöl, Tunceli",
+      "yil": 2012,
+      "toplam_dogurganlik_hizi": 2.02,
+      "annenin_medyan_yasi": 28.1
+    },
+    {
+      "ibbs2_kodu": "TRB1",
+      "bolge_illeri": "Malatya, Elazığ, Bingöl, Tunceli",
+      "yil": 2013,
+      "toplam_dogurganlik_hizi": 2,
+      "annenin_medyan_yasi": 28.5
+    },
+    {
+      "ibbs2_kodu": "TRB1",
+      "bolge_illeri": "Malatya, Elazığ, Bingöl, Tunceli",
+      "yil": 2014,
+      "toplam_dogurganlik_hizi": 2.1,
+      "annenin_medyan_yasi": 28.6
+    },
+    {
+      "ibbs2_kodu": "TRB1",
+      "bolge_illeri": "Malatya, Elazığ, Bingöl, Tunceli",
+      "yil": 2015,
+      "toplam_dogurganlik_hizi": 2.05,
+      "annenin_medyan_yasi": 28.7
+    },
+    {
+      "ibbs2_kodu": "TRB1",
+      "bolge_illeri": "Malatya, Elazığ, Bingöl, Tunceli",
+      "yil": 2016,
+      "toplam_dogurganlik_hizi": 2.03,
+      "annenin_medyan_yasi": 28.9
+    },
+    {
+      "ibbs2_kodu": "TRB1",
+      "bolge_illeri": "Malatya, Elazığ, Bingöl, Tunceli",
+      "yil": 2017,
+      "toplam_dogurganlik_hizi": 2.02,
+      "annenin_medyan_yasi": 29
+    },
+    {
+      "ibbs2_kodu": "TRB1",
+      "bolge_illeri": "Malatya, Elazığ, Bingöl, Tunceli",
+      "yil": 2018,
+      "toplam_dogurganlik_hizi": 1.95,
+      "annenin_medyan_yasi": 29.1
+    },
+    {
+      "ibbs2_kodu": "TRB1",
+      "bolge_illeri": "Malatya, Elazığ, Bingöl, Tunceli",
+      "yil": 2019,
+      "toplam_dogurganlik_hizi": 1.87,
+      "annenin_medyan_yasi": 29.2
+    },
+    {
+      "ibbs2_kodu": "TRB1",
+      "bolge_illeri": "Malatya, Elazığ, Bingöl, Tunceli",
+      "yil": 2020,
+      "toplam_dogurganlik_hizi": 1.75,
+      "annenin_medyan_yasi": 29.2
+    },
+    {
+      "ibbs2_kodu": "TRB1",
+      "bolge_illeri": "Malatya, Elazığ, Bingöl, Tunceli",
+      "yil": 2022,
+      "toplam_dogurganlik_hizi": 1.59,
+      "annenin_medyan_yasi": 29.5
+    },
+    {
+      "ibbs2_kodu": "TRB1",
+      "bolge_illeri": "Malatya, Elazığ, Bingöl, Tunceli",
+      "yil": 2024,
+      "toplam_dogurganlik_hizi": 1.45,
+      "annenin_medyan_yasi": 29.8
+    },
+    {
+      "ibbs2_kodu": "TRB2",
+      "bolge_illeri": "Van, Muş, Bitlis, Hakkari",
+      "yil": 2009,
+      "toplam_dogurganlik_hizi": 3.84,
+      "annenin_medyan_yasi": 26.5
+    },
+    {
+      "ibbs2_kodu": "TRB2",
+      "bolge_illeri": "Van, Muş, Bitlis, Hakkari",
+      "yil": 2010,
+      "toplam_dogurganlik_hizi": 3.63,
+      "annenin_medyan_yasi": 26.7
+    },
+    {
+      "ibbs2_kodu": "TRB2",
+      "bolge_illeri": "Van, Muş, Bitlis, Hakkari",
+      "yil": 2011,
+      "toplam_dogurganlik_hizi": 3.53,
+      "annenin_medyan_yasi": 26.4
+    },
+    {
+      "ibbs2_kodu": "TRB2",
+      "bolge_illeri": "Van, Muş, Bitlis, Hakkari",
+      "yil": 2012,
+      "toplam_dogurganlik_hizi": 3.44,
+      "annenin_medyan_yasi": 26.5
+    },
+    {
+      "ibbs2_kodu": "TRB2",
+      "bolge_illeri": "Van, Muş, Bitlis, Hakkari",
+      "yil": 2013,
+      "toplam_dogurganlik_hizi": 3.47,
+      "annenin_medyan_yasi": 26.6
+    },
+    {
+      "ibbs2_kodu": "TRB2",
+      "bolge_illeri": "Van, Muş, Bitlis, Hakkari",
+      "yil": 2014,
+      "toplam_dogurganlik_hizi": 3.46,
+      "annenin_medyan_yasi": 26.6
+    },
+    {
+      "ibbs2_kodu": "TRB2",
+      "bolge_illeri": "Van, Muş, Bitlis, Hakkari",
+      "yil": 2015,
+      "toplam_dogurganlik_hizi": 3.29,
+      "annenin_medyan_yasi": 26.7
+    },
+    {
+      "ibbs2_kodu": "TRB2",
+      "bolge_illeri": "Van, Muş, Bitlis, Hakkari",
+      "yil": 2016,
+      "toplam_dogurganlik_hizi": 3.16,
+      "annenin_medyan_yasi": 26.6
+    },
+    {
+      "ibbs2_kodu": "TRB2",
+      "bolge_illeri": "Van, Muş, Bitlis, Hakkari",
+      "yil": 2017,
+      "toplam_dogurganlik_hizi": 3.13,
+      "annenin_medyan_yasi": 26.7
+    },
+    {
+      "ibbs2_kodu": "TRB2",
+      "bolge_illeri": "Van, Muş, Bitlis, Hakkari",
+      "yil": 2018,
+      "toplam_dogurganlik_hizi": 2.94,
+      "annenin_medyan_yasi": 27
+    },
+    {
+      "ibbs2_kodu": "TRB2",
+      "bolge_illeri": "Van, Muş, Bitlis, Hakkari",
+      "yil": 2019,
+      "toplam_dogurganlik_hizi": 2.84,
+      "annenin_medyan_yasi": 27.1
+    },
+    {
+      "ibbs2_kodu": "TRB2",
+      "bolge_illeri": "Van, Muş, Bitlis, Hakkari",
+      "yil": 2020,
+      "toplam_dogurganlik_hizi": 2.58,
+      "annenin_medyan_yasi": 27.2
+    },
+    {
+      "ibbs2_kodu": "TRB2",
+      "bolge_illeri": "Van, Muş, Bitlis, Hakkari",
+      "yil": 2022,
+      "toplam_dogurganlik_hizi": 2.32,
+      "annenin_medyan_yasi": 27.7
+    },
+    {
+      "ibbs2_kodu": "TRB2",
+      "bolge_illeri": "Van, Muş, Bitlis, Hakkari",
+      "yil": 2024,
+      "toplam_dogurganlik_hizi": 2.02,
+      "annenin_medyan_yasi": 28.2
+    },
+    {
+      "ibbs2_kodu": "TRC1",
+      "bolge_illeri": "Gaziantep, Adıyaman, Kilis",
+      "yil": 2009,
+      "toplam_dogurganlik_hizi": 3.02,
+      "annenin_medyan_yasi": 26.7
+    },
+    {
+      "ibbs2_kodu": "TRC1",
+      "bolge_illeri": "Gaziantep, Adıyaman, Kilis",
+      "yil": 2010,
+      "toplam_dogurganlik_hizi": 2.93,
+      "annenin_medyan_yasi": 26.9
+    },
+    {
+      "ibbs2_kodu": "TRC1",
+      "bolge_illeri": "Gaziantep, Adıyaman, Kilis",
+      "yil": 2011,
+      "toplam_dogurganlik_hizi": 2.92,
+      "annenin_medyan_yasi": 27
+    },
+    {
+      "ibbs2_kodu": "TRC1",
+      "bolge_illeri": "Gaziantep, Adıyaman, Kilis",
+      "yil": 2012,
+      "toplam_dogurganlik_hizi": 3.01,
+      "annenin_medyan_yasi": 27.2
+    },
+    {
+      "ibbs2_kodu": "TRC1",
+      "bolge_illeri": "Gaziantep, Adıyaman, Kilis",
+      "yil": 2013,
+      "toplam_dogurganlik_hizi": 3.01,
+      "annenin_medyan_yasi": 27.3
+    },
+    {
+      "ibbs2_kodu": "TRC1",
+      "bolge_illeri": "Gaziantep, Adıyaman, Kilis",
+      "yil": 2014,
+      "toplam_dogurganlik_hizi": 3.14,
+      "annenin_medyan_yasi": 27.5
+    },
+    {
+      "ibbs2_kodu": "TRC1",
+      "bolge_illeri": "Gaziantep, Adıyaman, Kilis",
+      "yil": 2015,
+      "toplam_dogurganlik_hizi": 3.07,
+      "annenin_medyan_yasi": 27.6
+    },
+    {
+      "ibbs2_kodu": "TRC1",
+      "bolge_illeri": "Gaziantep, Adıyaman, Kilis",
+      "yil": 2016,
+      "toplam_dogurganlik_hizi": 2.97,
+      "annenin_medyan_yasi": 27.5
+    },
+    {
+      "ibbs2_kodu": "TRC1",
+      "bolge_illeri": "Gaziantep, Adıyaman, Kilis",
+      "yil": 2017,
+      "toplam_dogurganlik_hizi": 2.87,
+      "annenin_medyan_yasi": 27.6
+    },
+    {
+      "ibbs2_kodu": "TRC1",
+      "bolge_illeri": "Gaziantep, Adıyaman, Kilis",
+      "yil": 2018,
+      "toplam_dogurganlik_hizi": 2.79,
+      "annenin_medyan_yasi": 27.7
+    },
+    {
+      "ibbs2_kodu": "TRC1",
+      "bolge_illeri": "Gaziantep, Adıyaman, Kilis",
+      "yil": 2019,
+      "toplam_dogurganlik_hizi": 2.59,
+      "annenin_medyan_yasi": 27.7
+    },
+    {
+      "ibbs2_kodu": "TRC1",
+      "bolge_illeri": "Gaziantep, Adıyaman, Kilis",
+      "yil": 2020,
+      "toplam_dogurganlik_hizi": 2.44,
+      "annenin_medyan_yasi": 27.7
+    },
+    {
+      "ibbs2_kodu": "TRC1",
+      "bolge_illeri": "Gaziantep, Adıyaman, Kilis",
+      "yil": 2022,
+      "toplam_dogurganlik_hizi": 2.35,
+      "annenin_medyan_yasi": 27.8
+    },
+    {
+      "ibbs2_kodu": "TRC1",
+      "bolge_illeri": "Gaziantep, Adıyaman, Kilis",
+      "yil": 2024,
+      "toplam_dogurganlik_hizi": 2.08,
+      "annenin_medyan_yasi": 27.8
+    },
+    {
+      "ibbs2_kodu": "TRC2",
+      "bolge_illeri": "Şanlıurfa, Diyarbakır",
+      "yil": 2009,
+      "toplam_dogurganlik_hizi": 3.89,
+      "annenin_medyan_yasi": 27.5
+    },
+    {
+      "ibbs2_kodu": "TRC2",
+      "bolge_illeri": "Şanlıurfa, Diyarbakır",
+      "yil": 2010,
+      "toplam_dogurganlik_hizi": 3.77,
+      "annenin_medyan_yasi": 27.8
+    },
+    {
+      "ibbs2_kodu": "TRC2",
+      "bolge_illeri": "Şanlıurfa, Diyarbakır",
+      "yil": 2011,
+      "toplam_dogurganlik_hizi": 3.78,
+      "annenin_medyan_yasi": 27.5
+    },
+    {
+      "ibbs2_kodu": "TRC2",
+      "bolge_illeri": "Şanlıurfa, Diyarbakır",
+      "yil": 2012,
+      "toplam_dogurganlik_hizi": 3.8,
+      "annenin_medyan_yasi": 27.6
+    },
+    {
+      "ibbs2_kodu": "TRC2",
+      "bolge_illeri": "Şanlıurfa, Diyarbakır",
+      "yil": 2013,
+      "toplam_dogurganlik_hizi": 3.75,
+      "annenin_medyan_yasi": 27.6
+    },
+    {
+      "ibbs2_kodu": "TRC2",
+      "bolge_illeri": "Şanlıurfa, Diyarbakır",
+      "yil": 2014,
+      "toplam_dogurganlik_hizi": 3.91,
+      "annenin_medyan_yasi": 27.6
+    },
+    {
+      "ibbs2_kodu": "TRC2",
+      "bolge_illeri": "Şanlıurfa, Diyarbakır",
+      "yil": 2015,
+      "toplam_dogurganlik_hizi": 3.81,
+      "annenin_medyan_yasi": 27.6
+    },
+    {
+      "ibbs2_kodu": "TRC2",
+      "bolge_illeri": "Şanlıurfa, Diyarbakır",
+      "yil": 2016,
+      "toplam_dogurganlik_hizi": 3.75,
+      "annenin_medyan_yasi": 27.5
+    },
+    {
+      "ibbs2_kodu": "TRC2",
+      "bolge_illeri": "Şanlıurfa, Diyarbakır",
+      "yil": 2017,
+      "toplam_dogurganlik_hizi": 3.73,
+      "annenin_medyan_yasi": 27.5
+    },
+    {
+      "ibbs2_kodu": "TRC2",
+      "bolge_illeri": "Şanlıurfa, Diyarbakır",
+      "yil": 2018,
+      "toplam_dogurganlik_hizi": 3.57,
+      "annenin_medyan_yasi": 27.7
+    },
+    {
+      "ibbs2_kodu": "TRC2",
+      "bolge_illeri": "Şanlıurfa, Diyarbakır",
+      "yil": 2019,
+      "toplam_dogurganlik_hizi": 3.36,
+      "annenin_medyan_yasi": 27.7
+    },
+    {
+      "ibbs2_kodu": "TRC2",
+      "bolge_illeri": "Şanlıurfa, Diyarbakır",
+      "yil": 2020,
+      "toplam_dogurganlik_hizi": 3.15,
+      "annenin_medyan_yasi": 27.8
+    },
+    {
+      "ibbs2_kodu": "TRC2",
+      "bolge_illeri": "Şanlıurfa, Diyarbakır",
+      "yil": 2022,
+      "toplam_dogurganlik_hizi": 3.04,
+      "annenin_medyan_yasi": 28
+    },
+    {
+      "ibbs2_kodu": "TRC2",
+      "bolge_illeri": "Şanlıurfa, Diyarbakır",
+      "yil": 2024,
+      "toplam_dogurganlik_hizi": 2.78,
+      "annenin_medyan_yasi": 28
+    },
+    {
+      "ibbs2_kodu": "TRC3",
+      "bolge_illeri": "Mardin, Batman, Şırnak, Siirt",
+      "yil": 2009,
+      "toplam_dogurganlik_hizi": 3.89,
+      "annenin_medyan_yasi": 27.6
+    },
+    {
+      "ibbs2_kodu": "TRC3",
+      "bolge_illeri": "Mardin, Batman, Şırnak, Siirt",
+      "yil": 2010,
+      "toplam_dogurganlik_hizi": 3.74,
+      "annenin_medyan_yasi": 27.8
+    },
+    {
+      "ibbs2_kodu": "TRC3",
+      "bolge_illeri": "Mardin, Batman, Şırnak, Siirt",
+      "yil": 2011,
+      "toplam_dogurganlik_hizi": 3.6,
+      "annenin_medyan_yasi": 27.7
+    },
+    {
+      "ibbs2_kodu": "TRC3",
+      "bolge_illeri": "Mardin, Batman, Şırnak, Siirt",
+      "yil": 2012,
+      "toplam_dogurganlik_hizi": 3.61,
+      "annenin_medyan_yasi": 27.7
+    },
+    {
+      "ibbs2_kodu": "TRC3",
+      "bolge_illeri": "Mardin, Batman, Şırnak, Siirt",
+      "yil": 2013,
+      "toplam_dogurganlik_hizi": 3.52,
+      "annenin_medyan_yasi": 27.8
+    },
+    {
+      "ibbs2_kodu": "TRC3",
+      "bolge_illeri": "Mardin, Batman, Şırnak, Siirt",
+      "yil": 2014,
+      "toplam_dogurganlik_hizi": 3.67,
+      "annenin_medyan_yasi": 27.8
+    },
+    {
+      "ibbs2_kodu": "TRC3",
+      "bolge_illeri": "Mardin, Batman, Şırnak, Siirt",
+      "yil": 2015,
+      "toplam_dogurganlik_hizi": 3.51,
+      "annenin_medyan_yasi": 27.7
+    },
+    {
+      "ibbs2_kodu": "TRC3",
+      "bolge_illeri": "Mardin, Batman, Şırnak, Siirt",
+      "yil": 2016,
+      "toplam_dogurganlik_hizi": 3.28,
+      "annenin_medyan_yasi": 27.6
+    },
+    {
+      "ibbs2_kodu": "TRC3",
+      "bolge_illeri": "Mardin, Batman, Şırnak, Siirt",
+      "yil": 2017,
+      "toplam_dogurganlik_hizi": 3.32,
+      "annenin_medyan_yasi": 27.7
+    },
+    {
+      "ibbs2_kodu": "TRC3",
+      "bolge_illeri": "Mardin, Batman, Şırnak, Siirt",
+      "yil": 2018,
+      "toplam_dogurganlik_hizi": 3.17,
+      "annenin_medyan_yasi": 27.8
+    },
+    {
+      "ibbs2_kodu": "TRC3",
+      "bolge_illeri": "Mardin, Batman, Şırnak, Siirt",
+      "yil": 2019,
+      "toplam_dogurganlik_hizi": 2.99,
+      "annenin_medyan_yasi": 27.9
+    },
+    {
+      "ibbs2_kodu": "TRC3",
+      "bolge_illeri": "Mardin, Batman, Şırnak, Siirt",
+      "yil": 2020,
+      "toplam_dogurganlik_hizi": 2.82,
+      "annenin_medyan_yasi": 28
+    },
+    {
+      "ibbs2_kodu": "TRC3",
+      "bolge_illeri": "Mardin, Batman, Şırnak, Siirt",
+      "yil": 2022,
+      "toplam_dogurganlik_hizi": 2.61,
+      "annenin_medyan_yasi": 28.4
+    },
+    {
+      "ibbs2_kodu": "TRC3",
+      "bolge_illeri": "Mardin, Batman, Şırnak, Siirt",
+      "yil": 2024,
+      "toplam_dogurganlik_hizi": 2.31,
+      "annenin_medyan_yasi": 28.7
+    }
+  ],
+  "meta": {
+    "title": "İBBS-2 bölgelerine göre toplam doğurganlık hızı (2008–2024) - Free Download",
+    "description": "Türkiye'nin 26 İBBS-2 bölgesinde yıllara göre toplam doğurganlık hızı (kadın başına çocuk sayısı) ve doğum yapan annelerin medyan yaşı. Kaynak: Eurostat (demo_r_find2), TÜİK verilerine dayanır. Contains 366 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "İBBS-2 bölgelerine göre toplam doğurganlık hızı (2008–2024) | ListBase",
+    "seo_description": "Download İBBS-2 bölgelerine göre toplam doğurganlık hızı (2008–2024) — 366 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 366 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/demo_r_find2/default/table"
+    ]
+  }
+}

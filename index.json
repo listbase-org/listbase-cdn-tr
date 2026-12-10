@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-10T02:23:36.933Z",
-  "total_datasets": 666,
-  "total_records": 616398,
+  "generated": "2026-12-10T02:23:45.685Z",
+  "total_datasets": 667,
+  "total_records": 616764,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "sports",
@@ -15590,6 +15590,32 @@
         "xlsx": {
           "name": "tr-dusunce-kuruluslari_TR.xlsx",
           "size": 9798
+        }
+      }
+    },
+    {
+      "id": "tr-ibbs2-bolgelerine-gore-toplam-dogurganlik-hizi",
+      "name": "İBBS-2 bölgelerine göre toplam doğurganlık hızı (2008–2024)",
+      "category": "society",
+      "record_count": 366,
+      "columns": [
+        "ibbs2_kodu",
+        "bolge_illeri",
+        "yil",
+        "toplam_dogurganlik_hizi",
+        "annenin_medyan_yasi"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/demo_r_find2/default/table",
+      "updated": "2026-12",
+      "size": 69928,
+      "files": {
+        "csv": {
+          "name": "tr-ibbs2-bolgelerine-gore-toplam-dogurganlik-hizi_TR.csv",
+          "size": 21006
+        },
+        "xlsx": {
+          "name": "tr-ibbs2-bolgelerine-gore-toplam-dogurganlik-hizi_TR.xlsx",
+          "size": 15947
         }
       }
     },
