@@ -1,12 +1,12 @@
 {
   "lang": "tr",
-  "generated": "2026-12-09T02:29:50.665Z",
-  "total_datasets": 664,
-  "total_records": 615969,
+  "generated": "2026-12-10T02:23:27.937Z",
+  "total_datasets": 665,
+  "total_records": 615997,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "culture",
@@ -322,6 +322,31 @@
         "xlsx": {
           "name": "tr-tarimsal-arastirma-enstituleri_TR.xlsx",
           "size": 12187
+        }
+      }
+    },
+    {
+      "id": "tr-turkiyede-yetistirilen-uzum-cesitleri",
+      "name": "Türkiye'de yetiştirilen bazı üzüm çeşitleri ve özellikleri",
+      "category": "agriculture",
+      "record_count": 28,
+      "columns": [
+        "cesit",
+        "tane_rengi",
+        "tane_bicimi",
+        "kullanim_sekli"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Üzüm",
+      "updated": "2026-12",
+      "size": 5940,
+      "files": {
+        "csv": {
+          "name": "tr-turkiyede-yetistirilen-uzum-cesitleri_TR.csv",
+          "size": 1538
+        },
+        "xlsx": {
+          "name": "tr-turkiyede-yetistirilen-uzum-cesitleri_TR.xlsx",
+          "size": 7766
         }
       }
     },
