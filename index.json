@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-10T02:23:27.937Z",
-  "total_datasets": 665,
-  "total_records": 615997,
+  "generated": "2026-12-10T02:23:36.933Z",
+  "total_datasets": 666,
+  "total_records": 616398,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "transport",
@@ -16887,6 +16887,33 @@
         "xlsx": {
           "name": "tr-selaleler_TR.xlsx",
           "size": 13582
+        }
+      }
+    },
+    {
+      "id": "tr-turkiyedeki-kervansaraylar-ve-hanlar",
+      "name": "Türkiye'deki kervansaraylar ve hanlar",
+      "category": "tourism",
+      "record_count": 401,
+      "columns": [
+        "ad",
+        "il",
+        "ilce",
+        "enlem",
+        "boylam",
+        "wikidata"
+      ],
+      "source": "https://www.wikidata.org/wiki/Q186347",
+      "updated": "2026-12",
+      "size": 72395,
+      "files": {
+        "csv": {
+          "name": "tr-turkiyedeki-kervansaraylar-ve-hanlar_TR.csv",
+          "size": 30253
+        },
+        "xlsx": {
+          "name": "tr-turkiyedeki-kervansaraylar-ve-hanlar_TR.xlsx",
+          "size": 27376
         }
       }
     },
