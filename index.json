@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-10T02:23:45.685Z",
-  "total_datasets": 667,
-  "total_records": 616764,
+  "generated": "2026-12-11T02:23:27.435Z",
+  "total_datasets": 668,
+  "total_records": 617237,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "society",
@@ -15541,6 +15541,33 @@
         "xlsx": {
           "name": "tr-gozlemevleri_TR.xlsx",
           "size": 7612
+        }
+      }
+    },
+    {
+      "id": "tr-turkiyedeki-kemikli-baliklar",
+      "name": "Türkiye'deki kemikli balıklar listesi",
+      "category": "science",
+      "record_count": 473,
+      "columns": [
+        "familya",
+        "tur",
+        "nesli_tehlikede",
+        "endemik",
+        "av_baligi",
+        "yabanci_tur"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Türkiye%27deki_kemikli_balıklar_listesi",
+      "updated": "2026-12",
+      "size": 96549,
+      "files": {
+        "csv": {
+          "name": "tr-turkiyedeki-kemikli-baliklar_TR.csv",
+          "size": 33188
+        },
+        "xlsx": {
+          "name": "tr-turkiyedeki-kemikli-baliklar_TR.xlsx",
+          "size": 21536
         }
       }
     },
