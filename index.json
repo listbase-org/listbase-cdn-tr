@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-11T02:23:57.982Z",
-  "total_datasets": 669,
-  "total_records": 617334,
+  "generated": "2026-12-11T02:27:21.390Z",
+  "total_datasets": 670,
+  "total_records": 617373,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "politics",
@@ -13623,6 +13623,31 @@
         "xlsx": {
           "name": "tr-klasik-turk-muzigi-bestecileri_TR.xlsx",
           "size": 16447
+        }
+      }
+    },
+    {
+      "id": "tr-konservatuvarlar",
+      "name": "Türkiye'deki konservatuvarlar",
+      "category": "music",
+      "record_count": 39,
+      "columns": [
+        "il",
+        "adi",
+        "bagli_kurum",
+        "kurulus_yili"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Türkiye%27deki_konservatuvarlar_listesi",
+      "updated": "2026-12",
+      "size": 8765,
+      "files": {
+        "csv": {
+          "name": "tr-konservatuvarlar_TR.csv",
+          "size": 3980
+        },
+        "xlsx": {
+          "name": "tr-konservatuvarlar_TR.xlsx",
+          "size": 8354
         }
       }
     },
