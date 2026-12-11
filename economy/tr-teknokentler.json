@@ -1,0 +1,832 @@
+{
+  "id": "tr-teknokentler",
+  "name": "Türkiye'deki teknokentler (teknoloji geliştirme bölgeleri)",
+  "title": "Türkiye'deki teknokentler (teknoloji geliştirme bölgeleri)",
+  "description": "Türkiye'deki teknoloji geliştirme bölgelerinin (teknokentlerin) listesi: bağlı olduğu kurum, bulunduğu şehir, durumu ve kuruluş yılı.",
+  "category": "economy",
+  "source": "https://tr.wikipedia.org/wiki/Türkiye%27deki_teknokentler_listesi",
+  "source_url": "https://tr.wikipedia.org/wiki/Türkiye%27deki_teknokentler_listesi",
+  "updated": "2026-12",
+  "record_count": 97,
+  "columns": [
+    {
+      "key": "sira",
+      "label": "Sira",
+      "type": "number"
+    },
+    {
+      "key": "adi",
+      "label": "Adi",
+      "type": "string"
+    },
+    {
+      "key": "bagli_kurum",
+      "label": "Bagli Kurum",
+      "type": "string"
+    },
+    {
+      "key": "sehir",
+      "label": "Sehir",
+      "type": "string"
+    },
+    {
+      "key": "durumu",
+      "label": "Durumu",
+      "type": "string"
+    },
+    {
+      "key": "kurulus_yili",
+      "label": "Kurulus Yili",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "sira": 1,
+      "adi": "ODTÜ Teknokent Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Orta Doğu Teknik Üniversitesi",
+      "sehir": "Ankara",
+      "durumu": "Aktif",
+      "kurulus_yili": 2000
+    },
+    {
+      "sira": 2,
+      "adi": "TÜBİTAK Marmara Teknokent",
+      "bagli_kurum": "TÜBİTAK",
+      "sehir": "Kocaeli",
+      "durumu": "Aktif",
+      "kurulus_yili": 2001
+    },
+    {
+      "sira": 3,
+      "adi": "İzmir Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "İzmir Yüksek Teknoloji Enstitüsü",
+      "sehir": "İzmir",
+      "durumu": "Aktif",
+      "kurulus_yili": 2002
+    },
+    {
+      "sira": 4,
+      "adi": "GOSB Teknopark Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Sabancı Üniversitesi",
+      "sehir": "Kocaeli",
+      "durumu": "Aktif",
+      "kurulus_yili": 2002
+    },
+    {
+      "sira": 5,
+      "adi": "Bilkent Cyberpark (Ankara Teknoloji Geliştirme Bölgesi)",
+      "bagli_kurum": "Bilkent Üniversitesi",
+      "sehir": "Ankara",
+      "durumu": "Aktif",
+      "kurulus_yili": 2002
+    },
+    {
+      "sira": 6,
+      "adi": "Hacettepe Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Hacettepe Üniversitesi",
+      "sehir": "Ankara",
+      "durumu": "Aktif",
+      "kurulus_yili": 2003
+    },
+    {
+      "sira": 7,
+      "adi": "İTÜ Arı Teknokent Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "İstanbul Teknik Üniversitesi",
+      "sehir": "İstanbul",
+      "durumu": "Aktif",
+      "kurulus_yili": 2003
+    },
+    {
+      "sira": 8,
+      "adi": "Eskişehir Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Anadolu Üniversitesi",
+      "sehir": "Eskişehir",
+      "durumu": "Aktif",
+      "kurulus_yili": 2003
+    },
+    {
+      "sira": 9,
+      "adi": "Selçuk Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Selçuk Üniversitesi",
+      "sehir": "Konya",
+      "durumu": "Aktif",
+      "kurulus_yili": 2003
+    },
+    {
+      "sira": 10,
+      "adi": "Kocaeli Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Kocaeli Üniversitesi",
+      "sehir": "Kocaeli",
+      "durumu": "Aktif",
+      "kurulus_yili": 2003
+    },
+    {
+      "sira": 11,
+      "adi": "Yıldız Teknik Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Yıldız Teknik Üniversitesi",
+      "sehir": "İstanbul",
+      "durumu": "Aktif",
+      "kurulus_yili": 2003
+    },
+    {
+      "sira": 12,
+      "adi": "İstanbul Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "İstanbul Üniversitesi",
+      "sehir": "İstanbul",
+      "durumu": "Aktif",
+      "kurulus_yili": 2003
+    },
+    {
+      "sira": 13,
+      "adi": "Batı Akdeniz Teknokenti Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Akdeniz Üniversitesi",
+      "sehir": "Antalya",
+      "durumu": "Aktif",
+      "kurulus_yili": 2004
+    },
+    {
+      "sira": 14,
+      "adi": "Erciyes Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Erciyes Üniversitesi",
+      "sehir": "Kayseri",
+      "durumu": "Aktif",
+      "kurulus_yili": 2004
+    },
+    {
+      "sira": 15,
+      "adi": "Trabzon Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Karadeniz Teknik Üniversitesi",
+      "sehir": "Trabzon",
+      "durumu": "Aktif",
+      "kurulus_yili": 2004
+    },
+    {
+      "sira": 16,
+      "adi": "Çukurova Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Çukurova Üniversitesi",
+      "sehir": "Adana",
+      "durumu": "Aktif",
+      "kurulus_yili": 2004
+    },
+    {
+      "sira": 17,
+      "adi": "Mersin Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Mersin Üniversitesi",
+      "sehir": "Mersin",
+      "durumu": "Aktif",
+      "kurulus_yili": 2005
+    },
+    {
+      "sira": 18,
+      "adi": "Göller Bölgesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Süleyman Demirel Üniversitesi",
+      "sehir": "Isparta",
+      "durumu": "Aktif",
+      "kurulus_yili": 2005
+    },
+    {
+      "sira": 19,
+      "adi": "Ulutek Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Uludağ Üniversitesi",
+      "sehir": "Bursa",
+      "durumu": "Aktif",
+      "kurulus_yili": 2005
+    },
+    {
+      "sira": 20,
+      "adi": "Erzurum Ata Teknokent Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Atatürk Üniversitesi",
+      "sehir": "Erzurum",
+      "durumu": "Aktif",
+      "kurulus_yili": 2005
+    },
+    {
+      "sira": 21,
+      "adi": "Gaziantep Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Gaziantep Üniversitesi",
+      "sehir": "Gaziantep",
+      "durumu": "Aktif",
+      "kurulus_yili": 2006
+    },
+    {
+      "sira": 22,
+      "adi": "Ankara Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Ankara Üniversitesi",
+      "sehir": "Ankara",
+      "durumu": "Aktif",
+      "kurulus_yili": 2006
+    },
+    {
+      "sira": 23,
+      "adi": "Gazi Teknopark Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Gazi Üniversitesi",
+      "sehir": "Ankara",
+      "durumu": "Aktif",
+      "kurulus_yili": 2007
+    },
+    {
+      "sira": 24,
+      "adi": "Fırat Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Fırat Üniversitesi",
+      "sehir": "Elazığ",
+      "durumu": "Aktif",
+      "kurulus_yili": 2007
+    },
+    {
+      "sira": 25,
+      "adi": "Pamukkale Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Pamukkale Üniversitesi",
+      "sehir": "Denizli",
+      "durumu": "Aktif",
+      "kurulus_yili": 2007
+    },
+    {
+      "sira": 26,
+      "adi": "Cumhuriyet Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Cumhuriyet Üniversitesi",
+      "sehir": "Sivas",
+      "durumu": "Aktif",
+      "kurulus_yili": 2007
+    },
+    {
+      "sira": 27,
+      "adi": "Dicle Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Dicle Üniversitesi",
+      "sehir": "Diyarbakır",
+      "durumu": "Aktif",
+      "kurulus_yili": 2007
+    },
+    {
+      "sira": 28,
+      "adi": "Trakya Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Trakya Üniversitesi",
+      "sehir": "Edirne",
+      "durumu": "Aktif",
+      "kurulus_yili": 2008
+    },
+    {
+      "sira": 29,
+      "adi": "Sakarya Teknokent",
+      "bagli_kurum": "Sakarya Üniversitesi",
+      "sehir": "Sakarya",
+      "durumu": "Aktif",
+      "kurulus_yili": 2008
+    },
+    {
+      "sira": 30,
+      "adi": "Tokat Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Gaziosmanpaşa Üniversitesi",
+      "sehir": "Tokat",
+      "durumu": "Aktif",
+      "kurulus_yili": 2008
+    },
+    {
+      "sira": 31,
+      "adi": "ASO Teknopark Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "TOBB Ekonomi ve Teknoloji Üniversitesi",
+      "sehir": "Ankara",
+      "durumu": "Aktif",
+      "kurulus_yili": 2008
+    },
+    {
+      "sira": 32,
+      "adi": "Boğaziçi Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Boğaziçi Üniversitesi",
+      "sehir": "İstanbul",
+      "durumu": "Aktif",
+      "kurulus_yili": 2009
+    },
+    {
+      "sira": 33,
+      "adi": "Bolu Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Abant İzzet Baysal Üniversitesi",
+      "sehir": "Bolu",
+      "durumu": "Aktif",
+      "kurulus_yili": 2009
+    },
+    {
+      "sira": 34,
+      "adi": "Malatya Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "İnönü Üniversitesi",
+      "sehir": "Malatya",
+      "durumu": "Aktif",
+      "kurulus_yili": 2009
+    },
+    {
+      "sira": 35,
+      "adi": "Kütahya Dumlupınar Tasarım Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Dumlupınar Üniversitesi",
+      "sehir": "Kütahya",
+      "durumu": "Aktif",
+      "kurulus_yili": 2009
+    },
+    {
+      "sira": 36,
+      "adi": "İstanbul Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "İstanbul Ticaret Üniversitesi",
+      "sehir": "İstanbul",
+      "durumu": "Aktif",
+      "kurulus_yili": 2009
+    },
+    {
+      "sira": 37,
+      "adi": "Samsun Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Ondokuz Mayıs Üniversitesi",
+      "sehir": "Samsun",
+      "durumu": "Aktif",
+      "kurulus_yili": 2009
+    },
+    {
+      "sira": 38,
+      "adi": "Düzce Teknopark Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Düzce Üniversitesi",
+      "sehir": "Düzce",
+      "durumu": "Aktif",
+      "kurulus_yili": 2010
+    },
+    {
+      "sira": 39,
+      "adi": "Harran Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Harran Üniversitesi",
+      "sehir": "Şanlıurfa",
+      "durumu": "Aktif",
+      "kurulus_yili": 2010
+    },
+    {
+      "sira": 40,
+      "adi": "Kahramanmaraş Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Sütçü İmam Üniversitesi",
+      "sehir": "Kahramanmaraş",
+      "durumu": "Aktif",
+      "kurulus_yili": 2011
+    },
+    {
+      "sira": 41,
+      "adi": "Namık Kemal Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Namık Kemal Üniversitesi",
+      "sehir": "Tekirdağ",
+      "durumu": "Aktif",
+      "kurulus_yili": 2011
+    },
+    {
+      "sira": 42,
+      "adi": "Çanakkale Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Onsekiz Mart Üniversitesi",
+      "sehir": "Çanakkale",
+      "durumu": "Aktif",
+      "kurulus_yili": 2011
+    },
+    {
+      "sira": 43,
+      "adi": "Bilişim Vadisi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Gebze Teknik Üniversitesi",
+      "sehir": "Kocaeli",
+      "durumu": "Aktif",
+      "kurulus_yili": 2011
+    },
+    {
+      "sira": 44,
+      "adi": "İzmir Bilim ve Teknoloji Parkı Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "İzmir Ekonomi Üniversitesi",
+      "sehir": "İzmir",
+      "durumu": "Aktif",
+      "kurulus_yili": 2012
+    },
+    {
+      "sira": 45,
+      "adi": "Yüzüncü Yıl Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Yüzüncü Yıl Üniversitesi",
+      "sehir": "Van",
+      "durumu": "Aktif",
+      "kurulus_yili": 2012
+    },
+    {
+      "sira": 46,
+      "adi": "Çorum Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Hitit Üniversitesi",
+      "sehir": "Çorum",
+      "durumu": "Aktif",
+      "kurulus_yili": 2012
+    },
+    {
+      "sira": 47,
+      "adi": "Celal Bayar Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Celal Bayar Üniversitesi",
+      "sehir": "Manisa",
+      "durumu": "Aktif",
+      "kurulus_yili": 2012
+    },
+    {
+      "sira": 48,
+      "adi": "Dokuz Eylül Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Dokuz Eylül Üniversitesi",
+      "sehir": "İzmir",
+      "durumu": "Aktif",
+      "kurulus_yili": 2013
+    },
+    {
+      "sira": 49,
+      "adi": "Bozok Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Bozok Üniversitesi",
+      "sehir": "Yozgat",
+      "durumu": "Aktif",
+      "kurulus_yili": 2013
+    },
+    {
+      "sira": 50,
+      "adi": "Kırıkkale Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Kırıkkale Üniversitesi",
+      "sehir": "Kırıkkale",
+      "durumu": "Aktif",
+      "kurulus_yili": 2013
+    },
+    {
+      "sira": 51,
+      "adi": "Niğde Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Niğde Üniversitesi",
+      "sehir": "Niğde",
+      "durumu": "Aktif",
+      "kurulus_yili": 2013
+    },
+    {
+      "sira": 52,
+      "adi": "Mehmet Akif Ersoy Üniversitesi MAKÜ-BAKA Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Mehmet Akif Ersoy Üniversitesi",
+      "sehir": "Burdur",
+      "durumu": "Aktif",
+      "kurulus_yili": 2013
+    },
+    {
+      "sira": 53,
+      "adi": "Finans Teknopark Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Boğaziçi Üniversitesi",
+      "sehir": "İstanbul",
+      "durumu": "Aktif",
+      "kurulus_yili": 2014
+    },
+    {
+      "sira": 54,
+      "adi": "Marmara Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Marmara Üniversitesi",
+      "sehir": "İstanbul",
+      "durumu": "Aktif",
+      "kurulus_yili": 2014
+    },
+    {
+      "sira": 55,
+      "adi": "Ege Teknopark Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Ege Üniversitesi",
+      "sehir": "İzmir",
+      "durumu": "Aktif",
+      "kurulus_yili": 2014
+    },
+    {
+      "sira": 56,
+      "adi": "Ankara Teknopark Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Yıldırım Beyazıt Üniversitesi",
+      "sehir": "Ankara",
+      "durumu": "Aktif",
+      "kurulus_yili": 2014
+    },
+    {
+      "sira": 57,
+      "adi": "OSTİM Ekopark Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Ankara Üniversitesi Hacettepe Üniversitesi Atılım Üniversitesi Çankaya Üniversitesi Başkent Üniversitesi TOBB Ekonomi ve Teknoloji Üniversitesi",
+      "sehir": "Ankara",
+      "durumu": "Aktif",
+      "kurulus_yili": 2014
+    },
+    {
+      "sira": 58,
+      "adi": "Hatay Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Mustafa Kemal Üniversitesi",
+      "sehir": "Hatay",
+      "durumu": "Aktif",
+      "kurulus_yili": 2014
+    },
+    {
+      "sira": 59,
+      "adi": "Balıkesir Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Balıkesir Üniversitesi",
+      "sehir": "Balıkesir",
+      "durumu": "Aktif",
+      "kurulus_yili": 2014
+    },
+    {
+      "sira": 60,
+      "adi": "Karaman Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Karamanoğlu Mehmet Bey Üniversitesi",
+      "sehir": "Karaman",
+      "durumu": "Aktif",
+      "kurulus_yili": 2015
+    },
+    {
+      "sira": 61,
+      "adi": "Muğla Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Muğla Sıtkı Koçman Üniversitesi",
+      "sehir": "Muğla",
+      "durumu": "Aktif",
+      "kurulus_yili": 2015
+    },
+    {
+      "sira": 62,
+      "adi": "Konya Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Selçuk Üniversitesi Necmettin Erbakan Üniversitesi Aksaray Üniversitesi Karamanoğlu Mehmet Bey Üniversitesi KTO Karatay Üniversitesi",
+      "sehir": "Konya",
+      "durumu": "Aktif",
+      "kurulus_yili": 2015
+    },
+    {
+      "sira": 63,
+      "adi": "Afyon-Uşak Zafer Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Kocatepe Üniversitesi Uşak Üniversitesi",
+      "sehir": "Afyonkarahisar Uşak",
+      "durumu": "Aktif",
+      "kurulus_yili": 2015
+    },
+    {
+      "sira": 64,
+      "adi": "Adnan Menderes Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Adnan Menderes Üniversitesi",
+      "sehir": "Aydın",
+      "durumu": "Aktif",
+      "kurulus_yili": 2016
+    },
+    {
+      "sira": 65,
+      "adi": "Gaziantep OSB Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Hasan Kalyoncu Üniversitesi",
+      "sehir": "Gaziantep",
+      "durumu": "Aktif",
+      "kurulus_yili": 2017
+    },
+    {
+      "sira": 66,
+      "adi": "Zonguldak Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Bülent Ecevit Üniversitesi",
+      "sehir": "Zonguldak",
+      "durumu": "Aktif",
+      "kurulus_yili": 2017
+    },
+    {
+      "sira": 67,
+      "adi": "Batman Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Batman Üniversitesi",
+      "sehir": "Batman",
+      "durumu": "Aktif",
+      "kurulus_yili": 2017
+    },
+    {
+      "sira": 68,
+      "adi": "Osmaniye Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Osmaniye Korkut Ata Üniversitesi Adana Bilim ve Teknoloji Üniversitesi",
+      "sehir": "Osmaniye",
+      "durumu": "Aktif",
+      "kurulus_yili": 2017
+    },
+    {
+      "sira": 69,
+      "adi": "Karabük Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Karabük Üniversitesi",
+      "sehir": "Karabük",
+      "durumu": "Aktif",
+      "kurulus_yili": 2017
+    },
+    {
+      "sira": 70,
+      "adi": "Kapadokya Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Hacı Bektaş Veli Üniversitesi",
+      "sehir": "Nevşehir",
+      "durumu": "Aktif",
+      "kurulus_yili": 2018
+    },
+    {
+      "sira": 71,
+      "adi": "Gebze Teknik Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Gebze Teknik Üniversitesi",
+      "sehir": "Kocaeli",
+      "durumu": "Aktif",
+      "kurulus_yili": 2018
+    },
+    {
+      "sira": 72,
+      "adi": "Sağlık Bilimleri Üniversitesi Teknoloji Geliştirme Bölgesi Sağlık Teknokenti",
+      "bagli_kurum": "Sağlık Bilimleri Üniversitesi",
+      "sehir": "İstanbul",
+      "durumu": "Aktif",
+      "kurulus_yili": 2018
+    },
+    {
+      "sira": 73,
+      "adi": "Dudullu OSB Boğaziçi Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Boğaziçi Üniversitesi",
+      "sehir": "İstanbul",
+      "durumu": "Aktif",
+      "kurulus_yili": 2018
+    },
+    {
+      "sira": 74,
+      "adi": "Antalya OSB Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Akdeniz Üniversitesi Antalya Bilim Üniversitesi",
+      "sehir": "Antalya",
+      "durumu": "Aktif",
+      "kurulus_yili": 2018
+    },
+    {
+      "sira": 75,
+      "adi": "İstanbul Sebahattin Zaim Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Sebahattin Zaim Üniversitesi",
+      "sehir": "İstanbul",
+      "durumu": "Aktif",
+      "kurulus_yili": 2018
+    },
+    {
+      "sira": 76,
+      "adi": "İstanbul Medeniyet Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Medeniyet Üniversitesi",
+      "sehir": "İstanbul",
+      "durumu": "Aktif",
+      "kurulus_yili": 2018
+    },
+    {
+      "sira": 77,
+      "adi": "Mersin Tarım Gıda İhtisas Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Mersin Üniversitesi",
+      "sehir": "Mersin",
+      "durumu": "Aktif",
+      "kurulus_yili": 2018
+    },
+    {
+      "sira": 78,
+      "adi": "Kırklareli Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Kırklareli Üniversitesi",
+      "sehir": "Kırklareli",
+      "durumu": "Yapım aşamasında",
+      "kurulus_yili": 2018
+    },
+    {
+      "sira": 79,
+      "adi": "Teknohab Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Gazi Üniversitesi",
+      "sehir": "Ankara",
+      "durumu": "Aktif",
+      "kurulus_yili": 2018
+    },
+    {
+      "sira": 80,
+      "adi": "Çankırı Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Karatekin Üniversitesi",
+      "sehir": "Çankırı",
+      "durumu": "Yapım aşamasında",
+      "kurulus_yili": 2018
+    },
+    {
+      "sira": 81,
+      "adi": "Kastamonu Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Kastamonu Üniversitesi",
+      "sehir": "Kastamonu",
+      "durumu": "Aktif",
+      "kurulus_yili": 2018
+    },
+    {
+      "sira": 82,
+      "adi": "İskenderun Teknik Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "İskenderun Teknik Üniversitesi",
+      "sehir": "Hatay",
+      "durumu": "Aktif",
+      "kurulus_yili": 2019
+    },
+    {
+      "sira": 83,
+      "adi": "Giresun Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Giresun Üniversitesi",
+      "sehir": "Giresun",
+      "durumu": "Aktif",
+      "kurulus_yili": 2019
+    },
+    {
+      "sira": 84,
+      "adi": "Recep Tayyip Erdoğan Üniversitesi ve Türk-Alman Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Recep Tayyip Erdoğan Üniversitesi Türk-Alman Üniversitesi",
+      "sehir": "İstanbul",
+      "durumu": "Aktif",
+      "kurulus_yili": 2019
+    },
+    {
+      "sira": 85,
+      "adi": "ASBÜ (Sosyokent) Sosyal İnovasyon ve Girişimcilik Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Ankara Sosyal Bilimler Üniversitesi",
+      "sehir": "Ankara",
+      "durumu": "Aktif",
+      "kurulus_yili": 2019
+    },
+    {
+      "sira": 86,
+      "adi": "Bursa Teknik Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Bursa Teknik Üniversitesi",
+      "sehir": "Bursa",
+      "durumu": "Aktif",
+      "kurulus_yili": 2020
+    },
+    {
+      "sira": 87,
+      "adi": "Biruni Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Biruni Üniversitesi",
+      "sehir": "İstanbul",
+      "durumu": "Aktif",
+      "kurulus_yili": 2021
+    },
+    {
+      "sira": 88,
+      "adi": "Abdullah Gül Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Abdullah Gül Üniversitesi",
+      "sehir": "Kayseri",
+      "durumu": "Aktif",
+      "kurulus_yili": 2020
+    },
+    {
+      "sira": 89,
+      "adi": "Yalova Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Yalova Üniversitesi",
+      "sehir": "Yalova",
+      "durumu": "Aktif",
+      "kurulus_yili": 2021
+    },
+    {
+      "sira": 90,
+      "adi": "Esenler Akıllı Şehir Odaklı İhtisas Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Esenler Belediyesi Bilişim Vadisi, İBN Haldun Üniversitesi İstanbul Teknik Üniversitesi İstanbul Üniversitesi Yıldız Teknik Üniversitesi",
+      "sehir": "İstanbul",
+      "durumu": "Yapım aşamasında",
+      "kurulus_yili": 2021
+    },
+    {
+      "sira": 91,
+      "adi": "Aksaray Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Aksaray Üniversitesi",
+      "sehir": "Aksaray",
+      "durumu": "Yapım aşamasında",
+      "kurulus_yili": 2021
+    },
+    {
+      "sira": 92,
+      "adi": "TEKNOGÜ Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Eskişehir Osmangazi Üniversitesi",
+      "sehir": "Eskişehir",
+      "durumu": "Yapım aşamasında",
+      "kurulus_yili": 2021
+    },
+    {
+      "sira": 93,
+      "adi": "Adıyaman Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Adıyaman Üniversitesi",
+      "sehir": "Adıyaman",
+      "durumu": "Yapım aşamasında",
+      "kurulus_yili": 2022
+    },
+    {
+      "sira": 94,
+      "adi": "Ankara Yıldırım Beyazıt Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Ankara Yıldırım Beyazıt Üniversitesi",
+      "sehir": "Ankara",
+      "durumu": "Yapım aşamasında",
+      "kurulus_yili": 2022
+    },
+    {
+      "sira": 95,
+      "adi": "Altınbaş Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Altınbaş Üniversitesi",
+      "sehir": "İstanbul",
+      "durumu": "Yapım aşamasında",
+      "kurulus_yili": 2022
+    },
+    {
+      "sira": 96,
+      "adi": "Sakarya Uygulamalı Bilimler Üniversitesi Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Sakarya Uygulamalı Bilimler Üniversitesi",
+      "sehir": "Sakarya",
+      "durumu": "Yapım aşamasında",
+      "kurulus_yili": 2022
+    },
+    {
+      "sira": 97,
+      "adi": "Kadir Has Üniversitesi Silivri Teknoloji Geliştirme Bölgesi",
+      "bagli_kurum": "Kadir Has Üniversitesi",
+      "sehir": "İstanbul",
+      "durumu": "Yapım aşamasında",
+      "kurulus_yili": 2022
+    }
+  ],
+  "meta": {
+    "title": "Türkiye'deki teknokentler (teknoloji geliştirme bölgeleri) - Free Download",
+    "description": "Türkiye'deki teknoloji geliştirme bölgelerinin (teknokentlerin) listesi: bağlı olduğu kurum, bulunduğu şehir, durumu ve kuruluş yılı. Contains 97 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Türkiye'deki teknokentler (teknoloji geliştirme bölgeleri) | ListBase",
+    "seo_description": "Download Türkiye'deki teknokentler (teknoloji geliştirme bölgeleri) — 97 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 97 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tr.wikipedia.org/wiki/Türkiye%27deki_teknokentler_listesi"
+    ]
+  }
+}

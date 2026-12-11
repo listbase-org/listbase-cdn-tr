@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-11T02:23:27.435Z",
-  "total_datasets": 668,
-  "total_records": 617237,
+  "generated": "2026-12-11T02:23:57.982Z",
+  "total_datasets": 669,
+  "total_records": 617334,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "education",
@@ -872,6 +872,33 @@
         "xlsx": {
           "name": "tr-saatlik-asgari-ucret_TR.xlsx",
           "size": 7060
+        }
+      }
+    },
+    {
+      "id": "tr-teknokentler",
+      "name": "Türkiye'deki teknokentler (teknoloji geliştirme bölgeleri)",
+      "category": "economy",
+      "record_count": 97,
+      "columns": [
+        "sira",
+        "adi",
+        "bagli_kurum",
+        "sehir",
+        "durumu",
+        "kurulus_yili"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Türkiye%27deki_teknokentler_listesi",
+      "updated": "2026-12",
+      "size": 24548,
+      "files": {
+        "csv": {
+          "name": "tr-teknokentler_TR.csv",
+          "size": 11510
+        },
+        "xlsx": {
+          "name": "tr-teknokentler_TR.xlsx",
+          "size": 11443
         }
       }
     },
