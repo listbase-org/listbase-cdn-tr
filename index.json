@@ -1,12 +1,12 @@
 {
   "lang": "tr",
-  "generated": "2026-12-14T02:42:29.031Z",
-  "total_datasets": 672,
-  "total_records": 617499,
+  "generated": "2026-12-14T02:46:53.248Z",
+  "total_datasets": 673,
+  "total_records": 617513,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "culture",
@@ -219,6 +219,32 @@
         "xlsx": {
           "name": "tr-ibbs2-bolgelerine-gore-zeytinlik-bag-meyve-alanlari_TR.xlsx",
           "size": 14870
+        }
+      }
+    },
+    {
+      "id": "tr-kirmizi-ve-beyaz-et-uretimi",
+      "name": "Türkiye'de hayvan türüne göre et üretimi (2012–2025)",
+      "category": "agriculture",
+      "record_count": 14,
+      "columns": [
+        "yil",
+        "sigir_bin_ton",
+        "koyun_bin_ton",
+        "keci_bin_ton",
+        "kanatli_bin_ton"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_mt_pann/default/table",
+      "updated": "2026-12",
+      "size": 4153,
+      "files": {
+        "csv": {
+          "name": "tr-kirmizi-ve-beyaz-et-uretimi_TR.csv",
+          "size": 634
+        },
+        "xlsx": {
+          "name": "tr-kirmizi-ve-beyaz-et-uretimi_TR.xlsx",
+          "size": 7235
         }
       }
     },
