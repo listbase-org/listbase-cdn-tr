@@ -1,0 +1,256 @@
+{
+  "id": "tr-si-onekleri-ve-turkce-sayi-adlari",
+  "name": "SI önekleri, onun kuvvetleri ve Türkçe sayı adları",
+  "title": "SI önekleri, onun kuvvetleri ve Türkçe sayı adları",
+  "description": "SI öneklerinin (quecto’dan quetta’ya) sembolleri, ondalık değerleri, onun kuvvetleri ve büyüklük mertebeleri ile Türkçe yazılışları (ör. milyarda bir, trilyon).",
+  "category": "units",
+  "source": "https://tr.wikipedia.org/wiki/Büyüklük_mertebesi",
+  "source_url": "https://tr.wikipedia.org/wiki/Büyüklük_mertebesi",
+  "updated": "2026-12",
+  "record_count": 25,
+  "columns": [
+    {
+      "key": "yaziyla",
+      "label": "Yaziyla",
+      "type": "string"
+    },
+    {
+      "key": "onek",
+      "label": "Onek",
+      "type": "string"
+    },
+    {
+      "key": "sembol",
+      "label": "Sembol",
+      "type": "string"
+    },
+    {
+      "key": "ondalik",
+      "label": "Ondalik",
+      "type": "string"
+    },
+    {
+      "key": "onun_kuvveti",
+      "label": "Onun Kuvveti",
+      "type": "string"
+    },
+    {
+      "key": "buyukluk_mertebesi",
+      "label": "Buyukluk Mertebesi",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "yaziyla": "nonilyonda bir",
+      "onek": "quecto",
+      "sembol": "q",
+      "ondalik": "0,000000000000000000000000000001",
+      "onun_kuvveti": "10^-30",
+      "buyukluk_mertebesi": -30
+    },
+    {
+      "yaziyla": "oktilyonda bir",
+      "onek": "ronto",
+      "sembol": "r",
+      "ondalik": "0,000000000000000000000000001",
+      "onun_kuvveti": "10^-27",
+      "buyukluk_mertebesi": -27
+    },
+    {
+      "yaziyla": "septilyonda bir",
+      "onek": "yokto",
+      "sembol": "y",
+      "ondalik": "0,000000000000000000000001",
+      "onun_kuvveti": "10^-24",
+      "buyukluk_mertebesi": -24
+    },
+    {
+      "yaziyla": "sekstilyonda bir",
+      "onek": "zepto",
+      "sembol": "z",
+      "ondalik": "0,000000000000000000001",
+      "onun_kuvveti": "10^-21",
+      "buyukluk_mertebesi": -21
+    },
+    {
+      "yaziyla": "kentilyonda bir",
+      "onek": "atto",
+      "sembol": "a",
+      "ondalik": "0,000000000000000001",
+      "onun_kuvveti": "10^-18",
+      "buyukluk_mertebesi": -18
+    },
+    {
+      "yaziyla": "katrilyonda bir",
+      "onek": "femto",
+      "sembol": "f",
+      "ondalik": "0,000000000000001",
+      "onun_kuvveti": "10^-15",
+      "buyukluk_mertebesi": -15
+    },
+    {
+      "yaziyla": "trilyonda bir",
+      "onek": "piko",
+      "sembol": "p",
+      "ondalik": "0,000000000001",
+      "onun_kuvveti": "10^-12",
+      "buyukluk_mertebesi": -12
+    },
+    {
+      "yaziyla": "milyarda bir",
+      "onek": "nano",
+      "sembol": "n",
+      "ondalik": "0,000000001",
+      "onun_kuvveti": "10^-9",
+      "buyukluk_mertebesi": -9
+    },
+    {
+      "yaziyla": "milyonda bir",
+      "onek": "mikro",
+      "sembol": "μ",
+      "ondalik": "0,000001",
+      "onun_kuvveti": "10^-6",
+      "buyukluk_mertebesi": -6
+    },
+    {
+      "yaziyla": "binde bir",
+      "onek": "mili",
+      "sembol": "m",
+      "ondalik": "0,001",
+      "onun_kuvveti": "10^-3",
+      "buyukluk_mertebesi": -3
+    },
+    {
+      "yaziyla": "yüzde bir",
+      "onek": "santi",
+      "sembol": "c",
+      "ondalik": "0,01",
+      "onun_kuvveti": "10^-2",
+      "buyukluk_mertebesi": -2
+    },
+    {
+      "yaziyla": "onda bir",
+      "onek": "desi",
+      "sembol": "d",
+      "ondalik": "0,1",
+      "onun_kuvveti": "10^-1",
+      "buyukluk_mertebesi": -1
+    },
+    {
+      "yaziyla": "bir",
+      "onek": "",
+      "sembol": "",
+      "ondalik": "1",
+      "onun_kuvveti": "10^0",
+      "buyukluk_mertebesi": 0
+    },
+    {
+      "yaziyla": "on",
+      "onek": "deka",
+      "sembol": "da",
+      "ondalik": "10",
+      "onun_kuvveti": "10^1",
+      "buyukluk_mertebesi": 1
+    },
+    {
+      "yaziyla": "yüz",
+      "onek": "hekto",
+      "sembol": "h",
+      "ondalik": "100",
+      "onun_kuvveti": "10^2",
+      "buyukluk_mertebesi": 2
+    },
+    {
+      "yaziyla": "bin",
+      "onek": "kilo",
+      "sembol": "k",
+      "ondalik": "1000",
+      "onun_kuvveti": "10^3",
+      "buyukluk_mertebesi": 3
+    },
+    {
+      "yaziyla": "milyon",
+      "onek": "mega",
+      "sembol": "M",
+      "ondalik": "1 000 000",
+      "onun_kuvveti": "10^6",
+      "buyukluk_mertebesi": 6
+    },
+    {
+      "yaziyla": "milyar",
+      "onek": "giga",
+      "sembol": "G",
+      "ondalik": "1 000 000 000",
+      "onun_kuvveti": "10^9",
+      "buyukluk_mertebesi": 9
+    },
+    {
+      "yaziyla": "trilyon",
+      "onek": "tera",
+      "sembol": "T",
+      "ondalik": "1 000 000 000 000",
+      "onun_kuvveti": "10^12",
+      "buyukluk_mertebesi": 12
+    },
+    {
+      "yaziyla": "katrilyon",
+      "onek": "peta",
+      "sembol": "P",
+      "ondalik": "1 000 000 000 000 000",
+      "onun_kuvveti": "10^15",
+      "buyukluk_mertebesi": 15
+    },
+    {
+      "yaziyla": "kentilyon",
+      "onek": "exa",
+      "sembol": "E",
+      "ondalik": "1 000 000 000 000 000 000",
+      "onun_kuvveti": "10^18",
+      "buyukluk_mertebesi": 18
+    },
+    {
+      "yaziyla": "sekstilyon",
+      "onek": "zetta",
+      "sembol": "Z",
+      "ondalik": "1 000 000 000 000 000 000 000",
+      "onun_kuvveti": "10^21",
+      "buyukluk_mertebesi": 21
+    },
+    {
+      "yaziyla": "septilyon",
+      "onek": "yotta",
+      "sembol": "Y",
+      "ondalik": "1 000 000 000 000 000 000 000 000",
+      "onun_kuvveti": "10^24",
+      "buyukluk_mertebesi": 24
+    },
+    {
+      "yaziyla": "oktilyon",
+      "onek": "ronna",
+      "sembol": "R",
+      "ondalik": "1 000 000 000 000 000 000 000 000 000",
+      "onun_kuvveti": "10^27",
+      "buyukluk_mertebesi": 27
+    },
+    {
+      "yaziyla": "nonilyon",
+      "onek": "quetta",
+      "sembol": "Q",
+      "ondalik": "1 000 000 000 000 000 000 000 000 000 000",
+      "onun_kuvveti": "10^30",
+      "buyukluk_mertebesi": 30
+    }
+  ],
+  "meta": {
+    "title": "SI önekleri, onun kuvvetleri ve Türkçe sayı adları - Free Download",
+    "description": "SI öneklerinin (quecto’dan quetta’ya) sembolleri, ondalık değerleri, onun kuvvetleri ve büyüklük mertebeleri ile Türkçe yazılışları (ör. milyarda bir, trilyon). Contains 25 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "SI önekleri, onun kuvvetleri ve Türkçe sayı adları | ListBase",
+    "seo_description": "Download SI önekleri, onun kuvvetleri ve Türkçe sayı adları — 25 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 25 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tr.wikipedia.org/wiki/Büyüklük_mertebesi"
+    ]
+  }
+}
