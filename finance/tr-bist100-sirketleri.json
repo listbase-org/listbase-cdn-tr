@@ -1,0 +1,864 @@
+{
+  "id": "tr-bist100-sirketleri",
+  "name": "BIST 100 endeksinde işlem gören şirketler (2023)",
+  "title": "BIST 100 endeksinde işlem gören şirketler (2023)",
+  "description": "2023 itibarıyla Borsa İstanbul BIST 100 endeksinde işlem gören şirketler: borsa kodu, firma adı, sektör, alt sektör, yönetim merkezi ve kuruluş yılı.",
+  "category": "finance",
+  "source": "https://tr.wikipedia.org/wiki/Borsa_İstanbul",
+  "source_url": "https://tr.wikipedia.org/wiki/Borsa_İstanbul",
+  "updated": "2026-12",
+  "record_count": 101,
+  "columns": [
+    {
+      "key": "kod",
+      "label": "Kod",
+      "type": "string"
+    },
+    {
+      "key": "firma_adi",
+      "label": "Firma Adi",
+      "type": "string"
+    },
+    {
+      "key": "sektor",
+      "label": "Sektor",
+      "type": "string"
+    },
+    {
+      "key": "alt_sektor",
+      "label": "Alt Sektor",
+      "type": "string"
+    },
+    {
+      "key": "yonetim_merkezi",
+      "label": "Yonetim Merkezi",
+      "type": "string"
+    },
+    {
+      "key": "kurulus_yili",
+      "label": "Kurulus Yili",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "kod": "ADESE",
+      "firma_adi": "ADESE Gayrimenkul Yatırım",
+      "sektor": "Mali Kuruluş",
+      "alt_sektor": "Gayrimenkul Yatırım Ortaklığı",
+      "yonetim_merkezi": "Konya",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "AGHOL",
+      "firma_adi": "AG Anadolu Grubu Holding",
+      "sektor": "Mali Kuruluş",
+      "alt_sektor": "Holding",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "AKBNK",
+      "firma_adi": "Akbank",
+      "sektor": "Bankacılık",
+      "alt_sektor": "Bankacılık",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "AKSA",
+      "firma_adi": "Aksa Akrilik Kimya",
+      "sektor": "İmalat",
+      "alt_sektor": "Kimya, İlaç, Petrol, Lastik ve Plastik Ürünler",
+      "yonetim_merkezi": "Yalova",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "AKSEN",
+      "firma_adi": "Aksa Enerji Üretim",
+      "sektor": "İmalat",
+      "alt_sektor": "Enerji",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "ALGYO",
+      "firma_adi": "Alarko Gayrimenkul Yatırım Ortaklığı",
+      "sektor": "Mali Kuruluş",
+      "alt_sektor": "Gayrimenkul Yatırım Ortaklığı",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "ALARK",
+      "firma_adi": "Alarko Holding",
+      "sektor": "Mali Kuruluş",
+      "alt_sektor": "Holding",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "ALKIM",
+      "firma_adi": "Alkim Kimya",
+      "sektor": "İmalat",
+      "alt_sektor": "Kimya, İlaç, Petrol, Lastik ve Plastik Ürünler",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "AEFES",
+      "firma_adi": "Anadolu Efes Biracılık ve Malt",
+      "sektor": "İmalat",
+      "alt_sektor": "Gıda, İçecek ve Tütün",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "ARCLK",
+      "firma_adi": "Arçelik",
+      "sektor": "İmalat",
+      "alt_sektor": "Metal Eşya, Makine, Elektrikli Cihazlar ve Ulaşım Araçları",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "ARDYZ",
+      "firma_adi": "ARD Grup Bilişim Teknolojileri",
+      "sektor": "Teknoloji / Bilişim",
+      "alt_sektor": "Teknoloji / Bilişim",
+      "yonetim_merkezi": "Ankara",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "ASELS",
+      "firma_adi": "Aselsan",
+      "sektor": "Savunma",
+      "alt_sektor": "Savunma",
+      "yonetim_merkezi": "Ankara",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "ASTOR",
+      "firma_adi": "Astor Enerji",
+      "sektor": "İmalat",
+      "alt_sektor": "Metal Eşya, Makine, Elektrikli Cihazlar ve Ulaşım Araçları",
+      "yonetim_merkezi": "Ankara",
+      "kurulus_yili": 1998
+    },
+    {
+      "kod": "AYDEM",
+      "firma_adi": "AYDEM Enerji",
+      "sektor": "İmalat",
+      "alt_sektor": "Enerji",
+      "yonetim_merkezi": "Denizli",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "BASGZ",
+      "firma_adi": "Başkent Doğalgaz Dağıtım Gayrimenkul Yatırım Ortaklığı",
+      "sektor": "Mali Kuruluş",
+      "alt_sektor": "Gayrimenkul Yatırım Ortaklığı",
+      "yonetim_merkezi": "Ankara",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "BERA",
+      "firma_adi": "Bera Holding",
+      "sektor": "Mali Kuruluş",
+      "alt_sektor": "Holding",
+      "yonetim_merkezi": "Konya",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "BIMAS",
+      "firma_adi": "BİM Birleşik Mağazalar",
+      "sektor": "Ticaret",
+      "alt_sektor": "Perakende Ticaret",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "BIOEN",
+      "firma_adi": "BİOTREND Çevre ve Enerji Yatırımları",
+      "sektor": "Elektrik Gaz ve Su",
+      "alt_sektor": "Elektrik Gaz ve Su",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "BRYAT",
+      "firma_adi": "BORUSAN Yatırım ve Pazarlama",
+      "sektor": "Mali Kuruluş",
+      "alt_sektor": "Yatırım Şirketi",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "BRISA",
+      "firma_adi": "Brisa Bridgestone Sabancı Lastik",
+      "sektor": "İmalat",
+      "alt_sektor": "Kimya, İlaç, Petrol, Lastik ve Plastik Ürünler",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "CCOLA",
+      "firma_adi": "Coca-Cola İçecek",
+      "sektor": "İmalat",
+      "alt_sektor": "Gıda, İçecek ve Tütün",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "CANTE",
+      "firma_adi": "ÇAN2 Termik",
+      "sektor": "İmalat",
+      "alt_sektor": "Elektrik Gaz ve Su",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "CEMAS",
+      "firma_adi": "ÇEMAŞ Döküm Sanayi",
+      "sektor": "İmalat",
+      "alt_sektor": "Metal Sanayi",
+      "yonetim_merkezi": "Kırşehir",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "CIMSA",
+      "firma_adi": "Çimsa Çimento",
+      "sektor": "İmalat",
+      "alt_sektor": "Taş ve Toprağa Dayalı İmalat",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "DOHOL",
+      "firma_adi": "Doğan Şirketler Grubu Holding",
+      "sektor": "Mali Kuruluş",
+      "alt_sektor": "Holding",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "DOAS",
+      "firma_adi": "Doğuş Otomotiv",
+      "sektor": "Ticaret",
+      "alt_sektor": "Otel / Lokanta / Perakende Ticaret",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "EGEEN",
+      "firma_adi": "Ege Endüstri ve Ticaret",
+      "sektor": "İmalat",
+      "alt_sektor": "Metal Eşya / Makine / Ulaşım Araçları",
+      "yonetim_merkezi": "İzmir",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "ECILC",
+      "firma_adi": "EİS Eczacıbaşı İlaç",
+      "sektor": "Mali Kuruluş",
+      "alt_sektor": "Holding",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "EKGYO",
+      "firma_adi": "Emlak Konut Gayrimenkul Yatırım Ortaklığı",
+      "sektor": "Mali Kuruluş",
+      "alt_sektor": "Gayrimenkul Yatırım Ortaklığı",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "ENJSA",
+      "firma_adi": "Enerjisa",
+      "sektor": "İmalat / Dağıtım",
+      "alt_sektor": "Elektrik, Gaz ve Su",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "ENKAI",
+      "firma_adi": "Enka İnşaat",
+      "sektor": "İnşaat ve Bayındırlık",
+      "alt_sektor": "İnşaat ve Bayındırlık",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "ERBOS",
+      "firma_adi": "Erbosan Erciyas Boru",
+      "sektor": "İmalat",
+      "alt_sektor": "Metal Sanayi",
+      "yonetim_merkezi": "Kayseri",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "EREGL",
+      "firma_adi": "Ereğli Demir ve Çelik Fabrikaları",
+      "sektor": "İmalat",
+      "alt_sektor": "Metal Sanayi",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "ESEN",
+      "firma_adi": "Esenboğa Elektrik",
+      "sektor": "İmalat",
+      "alt_sektor": "Enerji",
+      "yonetim_merkezi": "Ankara",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "FROTO",
+      "firma_adi": "Ford Otomotiv",
+      "sektor": "İmalat",
+      "alt_sektor": "Metal Eşya, Makine, Elektrikli Cihazlar ve Ulaşım Araçları",
+      "yonetim_merkezi": "Istanbul",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "GENIL",
+      "firma_adi": "Gen İlaç",
+      "sektor": "Ticaret",
+      "alt_sektor": "Perakende Ticaret",
+      "yonetim_merkezi": "Ankara",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "GESAN",
+      "firma_adi": "Girişim Elektrik Sanayi",
+      "sektor": "İnşaat ve Bayındırlık",
+      "alt_sektor": "İnşaat ve Bayındırlık",
+      "yonetim_merkezi": "Ankara",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "GLYHO",
+      "firma_adi": "Global Yatırım",
+      "sektor": "Mali Kuruluş",
+      "alt_sektor": "Yatırım Şirketi",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "GOZDE",
+      "firma_adi": "Gözde Girişim Sermayesi Yatırım Ortaklığı",
+      "sektor": "Mali Kuruluş",
+      "alt_sektor": "Girişim Sermayesi Yatırım Ortaklığı",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "GUBRF",
+      "firma_adi": "Gübre Fabrikaları",
+      "sektor": "İmalat",
+      "alt_sektor": "Kimya, İlaç, Petrol, Lastik ve Plastik Ürünler",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "SAHOL",
+      "firma_adi": "Hacı Ömer Sabancı Holding",
+      "sektor": "Mali Kuruluş",
+      "alt_sektor": "Holding",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "HEKTS",
+      "firma_adi": "Hektaş Ticaret",
+      "sektor": "İmalat",
+      "alt_sektor": "Kimya, İlaç, Petrol, Lastik ve Plastik Ürünler",
+      "yonetim_merkezi": "Kocaeli",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "INDES",
+      "firma_adi": "İndeks Bilgisayar",
+      "sektor": "Teknoloji",
+      "alt_sektor": "Bilişim",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "IPEKE",
+      "firma_adi": "İpek Doğal Enerji",
+      "sektor": "Madencilik ve Taş Ocakçılığı",
+      "alt_sektor": "Ham Petrol ve Doğal Gaz Çıkartılması",
+      "yonetim_merkezi": "Ankara",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "ISDMR",
+      "firma_adi": "İskenderun Demir ve Çelik",
+      "sektor": "İmalat",
+      "alt_sektor": "Metal Sanayi",
+      "yonetim_merkezi": "Hatay",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "ISFIN",
+      "firma_adi": "İş Finansal Kiralama",
+      "sektor": "Mali Kuruluş",
+      "alt_sektor": "Finansal Kiralama ve Faktoring",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "ISGYO",
+      "firma_adi": "İş Gayrimenkul Yatırım Ortaklığı",
+      "sektor": "Mali Kuruluş",
+      "alt_sektor": "Gayrimenkul Yatırım Ortaklığı",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "ISMEN",
+      "firma_adi": "İş Yatırım Menkul Değerler",
+      "sektor": "Mali Kuruluş",
+      "alt_sektor": "Aracı Kurum",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "IZMDC",
+      "firma_adi": "İZDEMİR",
+      "sektor": "İmalat",
+      "alt_sektor": "Metal Sanayi",
+      "yonetim_merkezi": "Izmir",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "KRDMD",
+      "firma_adi": "Kardemir Karabük Demir Çelik",
+      "sektor": "İmalat",
+      "alt_sektor": "Metal Sanayi",
+      "yonetim_merkezi": "Karabük",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "KARSN",
+      "firma_adi": "Karsan Otomotiv",
+      "sektor": "İmalat",
+      "alt_sektor": "Metal Eşya, Makine, Elektrikli Cihazlar ve Ulaşım Araçları",
+      "yonetim_merkezi": "Bursa",
+      "kurulus_yili": ""
+    },
+    {
+      "kod": "KARTN",
+      "firma_adi": "Kartonsan",
+      "sektor": "İmalat",
+      "alt_sektor": "Kağıt ve Kağıt Ürünler, Basım ve Yayın",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": 1967
+    },
+    {
+      "kod": "KERVT",
+      "firma_adi": "Kerevitaş Gıda",
+      "sektor": "İmalat",
+      "alt_sektor": "Gıda, İçecek ve Tütün",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": 1977
+    },
+    {
+      "kod": "KRVGD",
+      "firma_adi": "Kervan Gıda",
+      "sektor": "İmalat",
+      "alt_sektor": "Gıda, İçecek ve Tütün",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": 1994
+    },
+    {
+      "kod": "KCHOL",
+      "firma_adi": "Koç Holding",
+      "sektor": "Mali Kuruluş",
+      "alt_sektor": "Holding",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": 1963
+    },
+    {
+      "kod": "KORDS",
+      "firma_adi": "Kordsa Teknik Tekstil",
+      "sektor": "İmalat",
+      "alt_sektor": "Tekstil, Giyim Eşyası ve Deri",
+      "yonetim_merkezi": "Kocaeli",
+      "kurulus_yili": 1973
+    },
+    {
+      "kod": "KOZAL",
+      "firma_adi": "Koza Altın İşletmeleri",
+      "sektor": "Madencilik ve Taş Ocakçılığı",
+      "alt_sektor": "Kömür ve Linyit Madenciliği",
+      "yonetim_merkezi": "Ankara",
+      "kurulus_yili": 1989
+    },
+    {
+      "kod": "KOZAA",
+      "firma_adi": "Koza Anadolu Metal Madencilik İşletmeleri",
+      "sektor": "Madencilik ve Taş Ocakçılığı",
+      "alt_sektor": "Metal Cevheri Madenciliği",
+      "yonetim_merkezi": "Ankara",
+      "kurulus_yili": 1986
+    },
+    {
+      "kod": "LOGO",
+      "firma_adi": "Logo Yazılım",
+      "sektor": "Teknoloji",
+      "alt_sektor": "Bilişim",
+      "yonetim_merkezi": "Kocaeli",
+      "kurulus_yili": 1986
+    },
+    {
+      "kod": "MAVI",
+      "firma_adi": "Mavi Giyim",
+      "sektor": "Ticaret",
+      "alt_sektor": "Perakende Ticaret",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": 1994
+    },
+    {
+      "kod": "MGROS",
+      "firma_adi": "Migros Ticaret",
+      "sektor": "Ticaret",
+      "alt_sektor": "Perakende Ticaret",
+      "yonetim_merkezi": "Istanbul",
+      "kurulus_yili": 2008
+    },
+    {
+      "kod": "NTHOL",
+      "firma_adi": "Net Holding",
+      "sektor": "Mali Kuruluş",
+      "alt_sektor": "Holding",
+      "yonetim_merkezi": "Istanbul",
+      "kurulus_yili": 1981
+    },
+    {
+      "kod": "ODAS",
+      "firma_adi": "ODAŞ Elektrik",
+      "sektor": "İmalat",
+      "alt_sektor": "Elektrik, Gaz ve Su",
+      "yonetim_merkezi": "Istanbul",
+      "kurulus_yili": 2010
+    },
+    {
+      "kod": "OTKAR",
+      "firma_adi": "Otokar Otomotiv ve Savunma",
+      "sektor": "İmalat / Savunma",
+      "alt_sektor": "Metal Eşya, Makine, Elektrikli Cihazlar ve Ulaşım Araçları / Savunma",
+      "yonetim_merkezi": "Istanbul",
+      "kurulus_yili": 1963
+    },
+    {
+      "kod": "OYAKC",
+      "firma_adi": "OYAK Çimento Fabrikaları",
+      "sektor": "İmalat",
+      "alt_sektor": "Taş ve Toprağa Dayalı İmalat",
+      "yonetim_merkezi": "Ankara",
+      "kurulus_yili": 2020
+    },
+    {
+      "kod": "PARSN",
+      "firma_adi": "PARSAN Makina",
+      "sektor": "İmalat",
+      "alt_sektor": "Metal Eşya, Makine, Elektrikli Cihazlar ve Ulaşım Araçları",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": 2009
+    },
+    {
+      "kod": "PGSUS",
+      "firma_adi": "Pegasus Hava Taşımacılığı",
+      "sektor": "Havacılık",
+      "alt_sektor": "Ulaştırma ve Depolama",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": 1990
+    },
+    {
+      "kod": "PETKM",
+      "firma_adi": "Petkim",
+      "sektor": "İmalat",
+      "alt_sektor": "Kimya, İlaç, Petrol, Lastik ve Plastik Ürünler",
+      "yonetim_merkezi": "İzmir",
+      "kurulus_yili": 1988
+    },
+    {
+      "kod": "QUAGR",
+      "firma_adi": "QUA GRANITE",
+      "sektor": "İmalat",
+      "alt_sektor": "Taş ve Toprağa Dayalı İmalat",
+      "yonetim_merkezi": "Aydın",
+      "kurulus_yili": 2015
+    },
+    {
+      "kod": "RTALB",
+      "firma_adi": "RTA Laboratuvarları",
+      "sektor": "İmalat",
+      "alt_sektor": "Kimya, İlaç, Petrol, Lastik ve Plastik Ürünler",
+      "yonetim_merkezi": "İzmit",
+      "kurulus_yili": 1996
+    },
+    {
+      "kod": "SARKY",
+      "firma_adi": "Sarkuysan",
+      "sektor": "İmalat",
+      "alt_sektor": "Metal Sanayi",
+      "yonetim_merkezi": "İzmit",
+      "kurulus_yili": 1972
+    },
+    {
+      "kod": "SASA",
+      "firma_adi": "SASA Polyester",
+      "sektor": "İmalat",
+      "alt_sektor": "Kimya, İlaç, Petrol, Lastik ve Plastik Ürünler",
+      "yonetim_merkezi": "Adana",
+      "kurulus_yili": 1966
+    },
+    {
+      "kod": "SELEC",
+      "firma_adi": "Selçuk Ecza Deposu",
+      "sektor": "Ticaret",
+      "alt_sektor": "ToptanTicaret",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": 1970
+    },
+    {
+      "kod": "SKBNK",
+      "firma_adi": "Şekerbank",
+      "sektor": "Mali Kuruluş",
+      "alt_sektor": "Bankacılık",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": 1953
+    },
+    {
+      "kod": "SOKE",
+      "firma_adi": "Soke Degirmencilik Sanayi ve Ticaret",
+      "sektor": "İmalat",
+      "alt_sektor": "Gıda, İçecek ve Tütün",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": 1961
+    },
+    {
+      "kod": "SOKM",
+      "firma_adi": "Şok Marketler",
+      "sektor": "Ticaret",
+      "alt_sektor": "Perakende Ticaret",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": 1999
+    },
+    {
+      "kod": "TAVHL",
+      "firma_adi": "TAV Havalimanları Holding",
+      "sektor": "Mali Kuruluş",
+      "alt_sektor": "Holding",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": 1997
+    },
+    {
+      "kod": "TKFEN",
+      "firma_adi": "Tekfen Holding",
+      "sektor": "Mali Kuruluş",
+      "alt_sektor": "Holding",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": 1971
+    },
+    {
+      "kod": "TKNSA",
+      "firma_adi": "Teknosa",
+      "sektor": "Ticaret",
+      "alt_sektor": "Perakende Ticaret",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": 2000
+    },
+    {
+      "kod": "TOASO",
+      "firma_adi": "Tofaş Türk Otomobil Fabrikası",
+      "sektor": "İmalat",
+      "alt_sektor": "Metal Eşya, Makine, Elektrikli Cihazlar ve Ulaşım Araçları",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": 1968
+    },
+    {
+      "kod": "TRGYO",
+      "firma_adi": "Torunlar Gayrimenkul Yatırım Ortaklığı",
+      "sektor": "Mali Kuruluş",
+      "alt_sektor": "Gayrimenkul Yatırım Ortaklığı",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": 1996
+    },
+    {
+      "kod": "TCELL",
+      "firma_adi": "Turkcell",
+      "sektor": "Teknoloji",
+      "alt_sektor": "Haberleşme",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": 1993
+    },
+    {
+      "kod": "TUPRS",
+      "firma_adi": "TÜPRAŞ",
+      "sektor": "İmalat",
+      "alt_sektor": "Kimya, İlaç, Petrol, Lastik ve Plastik Ürünler",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": 1983
+    },
+    {
+      "kod": "THYAO",
+      "firma_adi": "Türk Hava Yolları",
+      "sektor": "Havacılık",
+      "alt_sektor": "Ulaştırma ve Depolama",
+      "yonetim_merkezi": "İstanbul",
+      "kurulus_yili": 1960
+    },
+    {
+      "kod": "TTKOM",
+      "firma_adi": "Türk Telekomünikasyon",
+      "sektor": "Teknoloji",
+      "alt_sektor": "Haberleşme",
+      "yonetim_merkezi": "Ankara",
+      "kurulus_yili": 1994
+    },
+    {
+      "kod": "TTRAK",
+      "firma_adi": "Türk Traktör",
+      "sektor": "İmalat",
+      "alt_sektor": "Metal Eşya, Makine, Elektrikli Cihazlar ve Ulaşım Araçları",
+      "yonetim_merkezi": "Ankara",
+      "kurulus_yili": 1954
+    },
+    {
+      "kod": "GARAN",
+      "firma_adi": "Türkiye Garanti Bankası",
+      "sektor": "Mali Kuruluş",
+      "alt_sektor": "Bankacılık",
+      "yonetim_merkezi": "Istanbul",
+      "kurulus_yili": 2008
+    },
+    {
+      "kod": "HALKB",
+      "firma_adi": "Türkiye Halk Bankası",
+      "sektor": "Mali Kuruluş",
+      "alt_sektor": "Bankacılık",
+      "yonetim_merkezi": "Istanbul",
+      "kurulus_yili": 1938
+    },
+    {
+      "kod": "ISCTR",
+      "firma_adi": "Türkiye İş Bankası",
+      "sektor": "Mali Kuruluş",
+      "alt_sektor": "Bankacılık",
+      "yonetim_merkezi": "Istanbul",
+      "kurulus_yili": 1999
+    },
+    {
+      "kod": "TSKB",
+      "firma_adi": "Türkiye Sınai Kalkınma Bankası",
+      "sektor": "Mali Kuruluş",
+      "alt_sektor": "Bankacılık",
+      "yonetim_merkezi": "Istanbul",
+      "kurulus_yili": 1950
+    },
+    {
+      "kod": "TURSG",
+      "firma_adi": "Türkiye Sigorta",
+      "sektor": "Mali Kuruluş",
+      "alt_sektor": "Sigorta Şirketi",
+      "yonetim_merkezi": "Istanbul",
+      "kurulus_yili": 1957
+    },
+    {
+      "kod": "SISE",
+      "firma_adi": "Türkiye Şişe ve Cam Fabrikaları",
+      "sektor": "İmalat",
+      "alt_sektor": "Taş ve Toprağa Dayalı İmalat",
+      "yonetim_merkezi": "Istanbul",
+      "kurulus_yili": 2017
+    },
+    {
+      "kod": "VAKBN",
+      "firma_adi": "Türkiye Vakıflar Bankası",
+      "sektor": "Mali Kuruluş",
+      "alt_sektor": "Bankacılık",
+      "yonetim_merkezi": "Istanbul",
+      "kurulus_yili": 1954
+    },
+    {
+      "kod": "ULKER",
+      "firma_adi": "Ülker Bisküvi",
+      "sektor": "İmalat",
+      "alt_sektor": "Gıda, İçecek ve Tütün",
+      "yonetim_merkezi": "Istanbul",
+      "kurulus_yili": 1975
+    },
+    {
+      "kod": "VERUS",
+      "firma_adi": "Verusa Holding",
+      "sektor": "Mali Kuruluş",
+      "alt_sektor": "Holding",
+      "yonetim_merkezi": "Istanbul",
+      "kurulus_yili": 2006
+    },
+    {
+      "kod": "VESBE",
+      "firma_adi": "Vestel Beyaz Eşya",
+      "sektor": "İmalat",
+      "alt_sektor": "Metal Eşya, Makine, Elektrikli Cihazlar ve Ulaşım Araçları",
+      "yonetim_merkezi": "Istanbul",
+      "kurulus_yili": 1997
+    },
+    {
+      "kod": "VESTL",
+      "firma_adi": "Vestel Elektronik",
+      "sektor": "İmalat",
+      "alt_sektor": "Metal Eşya, Makine, Elektrikli Cihazlar ve Ulaşım Araçları",
+      "yonetim_merkezi": "Istanbul",
+      "kurulus_yili": 1983
+    },
+    {
+      "kod": "YKBNK",
+      "firma_adi": "Yapı ve Kredi Bankası",
+      "sektor": "Mali Kuruluş",
+      "alt_sektor": "Bankacılık",
+      "yonetim_merkezi": "Istanbul",
+      "kurulus_yili": 1944
+    },
+    {
+      "kod": "YATAS",
+      "firma_adi": "Yataş",
+      "sektor": "İmalat",
+      "alt_sektor": "Tekstil, Giyim Eşyası ve Dericilik",
+      "yonetim_merkezi": "Istanbul",
+      "kurulus_yili": 1987
+    },
+    {
+      "kod": "ZRGYO",
+      "firma_adi": "Ziraat Gayrimenkul Yatırım Ortaklığı",
+      "sektor": "Mali Kuruluş",
+      "alt_sektor": "Gayrimenkul Yatırım Ortaklığı",
+      "yonetim_merkezi": "Istanbul",
+      "kurulus_yili": 2016
+    },
+    {
+      "kod": "ZOREN",
+      "firma_adi": "Zorlu Enerji Elektrik Üretim",
+      "sektor": "İmalat",
+      "alt_sektor": "Elektrik, Gaz ve Buhar",
+      "yonetim_merkezi": "Istanbul",
+      "kurulus_yili": 1993
+    }
+  ],
+  "meta": {
+    "title": "BIST 100 endeksinde işlem gören şirketler (2023) - Free Download",
+    "description": "2023 itibarıyla Borsa İstanbul BIST 100 endeksinde işlem gören şirketler: borsa kodu, firma adı, sektör, alt sektör, yönetim merkezi ve kuruluş yılı. Contains 101 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "BIST 100 endeksinde işlem gören şirketler (2023) | ListBase",
+    "seo_description": "Download BIST 100 endeksinde işlem gören şirketler (2023) — 101 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 101 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tr.wikipedia.org/wiki/Borsa_İstanbul"
+    ]
+  }
+}

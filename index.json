@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-11T02:27:21.390Z",
-  "total_datasets": 670,
-  "total_records": 617373,
+  "generated": "2026-12-14T02:42:20.964Z",
+  "total_datasets": 671,
+  "total_records": 617474,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "food",
@@ -6878,6 +6878,33 @@
         "xlsx": {
           "name": "tr-bankalar-aktif-buyuklugu-sube-sayisi_TR.xlsx",
           "size": 9455
+        }
+      }
+    },
+    {
+      "id": "tr-bist100-sirketleri",
+      "name": "BIST 100 endeksinde işlem gören şirketler (2023)",
+      "category": "finance",
+      "record_count": 101,
+      "columns": [
+        "kod",
+        "firma_adi",
+        "sektor",
+        "alt_sektor",
+        "yonetim_merkezi",
+        "kurulus_yili"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Borsa_İstanbul",
+      "updated": "2026-12",
+      "size": 24437,
+      "files": {
+        "csv": {
+          "name": "tr-bist100-sirketleri_TR.csv",
+          "size": 9278
+        },
+        "xlsx": {
+          "name": "tr-bist100-sirketleri_TR.xlsx",
+          "size": 11733
         }
       }
     },
