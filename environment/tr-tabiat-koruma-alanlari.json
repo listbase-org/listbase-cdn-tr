@@ -1,0 +1,232 @@
+{
+  "id": "tr-tabiat-koruma-alanlari",
+  "name": "Türkiye'deki tabiat koruma alanları",
+  "title": "Türkiye'deki tabiat koruma alanları",
+  "description": "Türkiye'de tabiat koruma alanı olarak ilan edilen alanların adı, bulunduğu il, alanı (hektar) ve ilan tarihi.",
+  "category": "environment",
+  "source": "https://tr.wikipedia.org/wiki/Türkiye'deki_tabiat_koruma_alanları_listesi",
+  "source_url": "https://tr.wikipedia.org/wiki/Türkiye'deki_tabiat_koruma_alanları_listesi",
+  "updated": "2026-12",
+  "record_count": 31,
+  "columns": [
+    {
+      "key": "ad",
+      "label": "Ad",
+      "type": "string"
+    },
+    {
+      "key": "il",
+      "label": "Il",
+      "type": "string"
+    },
+    {
+      "key": "alan_hektar",
+      "label": "Alan Hektar",
+      "type": "number"
+    },
+    {
+      "key": "ilan_tarihi",
+      "label": "Ilan Tarihi",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "ad": "Hacıosman Ormanı",
+      "il": "Samsun",
+      "alan_hektar": 128,
+      "ilan_tarihi": "7.04.1987"
+    },
+    {
+      "ad": "Kasatura Körfezi",
+      "il": "Kırklareli",
+      "alan_hektar": 315,
+      "ilan_tarihi": "18.04.1987"
+    },
+    {
+      "ad": "Tekkoz Kengerli Düz",
+      "il": "Hatay",
+      "alan_hektar": 182,
+      "ilan_tarihi": "29.05.1987"
+    },
+    {
+      "ad": "Kargı Köyü Sığla Ormanı",
+      "il": "Burdur",
+      "alan_hektar": 84,
+      "ilan_tarihi": "27.07.1987"
+    },
+    {
+      "ad": "Kasnak Meşesi",
+      "il": "İsparta",
+      "alan_hektar": "",
+      "ilan_tarihi": "27.07.1987"
+    },
+    {
+      "ad": "Sarıkum",
+      "il": "Sinop",
+      "alan_hektar": 489,
+      "ilan_tarihi": "30.07.1987"
+    },
+    {
+      "ad": "Göknarlık Tabiatı Koruma Alanı",
+      "il": "İstanbul",
+      "alan_hektar": 43,
+      "ilan_tarihi": "2.12.1987"
+    },
+    {
+      "ad": "Kavaklı",
+      "il": "Karabük",
+      "alan_hektar": 353,
+      "ilan_tarihi": "23.12.1987"
+    },
+    {
+      "ad": "Çitdere",
+      "il": "Karabük",
+      "alan_hektar": 731,
+      "ilan_tarihi": "29.12.1987"
+    },
+    {
+      "ad": "Kökez",
+      "il": "Bolu",
+      "alan_hektar": 326,
+      "ilan_tarihi": "30.12.1987"
+    },
+    {
+      "ad": "Vakıf Çamlığı",
+      "il": "Kütahya",
+      "alan_hektar": 448,
+      "ilan_tarihi": "8.06.1988"
+    },
+    {
+      "ad": "Kazdağı Göknarı",
+      "il": "Balıkesir",
+      "alan_hektar": 254,
+      "ilan_tarihi": "15.06.1988"
+    },
+    {
+      "ad": "Akdoğan ve Rüzgarlar Ebe Çamı",
+      "il": "Bolu",
+      "alan_hektar": 193,
+      "ilan_tarihi": "16.08.1988"
+    },
+    {
+      "ad": "Sırtlandagı Halep Çamı",
+      "il": "Muğla",
+      "alan_hektar": 745,
+      "ilan_tarihi": "17.08.1988"
+    },
+    {
+      "ad": "Kale Bolu Fındığı",
+      "il": "Bolu",
+      "alan_hektar": 473,
+      "ilan_tarihi": "5.10.1988"
+    },
+    {
+      "ad": "Seyfe Gölü",
+      "il": "Kırşehir",
+      "alan_hektar": "",
+      "ilan_tarihi": "26.08.1990"
+    },
+    {
+      "ad": "Alacadağ",
+      "il": "Antalya",
+      "alan_hektar": 423,
+      "ilan_tarihi": "1.10.1990"
+    },
+    {
+      "ad": "Domaniç - Kaşalıç",
+      "il": "Kütahya",
+      "alan_hektar": 134,
+      "ilan_tarihi": "5.02.1991"
+    },
+    {
+      "ad": "Çığlıkara Ormanları",
+      "il": "Antalya",
+      "alan_hektar": "",
+      "ilan_tarihi": "5.07.1991"
+    },
+    {
+      "ad": "Dibek",
+      "il": "Antalya",
+      "alan_hektar": 560,
+      "ilan_tarihi": "31.12.1993"
+    },
+    {
+      "ad": "Çamburnu",
+      "il": "Artvin",
+      "alan_hektar": 175,
+      "ilan_tarihi": "31.12.1993"
+    },
+    {
+      "ad": "Körçoban",
+      "il": "Kahramanmaraş",
+      "alan_hektar": 481,
+      "ilan_tarihi": "31.12.1993"
+    },
+    {
+      "ad": "Demirciönü",
+      "il": "Düzce",
+      "alan_hektar": 370,
+      "ilan_tarihi": "12.04.1994"
+    },
+    {
+      "ad": "Dandindere",
+      "il": "Afyonkarahisar",
+      "alan_hektar": 257,
+      "ilan_tarihi": "31.08.1994"
+    },
+    {
+      "ad": "Kartal Gölü",
+      "il": "Muğla",
+      "alan_hektar": "",
+      "ilan_tarihi": "23.12.1994"
+    },
+    {
+      "ad": "Akgöl(Ereğli Sazlığı)",
+      "il": "Karaman",
+      "alan_hektar": "",
+      "ilan_tarihi": "1.04.1995"
+    },
+    {
+      "ad": "Örümcek Ormanı",
+      "il": "Gümüşhane",
+      "alan_hektar": 242,
+      "ilan_tarihi": "7.01.1998"
+    },
+    {
+      "ad": "Camili-Efeler Ormanı",
+      "il": "Artvin",
+      "alan_hektar": "",
+      "ilan_tarihi": "24.03.1998"
+    },
+    {
+      "ad": "Camili-Gorgit Ormanı",
+      "il": "Artvin",
+      "alan_hektar": 500,
+      "ilan_tarihi": "24.03.1998"
+    },
+    {
+      "ad": "Çakıroluk",
+      "il": "Denizli",
+      "alan_hektar": 91,
+      "ilan_tarihi": "28.07.2020"
+    },
+    {
+      "ad": "İtecik Lalesi",
+      "il": "Uşak",
+      "alan_hektar": 5,
+      "ilan_tarihi": "5.08.2020"
+    }
+  ],
+  "meta": {
+    "title": "Türkiye'deki tabiat koruma alanları - Free Download",
+    "description": "Türkiye'de tabiat koruma alanı olarak ilan edilen alanların adı, bulunduğu il, alanı (hektar) ve ilan tarihi. Contains 31 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Türkiye'deki tabiat koruma alanları | ListBase",
+    "seo_description": "Download Türkiye'deki tabiat koruma alanları — 31 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 31 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tr.wikipedia.org/wiki/Türkiye'deki_tabiat_koruma_alanları_listesi"
+    ]
+  }
+}
