@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-14T02:46:53.248Z",
-  "total_datasets": 673,
-  "total_records": 617513,
+  "generated": "2026-12-15T02:19:44.841Z",
+  "total_datasets": 674,
+  "total_records": 617527,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "finance",
@@ -6629,6 +6629,32 @@
         "xlsx": {
           "name": "tr-nukleer-santraller_TR.xlsx",
           "size": 7386
+        }
+      }
+    },
+    {
+      "id": "tr-ramsar-alanlari",
+      "name": "Türkiye'deki Ramsar alanları",
+      "category": "environment",
+      "record_count": 14,
+      "columns": [
+        "ad",
+        "il",
+        "ilan_tarihi",
+        "ramsar_no",
+        "yuzolcumu_hektar"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Türkiye'deki_Ramsar_alanları_listesi",
+      "updated": "2026-12",
+      "size": 4063,
+      "files": {
+        "csv": {
+          "name": "tr-ramsar-alanlari_TR.csv",
+          "size": 874
+        },
+        "xlsx": {
+          "name": "tr-ramsar-alanlari_TR.xlsx",
+          "size": 7431
         }
       }
     },
