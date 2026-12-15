@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-15T02:19:53.811Z",
-  "total_datasets": 675,
-  "total_records": 617558,
+  "generated": "2026-12-15T02:19:44.841Z",
+  "total_datasets": 674,
+  "total_records": 617527,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 12
+      "dataset_count": 11
     },
     {
       "id": "finance",
@@ -6711,31 +6711,6 @@
         "xlsx": {
           "name": "tr-sulak-alanlar_TR.xlsx",
           "size": 11949
-        }
-      }
-    },
-    {
-      "id": "tr-tabiat-koruma-alanlari",
-      "name": "Türkiye'deki tabiat koruma alanları",
-      "category": "environment",
-      "record_count": 31,
-      "columns": [
-        "ad",
-        "il",
-        "alan_hektar",
-        "ilan_tarihi"
-      ],
-      "source": "https://tr.wikipedia.org/wiki/Türkiye'deki_tabiat_koruma_alanları_listesi",
-      "updated": "2026-12",
-      "size": 5611,
-      "files": {
-        "csv": {
-          "name": "tr-tabiat-koruma-alanlari_TR.csv",
-          "size": 1526
-        },
-        "xlsx": {
-          "name": "tr-tabiat-koruma-alanlari_TR.xlsx",
-          "size": 8087
         }
       }
     },
