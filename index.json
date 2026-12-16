@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-15T02:20:26.725Z",
-  "total_datasets": 675,
-  "total_records": 617558,
+  "generated": "2026-12-16T02:21:52.557Z",
+  "total_datasets": 676,
+  "total_records": 617632,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "language",
@@ -12913,6 +12913,30 @@
         "xlsx": {
           "name": "tr-osmanli-sadrazamlari_TR.xlsx",
           "size": 21965
+        }
+      }
+    },
+    {
+      "id": "tr-turkiyenin-antlasmalari",
+      "name": "Türkiye'nin antlaşmaları",
+      "category": "history",
+      "record_count": 74,
+      "columns": [
+        "treaty",
+        "signed",
+        "parties"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Türkiye'nin_antlaşmaları_listesi",
+      "updated": "2026-12",
+      "size": 13111,
+      "files": {
+        "csv": {
+          "name": "tr-turkiyenin-antlasmalari_TR.csv",
+          "size": 6903
+        },
+        "xlsx": {
+          "name": "tr-turkiyenin-antlasmalari_TR.xlsx",
+          "size": 9933
         }
       }
     },
