@@ -1,0 +1,624 @@
+{
+  "id": "tr-demiryolu-kazalari",
+  "name": "Türkiye'deki demiryolu kazaları",
+  "title": "Türkiye'deki demiryolu kazaları",
+  "description": "1942'den günümüze Türkiye'de meydana gelen demiryolu kazaları: tarih, ölü ve yaralı sayısı, kaza türü, yer ve ayrıntılar.",
+  "category": "transport",
+  "source": "https://tr.wikipedia.org/wiki/Türkiye'deki_demiryolu_kazaları_listesi",
+  "source_url": "https://tr.wikipedia.org/wiki/Türkiye'deki_demiryolu_kazaları_listesi",
+  "updated": "2026-12",
+  "record_count": 71,
+  "columns": [
+    {
+      "key": "date",
+      "label": "Date",
+      "type": "string"
+    },
+    {
+      "key": "deaths",
+      "label": "Deaths",
+      "type": "number"
+    },
+    {
+      "key": "injured",
+      "label": "Injured",
+      "type": "number"
+    },
+    {
+      "key": "accident_type",
+      "label": "Accident Type",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "details",
+      "label": "Details",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "date": "31 Ekim 1942",
+      "deaths": 16,
+      "injured": 21,
+      "accident_type": "Çarpışma",
+      "location": "Bor, Niğde",
+      "details": "Erzurum'da gelip Bor İstasyonu'nda beklemekte olan katara hızını alamayan bir yolcu treni arkadan çarptı."
+    },
+    {
+      "date": "7 Ekim 1945",
+      "deaths": 40,
+      "injured": 40,
+      "accident_type": "Çarpışma",
+      "location": "İliç, Erzincan",
+      "details": "Erzincan'ın İliç ilçesine bağlı Bağıştaş köyü yakınlarında iki yolcu treninin çarpışması sonucu 40 kişi öldü, 40 kişi de yaralandı."
+    },
+    {
+      "date": "1948",
+      "deaths": 8,
+      "injured": 4,
+      "accident_type": "Raydan çıkma",
+      "location": "Doğanşehir, Malatya",
+      "details": ""
+    },
+    {
+      "date": "1948",
+      "deaths": 12,
+      "injured": 8,
+      "accident_type": "Çarpışma",
+      "location": "Samsun",
+      "details": "İki tren çarpıştığı kazada 12 kişi öldü, 8 kişi yaralandı."
+    },
+    {
+      "date": "9 Ekim 1948",
+      "deaths": 38,
+      "injured": 103,
+      "accident_type": "Mekanik Arıza",
+      "location": "Yahşihan, Ankara",
+      "details": "Bir yolcu trenin dingilinin kırılması ve raydan çıkması sonucunda 38 kişi öldü, 103 kişi de yaralandı."
+    },
+    {
+      "date": "1948",
+      "deaths": 1,
+      "injured": 11,
+      "accident_type": "Çarpışma",
+      "location": "Mamak, Ankara",
+      "details": ""
+    },
+    {
+      "date": "17 Mayıs 1952",
+      "deaths": 31,
+      "injured": 15,
+      "accident_type": "Raydan çıkma",
+      "location": "Karaisalı, Adana",
+      "details": "Adana ile Ulukışla arasında sefer yapan 468 numaralı yük katarı Durak ile Bucak istasyonları arasında devrildi. Kazada katara bağlı bulunan yolcu vagonları da devrilerek parçalandılar."
+    },
+    {
+      "date": "1952",
+      "deaths": 7,
+      "injured": 10,
+      "accident_type": "Çarpışma",
+      "location": "Torbalı, İzmir",
+      "details": ""
+    },
+    {
+      "date": "18 Ağustos 1953",
+      "deaths": 4,
+      "injured": 2,
+      "accident_type": "Çarpışma",
+      "location": "Esenkent, Ankara",
+      "details": "Ankara'da, Sincan ile Esenkent arasında iki yük treni çarpıştı."
+    },
+    {
+      "date": "20 Ekim 1957",
+      "deaths": 95,
+      "injured": 150,
+      "accident_type": "Çarpışma",
+      "location": "Yarımburgaz, İstanbul",
+      "details": "Yarımburgaz tren kazası: Edirne’den hareket eden 3 sefer nolu motorlu trenle, Sirkeci’den hareket eden Simplon Ekspresinin (Avrupa Ekspresi) Yarımburgaz ile Ispartakule istasyonları arasında çarpışmalarıyla meydana geldi. Resmi rakamlara göre Türkiye Cumhuriyeti tarihinde can kaybının en fazla olduğu tren kazasıdır."
+    },
+    {
+      "date": "16 Mayıs 1958",
+      "deaths": 11,
+      "injured": 4,
+      "accident_type": "Çarpışma",
+      "location": "Çobanlar, Afyon",
+      "details": "Konya ile Afyon arasındaki Çobanlar Tren İstasyonunda, bir yük treni ile yolcu treninin çarpışmasıyla meydana gelen kaza."
+    },
+    {
+      "date": "30 Nisan 1961",
+      "deaths": 15,
+      "injured": 70,
+      "accident_type": "Çarpışma",
+      "location": "Kartal, İstanbul",
+      "details": "İstanbul, Kartal, Cevizli'de iki yolcu treninin çarpışması sonucunda 15 kişi öldü, 70 kişi yaralandı."
+    },
+    {
+      "date": "1965",
+      "deaths": 8,
+      "injured": 4,
+      "accident_type": "Çarpışma",
+      "location": "Kadılı",
+      "details": ""
+    },
+    {
+      "date": "1965",
+      "deaths": 3,
+      "injured": 30,
+      "accident_type": "Raydan çıkma",
+      "location": "Toprakkale",
+      "details": ""
+    },
+    {
+      "date": "1972",
+      "deaths": 4,
+      "injured": 13,
+      "accident_type": "Çarpışma",
+      "location": "Pehlivanköy, Kırklareli",
+      "details": ""
+    },
+    {
+      "date": "31 Ekim 1972",
+      "deaths": 34,
+      "injured": 40,
+      "accident_type": "Çarpışma",
+      "location": "Gökçekısık, Eskişehir",
+      "details": "Konya'dan İstanbul'a gitmekte olan bir yolcu treni Eskişehir'de bir yük trenine çarptı. Kazada 38 yolcu hayatını kaybetti, 45'i ağır 90 kişi yaralandı."
+    },
+    {
+      "date": "7 Ocak 1974",
+      "deaths": 16,
+      "injured": 35,
+      "accident_type": "Çarpışma",
+      "location": "Zeytinli, Adana",
+      "details": "Adana'daki, Zeytinli İstasyonu'nda iki yolcu treni çarpıştı."
+    },
+    {
+      "date": "27 Şubat 1974",
+      "deaths": 15,
+      "injured": 8,
+      "accident_type": "Heyelan",
+      "location": "Palu, Elazığ",
+      "details": "Palu'ya 1 km mesafedeki tünel ağzına, heyelan nedeniyle yığılan toprak ve taşlara posta treninin çarpması nedeniyle yaşanan kaza."
+    },
+    {
+      "date": "1974",
+      "deaths": 6,
+      "injured": 8,
+      "accident_type": "Çarpışma",
+      "location": "Yıldızeli, Sivas",
+      "details": ""
+    },
+    {
+      "date": "17 Mayıs 1975",
+      "deaths": 5,
+      "injured": 1,
+      "accident_type": "Raydan çıkma",
+      "location": "Malatya/Adıyaman",
+      "details": "Malatya-Elazığ güzergahındaki Fırat-Kuşsarayı istasyonları arasında seyretmekte olan trenin Fırat Nehri üzerindeki köprü yakınlarında raydan çıkması sonucu vagonlar Fırat'a ve nehir kenarındaki bölgeye düştü."
+    },
+    {
+      "date": "1975",
+      "deaths": 7,
+      "injured": 32,
+      "accident_type": "Çarpışma",
+      "location": "Sarıkent, Şefaatli, Yozgat",
+      "details": ""
+    },
+    {
+      "date": "1975",
+      "deaths": 2,
+      "injured": 8,
+      "accident_type": "Raydan çıkma",
+      "location": "Biçer",
+      "details": ""
+    },
+    {
+      "date": "20 Mart 1977",
+      "deaths": 5,
+      "injured": 7,
+      "accident_type": "Çarpışma",
+      "location": "Bilecik",
+      "details": "Bilecik ile Karaköy arasında iki yük treninin çarpıştığı kaza."
+    },
+    {
+      "date": "1977",
+      "deaths": 2,
+      "injured": 2,
+      "accident_type": "Çarpışma",
+      "location": "Alanya, Antalya",
+      "details": ""
+    },
+    {
+      "date": "1977",
+      "deaths": 2,
+      "injured": 10,
+      "accident_type": "Çarpışma",
+      "location": "Ankara",
+      "details": ""
+    },
+    {
+      "date": "1978",
+      "deaths": 1,
+      "injured": 12,
+      "accident_type": "Çarpışma",
+      "location": "Polatlı, Ankara",
+      "details": ""
+    },
+    {
+      "date": "1978",
+      "deaths": 1,
+      "injured": 6,
+      "accident_type": "Çarpışma",
+      "location": "Elmadağ, Ankara",
+      "details": ""
+    },
+    {
+      "date": "5 Ocak 1979",
+      "deaths": 16,
+      "injured": 119,
+      "accident_type": "Çarpışma",
+      "location": "Sincan, Ankara",
+      "details": "Ankara, Esenkent'de (Sincan) Anadolu Ekspresi Boğaziçi Ekspresine çarptı."
+    },
+    {
+      "date": "9 Ocak 1979",
+      "deaths": 33,
+      "injured": 81,
+      "accident_type": "Çarpışma",
+      "location": "Ankara",
+      "details": "Behiçbey yakınlarında arızalanarak bekleyen trene arkadan başka bir trenin çarpmasıyla 33 yolcu yanarak hayatını kaybetti. 81 yolcu ise yaralandı."
+    },
+    {
+      "date": "10 Ocak 1980",
+      "deaths": 12,
+      "injured": 24,
+      "accident_type": "Hemzemin geçit kazası",
+      "location": "Afyonkarahisar",
+      "details": "Afyonkarahisar'da bir posta treni ile otobüsün çarpışması sonucu 12 kişi öldü, 24 kişi yaralandı."
+    },
+    {
+      "date": "1980",
+      "deaths": 4,
+      "injured": 0,
+      "accident_type": "Çarpışma",
+      "location": "Diyarbakır",
+      "details": ""
+    },
+    {
+      "date": "3 Mayıs 1980",
+      "deaths": 17,
+      "injured": 25,
+      "accident_type": "Çarpışma",
+      "location": "Kocaeli",
+      "details": "İzmit'te 2 yolcu treni çarpıştı. Kazada 17 kişi öldü, 25 kişi yaralandı."
+    },
+    {
+      "date": "7 Haziran 1980",
+      "deaths": 17,
+      "injured": "",
+      "accident_type": "Çarpışma",
+      "location": "Kayseri",
+      "details": "Kayseri'de bir yük treniyle Van Gölü Ekspresi'nin çarpması sonucu 17 kişi öldü."
+    },
+    {
+      "date": "1981",
+      "deaths": 5,
+      "injured": 15,
+      "accident_type": "Hemzemin geçit kazası",
+      "location": "Karakuyu",
+      "details": ""
+    },
+    {
+      "date": "1982",
+      "deaths": 3,
+      "injured": 1,
+      "accident_type": "Çarpışma",
+      "location": "Taşlıdere",
+      "details": ""
+    },
+    {
+      "date": "1982",
+      "deaths": 1,
+      "injured": 5,
+      "accident_type": "Çarpışma",
+      "location": "Uluova",
+      "details": ""
+    },
+    {
+      "date": "1983",
+      "deaths": 1,
+      "injured": 11,
+      "accident_type": "Çarpışma",
+      "location": "Bilecik",
+      "details": ""
+    },
+    {
+      "date": "1986",
+      "deaths": 2,
+      "injured": 1,
+      "accident_type": "Çarpışma",
+      "location": "Porsuk",
+      "details": "Yolcu treni yük trenine çarptı."
+    },
+    {
+      "date": "23 Haziran 1986",
+      "deaths": 2,
+      "injured": 23,
+      "accident_type": "Çarpışma",
+      "location": "Hereke, Kocaeli",
+      "details": "Kirazlıyalı yakınlarında sinyalizasyon hatası sonucu iki banliyö treni çarpıştı."
+    },
+    {
+      "date": "24 Temmuz 1986",
+      "deaths": 9,
+      "injured": 17,
+      "accident_type": "Çarpışma",
+      "location": "Kartal, İstanbul",
+      "details": "İstanbul, Kartal'daki İdealtepe Tren İstasyonu'nda bir banliyö trenine imdat (yardım) treni çarptı."
+    },
+    {
+      "date": "1987",
+      "deaths": 10,
+      "injured": 4,
+      "accident_type": "Hemzemin geçit kazası",
+      "location": "Akhisar, Manisa",
+      "details": "Yük treni kamyonete çarptı"
+    },
+    {
+      "date": "24 Aralık 1989",
+      "deaths": 4,
+      "injured": 5,
+      "accident_type": "Çarpışma",
+      "location": "Niğde",
+      "details": "Bir yolcu treni, başka bir trene arkadan çarptı. Bu kaza sonucunda 4 kişi hayatını kaybetti ve 5 kişi yaralandı."
+    },
+    {
+      "date": "4 Mart 1990",
+      "deaths": 2,
+      "injured": 60,
+      "accident_type": "Çarpışma",
+      "location": "Polatlı, Ankara",
+      "details": "Ankara Polatlı'da iki trenin çarpışması sonucu 2 kişi öldü, 60 kişi yaralandı."
+    },
+    {
+      "date": "25 Ekim 1992",
+      "deaths": 5,
+      "injured": 41,
+      "accident_type": "Terör saldırısı",
+      "location": "Muş",
+      "details": "Elazığ-Muş seferini yapmakta olan yolcu treninin 2 vagonu rayların tahrip edilmesi nedeniyle Murat Nehri'ne uçtu."
+    },
+    {
+      "date": "29 Ekim 1992",
+      "deaths": 0,
+      "injured": 5,
+      "accident_type": "Çarpışma",
+      "location": "Sincan, Ankara",
+      "details": "Ankara, Sincan'da jet yakıtı taşıyan katarın banliyö trenine çarpışması sonucu beş kişi yaralandı."
+    },
+    {
+      "date": "21 Haziran 1994",
+      "deaths": 0,
+      "injured": "~150",
+      "accident_type": "Çarpışma",
+      "location": "Kartal, İstanbul",
+      "details": "Kartal, Rahmanlar'da Ankara-İstanbul ekspresi ile İstanbul-Gebze banliyö treni çarpıştı."
+    },
+    {
+      "date": "8 Nisan 1995",
+      "deaths": 3,
+      "injured": 30,
+      "accident_type": "Çarpışma",
+      "location": "Ulukışla, Niğde",
+      "details": "Niğde, Ulukışla'da iki tren çarpıştı."
+    },
+    {
+      "date": "8 Ağustos 1998",
+      "deaths": 2,
+      "injured": 25,
+      "accident_type": "Raydan çıkma",
+      "location": "Eskişehir",
+      "details": "İstanbul'dan Ankara'ya gitmekte olan Başkent Ekspresi Eskişehir ile Alpu İlçesi arasında sıcak nedeniyle rayların genleşmesi sonucu kaza geçirdi. 1 vagon tamamen, 2 vagon da kısmen raydan çıkarak devrildi."
+    },
+    {
+      "date": "12 Ocak 2002",
+      "deaths": 1,
+      "injured": 8,
+      "accident_type": "Raydan çıkma",
+      "location": "Temelli, Ankara",
+      "details": "Yolcu treninin raydan çıkmasıyla, 1 kişi yaşamını yitirdi, 8 kişi yaralandı."
+    },
+    {
+      "date": "4 Mayıs 2004",
+      "deaths": 5,
+      "injured": 9,
+      "accident_type": "Hemzemin geçit kazası",
+      "location": "Akhisar, Manisa",
+      "details": "Ankara'dan İzmir'e gelmekte olan 31128 sayılı sefer sayılı Mavi Tren, Akhisar OSB Kayalıoğlu Mevkii'nde hemzemin geçitte, seramik işçilerini taşıyan kamyonete çarptı."
+    },
+    {
+      "date": "22 Temmuz 2004",
+      "deaths": 41,
+      "injured": 89,
+      "accident_type": "Raydan çıkma",
+      "location": "Pamukova, Sakarya",
+      "details": "Pamukova tren kazası: Ankara-İstanbul arasında hızlandırılmış tren seferini yapan Yakup Kadri Karaosmanoğlu adlı trenin aşırı hızdan dolayı Sakarya'nın Pamukova ilçesinde raydan çıkmasıyla meydana gelen kaza."
+    },
+    {
+      "date": "11 Ağustos 2004",
+      "deaths": 8,
+      "injured": 88,
+      "accident_type": "Çarpışma",
+      "location": "Tavşancıl, Kocaeli",
+      "details": "Ankara’dan İstanbul'a gitmekte olan Başkent Ekspresi ile İstanbul Haydarpaşa Garı’ndan Adapazarı'na gitmekte olan Adapazarı Ekspresi Tavşancıl’da çarpıştı."
+    },
+    {
+      "date": "13 Ocak 2005",
+      "deaths": 8,
+      "injured": 88,
+      "accident_type": "Çarpışma",
+      "location": "Ankara",
+      "details": "Ankara Garı'nda yük treni garda bekleyen bir başka trene çarparak devrildi. Tren şefi Mehmet Yelkenbırak ile Mehmet Işık hayatını kaybetti."
+    },
+    {
+      "date": "27 Ocak 2008",
+      "deaths": 9,
+      "injured": 30,
+      "accident_type": "Raydan çıkma",
+      "location": "Çöğürler, Kütahya",
+      "details": "Kütahya tren kazası: İstanbul-Denizli seferini yapan Pamukkale Ekspresi'nin Kütahya'ya bağlı Çöğürler Köyü yakınlarında virajı hızlı alması nedeniyle dört vagonun devrilmesiyle meydana gelen kaza."
+    },
+    {
+      "date": "27 Ağustos 2009",
+      "deaths": 5,
+      "injured": 21,
+      "accident_type": "Hemzemin geçit kazası",
+      "location": "Bozüyük, Bilecik",
+      "details": "Eskişehir'den İstanbul'a sefer yapan Cumhuriyet Ekspresi'nin, Bozüyük yakınlarında bir iş makinasına çarparak raydan çıkması sonucu meydana gelen kaza."
+    },
+    {
+      "date": "3 Ocak 2010",
+      "deaths": 1,
+      "injured": 7,
+      "accident_type": "Çarpışma",
+      "location": "Vezirhan, Bilecik",
+      "details": "Bilecik tren çarpışması: Haydarpaşa’dan Eskişehir’e gitmekte olan 11056 sefer sayılı ‘Eskişehir Ekspresi’ ile Eskişehir’den Haydarpaşa’ya gitmekte olan 11015 sefer sayılı ‘Eskişehir Ekspresi’, saat 10.05’te Vezirhan İstasyonu’na 1 km uzaklıkta çarpıştı."
+    },
+    {
+      "date": "1 Haziran 2010",
+      "deaths": 4,
+      "injured": 10,
+      "accident_type": "Hemzemin geçit kazası",
+      "location": "Toprakkale, Osmaniye",
+      "details": "Yük treninin hemzemin geçitte tarım işçilerini taşıyan traktörle çarpışması sonucu 4 kişi öldü, 10 kişi yaralandı."
+    },
+    {
+      "date": "18 Nisan 2012",
+      "deaths": 0,
+      "injured": 15,
+      "accident_type": "Çarpışma",
+      "location": "Ulukışla, Niğde",
+      "details": "Arifiye-Adana seferini yapan 11126 sefer sayılı İç Anadolu Mavi trenine Ulukışla Garı'nda dururken, Boğazköprü-Mersin seferini yapan 24072 sayılı yük treni arkadan çarptı."
+    },
+    {
+      "date": "6 Ağustos 2013",
+      "deaths": 3,
+      "injured": 0,
+      "accident_type": "Hemzemin geçit kazası",
+      "location": "Akhisar, Manisa",
+      "details": "İzmir-Bandırma seferini yapan 17 Eylül Ekspresi, 31003 sefer sayılı tren, hemzemin geçitten kontrolsüz geçiş yapan bir araca çarpması ile meydana gelen kaza."
+    },
+    {
+      "date": "6 Temmuz 2015",
+      "deaths": 1,
+      "injured": 3,
+      "accident_type": "Çarpışma",
+      "location": "Kangal, Sivas",
+      "details": "Sivas'ın Kangal ilçesinde, 2 yük treninin çarpışması sonucu 1 makinist öldü, 1 makinist yaralandı."
+    },
+    {
+      "date": "6 Mayıs 2017",
+      "deaths": 1,
+      "injured": 3,
+      "accident_type": "Raydan çıkma",
+      "location": "Yahşihan, Kırıkkale",
+      "details": "Ankara-Kırıkkale tren hattında ilaçlama yapan trenin vagonunun devrilmesi sonucu bir kişi öldü, 3 kişi yaralandı."
+    },
+    {
+      "date": "4 Ağustos 2017",
+      "deaths": 2,
+      "injured": 0,
+      "accident_type": "Raydan çıkma",
+      "location": "Baskil, Elazığ",
+      "details": "Elazığ’dan Malatya yönüne giden 53049 nolu yük treni Şevkat-Baskil arasında raydan çıkmak suretiyle devrildi."
+    },
+    {
+      "date": "8 Temmuz 2018",
+      "deaths": 25,
+      "injured": 317,
+      "accident_type": "Raydan çıkma",
+      "location": "Çorlu, Tekirdağ",
+      "details": "Çorlu tren kazası: Kapıkule'den Halkalı'ya doğru hareket eden yolcu treninin, Çorlu yakınlarından geçerken yağış nedeniyle rayların altındaki toprak menfezinin kayması sonucu 5 vagonunun devrildiği kaza."
+    },
+    {
+      "date": "13 Aralık 2018",
+      "deaths": 9,
+      "injured": 107,
+      "accident_type": "Çarpışma",
+      "location": "Yenimahalle, Ankara",
+      "details": "Marşandiz tren kazası: Ankara Yüksek Hızlı Tren Garı'ndan kalkan ve Konya Garı yönüne doğru hareket eden HT80101 yüksek hızlı trenin Ankara'nın Yenimahalle ile Etimesgut ilçeleri arasında yer alan Marşandiz Tren İstasyonu'nda yol kontrolü yapan E68041 kılavuz lokomotifle çarpışması sonucu meydana gelmiştir."
+    },
+    {
+      "date": "13 Haziran 2020",
+      "deaths": 1,
+      "injured": 4,
+      "accident_type": "Çarpışma",
+      "location": "Battalgazi, Malatya",
+      "details": "Malatya'nın Battalgazi ilçesi Karabağlar Mahallesi Kemerköprü mevkiinde iki yük treninin kafa kafaya çarpışmasıyla meydana gelen kazada 1 makinist hayatını kaybetti, 3 makinist yaralandı."
+    },
+    {
+      "date": "10 Ekim 2020",
+      "deaths": 2,
+      "injured": 2,
+      "accident_type": "Çarpışma",
+      "location": "Kalecik, Ankara",
+      "details": "Ankara'nın Kalecik ilçesi yakınlarında iki yük treninin çarpıştığı kazada 2 kişi hayatını kaybetti, 2 kişi yaralandı."
+    },
+    {
+      "date": "18 Haziran 2022",
+      "deaths": 1,
+      "injured": 2,
+      "accident_type": "Çarpışma",
+      "location": "İskenderun, Hatay",
+      "details": "Organize Sanayi Bölgesinde kurumu devam eden bir demir çelik tesisi sınırları içinde demir yolu güzergahında elektrik hattı döşeme çalışması yapan işçilerin olduğu kamyona lokomotifin çarpması sonucu yaşanan kazada 1 işçi olay yerinde yaşamını yitirirken 2 kişi de yaralandı."
+    },
+    {
+      "date": "9 Eylül 2022",
+      "deaths": 1,
+      "injured": 0,
+      "accident_type": "Hemzemin geçit kazası",
+      "location": "Şehzadeler, Manisa",
+      "details": "Çakalazmağı mevkisindeki kontrolsüz hemzemin geçitte, Ankara-İzmir seferini yapan yolcu treni, hemzemin geçide giren hafif ticari araca çarptı."
+    },
+    {
+      "date": "13 Haziran 2023",
+      "deaths": 1,
+      "injured": 0,
+      "accident_type": "Çarpışma",
+      "location": "Zeytinburnu, İstanbul",
+      "details": "İstanbul Zeytinburnu’nda raylarda çalışma yapan bir işçi Marmaray’ın çarpması sonucu hayatını kaybetti."
+    },
+    {
+      "date": "25 Temmuz 2024",
+      "deaths": 1,
+      "injured": 0,
+      "accident_type": "Çarpışma",
+      "location": "Melikgazi, Kayseri",
+      "details": "Kayseri-Sivas demiryolu üzerinde meydana gelen kazada, Sivas istikametine giden 13140 sefer numaralı yük treni tren hattında çalışan demiryolu personeline çarptı."
+    },
+    {
+      "date": "28 Ekim 2024",
+      "deaths": 1,
+      "injured": 2,
+      "accident_type": "Çarpışma",
+      "location": "Muş",
+      "details": "Muş'ta yolcu treninin ray kenarında çalışma yapan beton pompasına çarpması sonucu bir makinist hayatını kaybetti, 2 makinist de yaralandı."
+    }
+  ],
+  "meta": {
+    "title": "Türkiye'deki demiryolu kazaları - Free Download",
+    "description": "1942'den günümüze Türkiye'de meydana gelen demiryolu kazaları: tarih, ölü ve yaralı sayısı, kaza türü, yer ve ayrıntılar. Contains 71 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Türkiye'deki demiryolu kazaları | ListBase",
+    "seo_description": "Download Türkiye'deki demiryolu kazaları — 71 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 71 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tr.wikipedia.org/wiki/Türkiye'deki_demiryolu_kazaları_listesi"
+    ]
+  }
+}

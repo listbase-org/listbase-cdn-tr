@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-16T02:21:52.557Z",
-  "total_datasets": 676,
-  "total_records": 617632,
+  "generated": "2026-12-16T02:22:12.824Z",
+  "total_datasets": 677,
+  "total_records": 617703,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 50
+      "dataset_count": 51
     },
     {
       "id": "units",
@@ -17512,6 +17512,33 @@
         "xlsx": {
           "name": "tr-bitlis-tcdd-istasyonlari_TR.xlsx",
           "size": 6926
+        }
+      }
+    },
+    {
+      "id": "tr-demiryolu-kazalari",
+      "name": "Türkiye'deki demiryolu kazaları",
+      "category": "transport",
+      "record_count": 71,
+      "columns": [
+        "date",
+        "deaths",
+        "injured",
+        "accident_type",
+        "location",
+        "details"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Türkiye'deki_demiryolu_kazaları_listesi",
+      "updated": "2026-12",
+      "size": 22070,
+      "files": {
+        "csv": {
+          "name": "tr-demiryolu-kazalari_TR.csv",
+          "size": 11865
+        },
+        "xlsx": {
+          "name": "tr-demiryolu-kazalari_TR.xlsx",
+          "size": 12539
         }
       }
     },
