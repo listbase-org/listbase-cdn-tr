@@ -1,0 +1,536 @@
+{
+  "id": "tr-youtube-en-cok-izlenen-turkce-sarkilar",
+  "name": "YouTube'da en çok görüntülenen Türkçe şarkılar",
+  "title": "YouTube'da en çok görüntülenen Türkçe şarkılar",
+  "description": "YouTube'da en çok görüntülenen Türkçe şarkıların sıralaması: şarkı adı, sanatçı, görüntülenme sayısı (milyon), yayımlandığı kanal ve yayım tarihi (Vikipedi'deki son güncel liste).",
+  "category": "music",
+  "source": "https://tr.wikipedia.org/wiki/YouTube'da_en_çok_görüntülenen_Türkçe_şarkılar_listesi",
+  "source_url": "https://tr.wikipedia.org/wiki/YouTube'da_en_çok_görüntülenen_Türkçe_şarkılar_listesi",
+  "updated": "2026-12",
+  "record_count": 60,
+  "columns": [
+    {
+      "key": "rank",
+      "label": "Rank",
+      "type": "number"
+    },
+    {
+      "key": "song",
+      "label": "Song",
+      "type": "string"
+    },
+    {
+      "key": "artist",
+      "label": "Artist",
+      "type": "string"
+    },
+    {
+      "key": "views_million",
+      "label": "Views Million",
+      "type": "number"
+    },
+    {
+      "key": "channel",
+      "label": "Channel",
+      "type": "string"
+    },
+    {
+      "key": "release_date",
+      "label": "Release Date",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "rank": 1,
+      "song": "Cevapsız Çınlama",
+      "artist": "Emrah Karaduman & Aleyna Tilki",
+      "views_million": 620,
+      "channel": "netd müzik",
+      "release_date": "19 Ağustos 2016"
+    },
+    {
+      "rank": 2,
+      "song": "Sen Olsan Bari",
+      "artist": "Aleyna Tilki",
+      "views_million": 530,
+      "channel": "netd müzik",
+      "release_date": "27 Temmuz 2017"
+    },
+    {
+      "rank": 3,
+      "song": "Bangır Bangır",
+      "artist": "Gülşen",
+      "views_million": 507,
+      "channel": "netd müzik",
+      "release_date": "28 Nisan 2015"
+    },
+    {
+      "rank": 4,
+      "song": "Demet Akalın",
+      "artist": "Ben Fero",
+      "views_million": 476,
+      "channel": "Ben Fero",
+      "release_date": "28 Haziran 2019"
+    },
+    {
+      "rank": 5,
+      "song": "Yolla",
+      "artist": "Tarkan",
+      "views_million": 416,
+      "channel": "netd müzik",
+      "release_date": "27 Haziran 2017"
+    },
+    {
+      "rank": 6,
+      "song": "Ben Yoruldum Hayat",
+      "artist": "Mümin Sarıkaya",
+      "views_million": 401,
+      "channel": "DokuzSekiz Müzik",
+      "release_date": "29 Aralık 2015"
+    },
+    {
+      "rank": 7,
+      "song": "Ela",
+      "artist": "Reynmen",
+      "views_million": 386,
+      "channel": "Reynmen",
+      "release_date": "12 Temmuz 2019"
+    },
+    {
+      "rank": 8,
+      "song": "Gece Gölgenin Rahatına Bak",
+      "artist": "Çağatay Akman",
+      "views_million": 379,
+      "channel": "2645 Records",
+      "release_date": "12 Aralık 2016"
+    },
+    {
+      "rank": 9,
+      "song": "Unutulacak Dünler",
+      "artist": "Gazapizm",
+      "views_million": 377,
+      "channel": "Gazapizm35",
+      "release_date": "12 Şubat 2020"
+    },
+    {
+      "rank": 10,
+      "song": "Öyle Kolaysa",
+      "artist": "Mabel Matiz",
+      "views_million": 364,
+      "channel": "netd müzik",
+      "release_date": "2 Şubat 2018"
+    },
+    {
+      "rank": 11,
+      "song": "Derdim Olsun",
+      "artist": "Reynmen",
+      "views_million": 359,
+      "channel": "Reynmen",
+      "release_date": "25 Ocak 2019"
+    },
+    {
+      "rank": 12,
+      "song": "Olabilir",
+      "artist": "MERO",
+      "views_million": 350,
+      "channel": "MERO",
+      "release_date": "14 Haziran 2019"
+    },
+    {
+      "rank": 16,
+      "song": "Unuturum Elbet",
+      "artist": "Rafet El Roman & Derya",
+      "views_million": 348,
+      "channel": "netd müzik",
+      "release_date": "7 Kasım 2018"
+    },
+    {
+      "rank": 13,
+      "song": "Ben Ne Yangınlar Gördüm",
+      "artist": "Ebru Yaşar",
+      "views_million": 348,
+      "channel": "netd müzik",
+      "release_date": "4 Ağustos 2017"
+    },
+    {
+      "rank": 14,
+      "song": "Galaksi",
+      "artist": "Ece Mumay",
+      "views_million": 343,
+      "channel": "netd müzik",
+      "release_date": "19 Haziran 2020"
+    },
+    {
+      "rank": 15,
+      "song": "Dudu",
+      "artist": "Tarkan",
+      "views_million": 339,
+      "channel": "Tarkan",
+      "release_date": "1 Mayıs 2012"
+    },
+    {
+      "rank": 17,
+      "song": "Saz mı Caz mı?",
+      "artist": "Çağla",
+      "views_million": 335,
+      "channel": "netd müzik",
+      "release_date": "11 Haziran 2018"
+    },
+    {
+      "rank": 18,
+      "song": "Günah Benim",
+      "artist": "Eypio & Burak King",
+      "views_million": 331,
+      "channel": "3 Adım Müzik",
+      "release_date": "28 Aralık 2015"
+    },
+    {
+      "rank": 19,
+      "song": "Çok Sevdim Yalan Oldu",
+      "artist": "Fatih Bulut",
+      "views_million": 331,
+      "channel": "netd müzik",
+      "release_date": "29 Ağustos 2019"
+    },
+    {
+      "rank": 20,
+      "song": "Cennetten Çiçek",
+      "artist": "Zehra",
+      "views_million": 329,
+      "channel": "netd müzik",
+      "release_date": "25 Haziran 2020"
+    },
+    {
+      "rank": 21,
+      "song": "Yan Benimle",
+      "artist": "Sıla",
+      "views_million": 327,
+      "channel": "Sıla Gençoğlu",
+      "release_date": "3 Mart 2017"
+    },
+    {
+      "rank": 22,
+      "song": "Seni Unutmaya Ömrüm Yeter mi?",
+      "artist": "Ümit Besen & Pamela",
+      "views_million": 323,
+      "channel": "netd müzik",
+      "release_date": "20 Haziran 2016"
+    },
+    {
+      "rank": 23,
+      "song": "Kalbimin Tek Sahibine",
+      "artist": "İrem Derici",
+      "views_million": 321,
+      "channel": "netd müzik",
+      "release_date": "15 Mayıs 2014"
+    },
+    {
+      "rank": 24,
+      "song": "Salıncak",
+      "artist": "Mustafa Ceceli & Nigar Muharrem",
+      "views_million": 320,
+      "channel": "Mustafa Ceceli",
+      "release_date": "8 Ocak 2022"
+    },
+    {
+      "rank": 25,
+      "song": "Prenses",
+      "artist": "Hadise",
+      "views_million": 317,
+      "channel": "netd müzik",
+      "release_date": "2 Aralık 2014"
+    },
+    {
+      "rank": 26,
+      "song": "Aman Güzel Yavaş Yürü",
+      "artist": "Halodayı & Azer Bülbül",
+      "views_million": 314,
+      "channel": "Barış Müzik",
+      "release_date": "22 Haziran 2023"
+    },
+    {
+      "rank": 27,
+      "song": "Bi Sonraki Hayatimda Gel",
+      "artist": "Murda & Ezhel",
+      "views_million": 311,
+      "channel": "Murda",
+      "release_date": "24 Ocak 2020"
+    },
+    {
+      "rank": 28,
+      "song": "Sen Sevda Mısın",
+      "artist": "Buray",
+      "views_million": 308,
+      "channel": "Buray",
+      "release_date": "25 Aralık 2015"
+    },
+    {
+      "rank": 29,
+      "song": "Yanıyoruz",
+      "artist": "Burak King",
+      "views_million": 305,
+      "channel": "Burak King",
+      "release_date": "20 Aralık 2017"
+    },
+    {
+      "rank": 30,
+      "song": "Seni Severdim",
+      "artist": "Yıldız Usmonova & Yaşar",
+      "views_million": 302,
+      "channel": "ŞKM",
+      "release_date": "13 Ocak 2014"
+    },
+    {
+      "rank": 31,
+      "song": "Eteği Belinde",
+      "artist": "Manuş Baba",
+      "views_million": 298,
+      "channel": "netd müzik",
+      "release_date": "20 Ekim 2017"
+    },
+    {
+      "rank": 32,
+      "song": "Leila",
+      "artist": "Reynmen",
+      "views_million": 296,
+      "channel": "Reynmen",
+      "release_date": "2 Şubat 2020"
+    },
+    {
+      "rank": 33,
+      "song": "Üzülmedin mi?",
+      "artist": "Simge",
+      "views_million": 296,
+      "channel": "netd müzik",
+      "release_date": "29 Kasım 2017"
+    },
+    {
+      "rank": 34,
+      "song": "Sevmedim Deme",
+      "artist": "Kurtuluş Kuş & Burak Bulut",
+      "views_million": 295,
+      "channel": "netd müzik",
+      "release_date": "3 Haziran 2021"
+    },
+    {
+      "rank": 35,
+      "song": "Mod",
+      "artist": "Mustafa Sandal & Zeynep Bastık",
+      "views_million": 291,
+      "channel": "Zeynep Bastık",
+      "release_date": "12 Kasım 2019"
+    },
+    {
+      "rank": 36,
+      "song": "Bir Daha Yak",
+      "artist": "Sura İskəndərli",
+      "views_million": 285,
+      "channel": "suramusic",
+      "release_date": "10 Ağustos 2019"
+    },
+    {
+      "rank": 37,
+      "song": "Olmazsan Olmaz",
+      "artist": "Güliz Ayla",
+      "views_million": 281,
+      "channel": "Güliz Ayla",
+      "release_date": "16 Nisan 2015"
+    },
+    {
+      "rank": 38,
+      "song": "Yalnız Çiçek",
+      "artist": "Aleyna Tilki & Emrah Karaduman",
+      "views_million": 279,
+      "channel": "netd müzik",
+      "release_date": "5 Haziran 2018"
+    },
+    {
+      "rank": 39,
+      "song": "Arıyorum",
+      "artist": "Edis",
+      "views_million": 272,
+      "channel": "Edis",
+      "release_date": "17 Eylül 2021"
+    },
+    {
+      "rank": 40,
+      "song": "Yansın Geceler",
+      "artist": "Heijan & Muti",
+      "views_million": 272,
+      "channel": "Heijan Official",
+      "release_date": "29 Ocak 2017"
+    },
+    {
+      "rank": 41,
+      "song": "Sen",
+      "artist": "Koray Avcı",
+      "views_million": 272,
+      "channel": "DokuzSekiz Müzik",
+      "release_date": "21 Eylül 2015"
+    },
+    {
+      "rank": 42,
+      "song": "Mühür",
+      "artist": "Irmak Arıcı & Mustafa Ceceli",
+      "views_million": 267,
+      "channel": "netd müzik",
+      "release_date": "10 Temmuz 2019"
+    },
+    {
+      "rank": 43,
+      "song": "Miş Miş",
+      "artist": "Simge",
+      "views_million": 265,
+      "channel": "netd müzik",
+      "release_date": "11 Haziran 2015"
+    },
+    {
+      "rank": 44,
+      "song": "Her Yer Karanlık",
+      "artist": "Günay Aksoy",
+      "views_million": 264,
+      "channel": "Poll Production",
+      "release_date": "21 Ocak 2020"
+    },
+    {
+      "rank": 45,
+      "song": "Ya Ben Anlatamadum",
+      "artist": "Turan Şahin",
+      "views_million": 262,
+      "channel": "Cinan Müzik",
+      "release_date": "17 Mayıs 2016"
+    },
+    {
+      "rank": 46,
+      "song": "Gizli Aşk",
+      "artist": "Feride Hilal Akın & Hakan Tunçbilek",
+      "views_million": 262,
+      "channel": "netd müzik",
+      "release_date": "17 Şubat 2018"
+    },
+    {
+      "rank": 47,
+      "song": "Seni Yazdım",
+      "artist": "Müslüm Gürses",
+      "views_million": 262,
+      "channel": "Bayar Müzik",
+      "release_date": "8 Eylül 2016"
+    },
+    {
+      "rank": 48,
+      "song": "AYA",
+      "artist": "Murda & Ezhel",
+      "views_million": 262,
+      "channel": "Ezhel",
+      "release_date": "20 Eylül 2019"
+    },
+    {
+      "rank": 49,
+      "song": "Çok Çok",
+      "artist": "Edis",
+      "views_million": 260,
+      "channel": "netd müzik",
+      "release_date": "22 Haziran 2017"
+    },
+    {
+      "rank": 50,
+      "song": "İki Aşık",
+      "artist": "Ersay Üner",
+      "views_million": 258,
+      "channel": "netd müzik",
+      "release_date": "24 Kasım 2017"
+    },
+    {
+      "rank": 51,
+      "song": "Koştum Hekime",
+      "artist": "Burak King",
+      "views_million": 257,
+      "channel": "Burak King",
+      "release_date": "18 Ağustos 2017"
+    },
+    {
+      "rank": 52,
+      "song": "Narin Yarim",
+      "artist": "Banu Parlak",
+      "views_million": 257,
+      "channel": "netd müzik",
+      "release_date": "10 Kasım 2016"
+    },
+    {
+      "rank": 53,
+      "song": "Suspus",
+      "artist": "Ceza",
+      "views_million": 254,
+      "channel": "Esen Müzik",
+      "release_date": "25 Mayıs 2015"
+    },
+    {
+      "rank": 54,
+      "song": "Havalı Yarim",
+      "artist": "Serdar Ortaç & Yıldız Tilbe",
+      "views_million": 252,
+      "channel": "netd müzik",
+      "release_date": "13 Kasım 2017"
+    },
+    {
+      "rank": 55,
+      "song": "Yankı",
+      "artist": "Simge",
+      "views_million": 250,
+      "channel": "netd müzik",
+      "release_date": "1 Şubat 2016"
+    },
+    {
+      "rank": 56,
+      "song": "Kırk Yılda Bir Gibisin",
+      "artist": "Emrah Karaduman & Murat Dalkılıç",
+      "views_million": 248,
+      "channel": "Netd müzik",
+      "release_date": "18 Haziran 2015"
+    },
+    {
+      "rank": 57,
+      "song": "Hep Mi Ben?",
+      "artist": "Ayaz Erdoğan",
+      "views_million": 247,
+      "channel": "Netd müzik",
+      "release_date": "16 Mart 2022"
+    },
+    {
+      "rank": 58,
+      "song": "Hoşuna Mı Gidiyor?",
+      "artist": "Ozan Doğulu & Ece Seçkin",
+      "views_million": 246,
+      "channel": "Netd müzik",
+      "release_date": "24 Eylül 2014"
+    },
+    {
+      "rank": 59,
+      "song": "Sen",
+      "artist": "İdo Tatlıses",
+      "views_million": 245,
+      "channel": "Netd müzik",
+      "release_date": "7 Şubat 2018"
+    },
+    {
+      "rank": 60,
+      "song": "Mekanın Sahibi",
+      "artist": "Norm Ender",
+      "views_million": 243,
+      "channel": "Norm Ender",
+      "release_date": "19 Temmuz 2019"
+    }
+  ],
+  "meta": {
+    "title": "YouTube'da en çok görüntülenen Türkçe şarkılar - Free Download",
+    "description": "YouTube'da en çok görüntülenen Türkçe şarkıların sıralaması: şarkı adı, sanatçı, görüntülenme sayısı (milyon), yayımlandığı kanal ve yayım tarihi (Vikipedi'deki son güncel liste). Contains 60 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "YouTube'da en çok görüntülenen Türkçe şarkılar | ListBase",
+    "seo_description": "Download YouTube'da en çok görüntülenen Türkçe şarkılar — 60 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 60 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tr.wikipedia.org/wiki/YouTube'da_en_çok_görüntülenen_Türkçe_şarkılar_listesi"
+    ]
+  }
+}

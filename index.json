@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-16T02:22:12.824Z",
-  "total_datasets": 677,
-  "total_records": 617703,
+  "generated": "2026-12-17T02:22:42.425Z",
+  "total_datasets": 678,
+  "total_records": 617763,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "politics",
@@ -13799,6 +13799,33 @@
         "xlsx": {
           "name": "tr-turk-muzigi-usulleri_TR.xlsx",
           "size": 7650
+        }
+      }
+    },
+    {
+      "id": "tr-youtube-en-cok-izlenen-turkce-sarkilar",
+      "name": "YouTube'da en çok görüntülenen Türkçe şarkılar",
+      "category": "music",
+      "record_count": 60,
+      "columns": [
+        "rank",
+        "song",
+        "artist",
+        "views_million",
+        "channel",
+        "release_date"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/YouTube'da_en_çok_görüntülenen_Türkçe_şarkılar_listesi",
+      "updated": "2026-12",
+      "size": 13817,
+      "files": {
+        "csv": {
+          "name": "tr-youtube-en-cok-izlenen-turkce-sarkilar_TR.csv",
+          "size": 4538
+        },
+        "xlsx": {
+          "name": "tr-youtube-en-cok-izlenen-turkce-sarkilar_TR.xlsx",
+          "size": 10280
         }
       }
     },
