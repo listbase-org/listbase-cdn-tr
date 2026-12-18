@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-17T02:22:42.425Z",
-  "total_datasets": 678,
-  "total_records": 617763,
+  "generated": "2026-12-18T02:19:11.424Z",
+  "total_datasets": 679,
+  "total_records": 617842,
   "categories": [
     {
       "id": "agriculture",
@@ -66,7 +66,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "reference",
@@ -14043,6 +14043,33 @@
         "xlsx": {
           "name": "tr-icisleri-bakanlari_TR.xlsx",
           "size": 10650
+        }
+      }
+    },
+    {
+      "id": "tr-istanbul-belediye-baskanlari",
+      "name": "İstanbul Belediye Başkanları ve Şehreminleri Listesi (1855–)",
+      "category": "politics",
+      "record_count": 79,
+      "columns": [
+        "number",
+        "name",
+        "lifespan",
+        "term",
+        "party",
+        "era"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 21357,
+      "files": {
+        "csv": {
+          "name": "tr-istanbul-belediye-baskanlari_TR.csv",
+          "size": 11062
+        },
+        "xlsx": {
+          "name": "tr-istanbul-belediye-baskanlari_TR.xlsx",
+          "size": 11560
         }
       }
     },
