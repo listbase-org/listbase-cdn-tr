@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-18T02:19:11.424Z",
-  "total_datasets": 679,
-  "total_records": 617842,
+  "generated": "2026-12-18T02:19:19.327Z",
+  "total_datasets": 680,
+  "total_records": 617916,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "law",
@@ -13178,6 +13178,44 @@
         "xlsx": {
           "name": "tr-fransizca-kokenli-sozcukler-turkce-karsiliklari_TR.xlsx",
           "size": 17973
+        }
+      }
+    },
+    {
+      "id": "tr-turk-dilleri-sozcuk-karsilastirmasi",
+      "name": "Türk Dillerinde Karşılaştırmalı Temel Sözcükler",
+      "category": "language",
+      "record_count": 74,
+      "columns": [
+        "semantic_group",
+        "proto_turkic",
+        "old_turkic",
+        "turkish",
+        "azerbaijani",
+        "karakhanid",
+        "qashqai",
+        "turkmen",
+        "tatar",
+        "karaim",
+        "bashkir",
+        "kazakh",
+        "kyrgyz",
+        "uzbek",
+        "uyghur",
+        "yakut",
+        "chuvash"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 39056,
+      "files": {
+        "csv": {
+          "name": "tr-turk-dilleri-sozcuk-karsilastirmasi_TR.csv",
+          "size": 11978
+        },
+        "xlsx": {
+          "name": "tr-turk-dilleri-sozcuk-karsilastirmasi_TR.xlsx",
+          "size": 15242
         }
       }
     },
