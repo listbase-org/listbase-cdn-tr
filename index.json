@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-18T02:19:19.327Z",
-  "total_datasets": 680,
-  "total_records": 617916,
+  "generated": "2026-12-18T02:19:28.254Z",
+  "total_datasets": 681,
+  "total_records": 617938,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "math",
@@ -13503,6 +13503,31 @@
         "xlsx": {
           "name": "tr-yargitay-uyeleri_TR.xlsx",
           "size": 15443
+        }
+      }
+    },
+    {
+      "id": "tr-ysk-baskanlari",
+      "name": "Yüksek Seçim Kurulu Başkanları Listesi (1950–)",
+      "category": "law",
+      "record_count": 22,
+      "columns": [
+        "number",
+        "name",
+        "term_start",
+        "term_end"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4551,
+      "files": {
+        "csv": {
+          "name": "tr-ysk-baskanlari_TR.csv",
+          "size": 1183
+        },
+        "xlsx": {
+          "name": "tr-ysk-baskanlari_TR.xlsx",
+          "size": 7648
         }
       }
     },
