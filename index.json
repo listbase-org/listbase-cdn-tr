@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-18T02:19:28.254Z",
-  "total_datasets": 681,
-  "total_records": 617938,
+  "generated": "2026-12-19T02:22:49.445Z",
+  "total_datasets": 682,
+  "total_records": 617946,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "tourism",
@@ -16941,6 +16941,34 @@
         "xlsx": {
           "name": "tr-halk-takvimi-ay-adlari_TR.xlsx",
           "size": 10950
+        }
+      }
+    },
+    {
+      "id": "tr-halk-takvimi-gunun-vakitleri",
+      "name": "Türk halk takviminde günün vakitleri ve adları",
+      "category": "time",
+      "record_count": 8,
+      "columns": [
+        "no",
+        "time",
+        "vakit",
+        "turkce",
+        "ogun",
+        "other",
+        "section"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 3359,
+      "files": {
+        "csv": {
+          "name": "tr-halk-takvimi-gunun-vakitleri_TR.csv",
+          "size": 632
+        },
+        "xlsx": {
+          "name": "tr-halk-takvimi-gunun-vakitleri_TR.xlsx",
+          "size": 7243
         }
       }
     },
