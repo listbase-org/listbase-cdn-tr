@@ -1,0 +1,128 @@
+{
+  "id": "tr-plajlar",
+  "name": "Türkiye'deki plajlar",
+  "title": "Türkiye'deki plajlar",
+  "description": "Türkiye'nin bilinen plajları; uzunluk, bulunduğu deniz, ilçe/il ve notlarla birlikte.",
+  "category": "tourism",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "beach",
+      "label": "Beach",
+      "type": "string"
+    },
+    {
+      "key": "length_km",
+      "label": "Length Km",
+      "type": "number"
+    },
+    {
+      "key": "sea",
+      "label": "Sea",
+      "type": "string"
+    },
+    {
+      "key": "district_province",
+      "label": "District Province",
+      "type": "string"
+    },
+    {
+      "key": "note",
+      "label": "Note",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "beach": "Patara Plajı",
+      "length_km": "18",
+      "sea": "Akdeniz",
+      "district_province": "Kaş / Antalya",
+      "note": ""
+    },
+    {
+      "beach": "Sarımsaklı Plajı",
+      "length_km": "7",
+      "sea": "Ege Denizi",
+      "district_province": "Ayvalık / Balıkesir",
+      "note": ""
+    },
+    {
+      "beach": "Konyaaltı Plajı",
+      "length_km": "7",
+      "sea": "Akdeniz",
+      "district_province": "Konyaaltı / Antalya",
+      "note": ""
+    },
+    {
+      "beach": "İztuzu Plajı",
+      "length_km": "4,5",
+      "sea": "Akdeniz",
+      "district_province": "Ortaca / Muğla",
+      "note": ""
+    },
+    {
+      "beach": "Kaputaş Plajı",
+      "length_km": "",
+      "sea": "Akdeniz",
+      "district_province": "Kaş / Antalya",
+      "note": ""
+    },
+    {
+      "beach": "Kelebekler Vadisi",
+      "length_km": "",
+      "sea": "Akdeniz",
+      "district_province": "Fethiye / Muğla",
+      "note": ""
+    },
+    {
+      "beach": "Lara Plajı",
+      "length_km": "",
+      "sea": "Akdeniz",
+      "district_province": "Muratpaşa / Antalya",
+      "note": ""
+    },
+    {
+      "beach": "Phaselis Plajları",
+      "length_km": "",
+      "sea": "Akdeniz",
+      "district_province": "Kemer / Antalya",
+      "note": ""
+    },
+    {
+      "beach": "Kleopatra Plajı",
+      "length_km": "",
+      "sea": "Akdeniz",
+      "district_province": "Alanya / Antalya",
+      "note": ""
+    },
+    {
+      "beach": "Olimpos Plajı",
+      "length_km": "",
+      "sea": "Akdeniz",
+      "district_province": "Kumluca / Antalya",
+      "note": ""
+    },
+    {
+      "beach": "Bandırma Plajı",
+      "length_km": "",
+      "sea": "Karadeniz",
+      "district_province": "Canik/Samsun",
+      "note": ""
+    }
+  ],
+  "meta": {
+    "title": "Türkiye'deki plajlar - Free Download",
+    "description": "Türkiye'nin bilinen plajları; uzunluk, bulunduğu deniz, ilçe/il ve notlarla birlikte. Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Türkiye'deki plajlar | ListBase",
+    "seo_description": "Download Türkiye'deki plajlar — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-19T02:22:49.445Z",
-  "total_datasets": 682,
-  "total_records": 617946,
+  "generated": "2026-12-19T02:22:58.156Z",
+  "total_datasets": 683,
+  "total_records": 617957,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "transport",
@@ -17209,6 +17209,32 @@
         "xlsx": {
           "name": "tr-magaralar_TR.xlsx",
           "size": 11713
+        }
+      }
+    },
+    {
+      "id": "tr-plajlar",
+      "name": "Türkiye'deki plajlar",
+      "category": "tourism",
+      "record_count": 11,
+      "columns": [
+        "beach",
+        "length_km",
+        "sea",
+        "district_province",
+        "note"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 3121,
+      "files": {
+        "csv": {
+          "name": "tr-plajlar_TR.csv",
+          "size": 659
+        },
+        "xlsx": {
+          "name": "tr-plajlar_TR.xlsx",
+          "size": 7215
         }
       }
     },
