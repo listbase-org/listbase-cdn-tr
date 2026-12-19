@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-19T02:22:58.156Z",
-  "total_datasets": 683,
-  "total_records": 617957,
+  "generated": "2026-12-19T02:23:06.628Z",
+  "total_datasets": 684,
+  "total_records": 618073,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "sports",
@@ -16120,6 +16120,28 @@
         "xlsx": {
           "name": "tr-ulusal-gazeteler_TR.xlsx",
           "size": 8606
+        }
+      }
+    },
+    {
+      "id": "tr-vakiflar",
+      "name": "Türkiye'deki vakıflar",
+      "category": "society",
+      "record_count": 116,
+      "columns": [
+        "foundation"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 9181,
+      "files": {
+        "csv": {
+          "name": "tr-vakiflar_TR.csv",
+          "size": 4409
+        },
+        "xlsx": {
+          "name": "tr-vakiflar_TR.xlsx",
+          "size": 9399
         }
       }
     },
