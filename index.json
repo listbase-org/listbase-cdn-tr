@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-20T02:25:21.535Z",
-  "total_datasets": 686,
-  "total_records": 618105,
+  "generated": "2026-12-20T02:25:35.242Z",
+  "total_datasets": 687,
+  "total_records": 618139,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "geography",
@@ -7279,6 +7279,28 @@
         "xlsx": {
           "name": "tr-turk-mutfagi-corbalari_TR.xlsx",
           "size": 9228
+        }
+      }
+    },
+    {
+      "id": "tr-turk-mutfagi-icecekleri",
+      "name": "Türk mutfağındaki içecekler",
+      "category": "food",
+      "record_count": 34,
+      "columns": [
+        "name"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 2506,
+      "files": {
+        "csv": {
+          "name": "tr-turk-mutfagi-icecekleri_TR.csv",
+          "size": 456
+        },
+        "xlsx": {
+          "name": "tr-turk-mutfagi-icecekleri_TR.xlsx",
+          "size": 7196
         }
       }
     },
