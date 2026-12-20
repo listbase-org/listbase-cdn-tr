@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-19T02:23:06.628Z",
-  "total_datasets": 684,
-  "total_records": 618073,
+  "generated": "2026-12-20T02:24:52.356Z",
+  "total_datasets": 685,
+  "total_records": 618085,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tourism",
@@ -16938,6 +16938,32 @@
         "xlsx": {
           "name": "tr-12-hayvanli-turk-takvimi_TR.xlsx",
           "size": 7785
+        }
+      }
+    },
+    {
+      "id": "tr-celali-takvimi-aylari",
+      "name": "Celâlî takvimi ayları",
+      "category": "time",
+      "record_count": 12,
+      "columns": [
+        "period",
+        "month_name",
+        "zodiac",
+        "days",
+        "notes"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 3610,
+      "files": {
+        "csv": {
+          "name": "tr-celali-takvimi-aylari_TR.csv",
+          "size": 1092
+        },
+        "xlsx": {
+          "name": "tr-celali-takvimi-aylari_TR.xlsx",
+          "size": 7632
         }
       }
     },

@@ -1,0 +1,135 @@
+{
+  "id": "tr-celali-takvimi-aylari",
+  "name": "Celâlî takvimi ayları",
+  "title": "Celâlî takvimi ayları",
+  "description": "Celâlî (Melikî) takviminin ayları: zaman aralığı, ay adı, burç, gün sayısı ve notlar.",
+  "category": "time",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "period",
+      "label": "Period",
+      "type": "string"
+    },
+    {
+      "key": "month_name",
+      "label": "Month Name",
+      "type": "string"
+    },
+    {
+      "key": "zodiac",
+      "label": "Zodiac",
+      "type": "string"
+    },
+    {
+      "key": "days",
+      "label": "Days",
+      "type": "number"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "period": "21 Mart - 20 Nisan",
+      "month_name": "Ferverdin فروردین Hamal حمل",
+      "zodiac": "Koç",
+      "days": "31",
+      "notes": "Nevruz , yılbaşı ve baharın başlangıcı"
+    },
+    {
+      "period": "21 Nisan - 21 Mayıs",
+      "month_name": "Ürdibehişt اردیبهشت Sevr: ثور",
+      "zodiac": "Boğa",
+      "days": "31",
+      "notes": ""
+    },
+    {
+      "period": "22 Mayıs - 21 Haziran",
+      "month_name": "Hordâd خرداد Jawza جوزا",
+      "zodiac": "İkizler",
+      "days": "31",
+      "notes": ""
+    },
+    {
+      "period": "22 Haziran - 22 Temmuz",
+      "month_name": "Tir تیر Saratan سرطان",
+      "zodiac": "Yengeç",
+      "days": "31",
+      "notes": "Yazın başlangıcı"
+    },
+    {
+      "period": "23 Temmuz - 22 Ağustos",
+      "month_name": "Mordad مرداد Asad اسد",
+      "zodiac": "Aslan",
+      "days": "31",
+      "notes": ""
+    },
+    {
+      "period": "23 Ağustos - 22 Eylül",
+      "month_name": "Şehriver شهریور Sünbüle سنبله",
+      "zodiac": "Başak",
+      "days": "31",
+      "notes": ""
+    },
+    {
+      "period": "23 Eylül - 22 Ekim",
+      "month_name": "Mihr مهر Mezan میزان",
+      "zodiac": "Terazi",
+      "days": "30",
+      "notes": "Sonbaharın başlangıcı"
+    },
+    {
+      "period": "23 Ekim - 22 Kasım",
+      "month_name": "Âbân آبان Akrep عقرب",
+      "zodiac": "Akrep",
+      "days": "30",
+      "notes": ""
+    },
+    {
+      "period": "22 Kasım - 21 Aralık",
+      "month_name": "Âzer آذر kavs قوس",
+      "zodiac": "Yay",
+      "days": "30",
+      "notes": ""
+    },
+    {
+      "period": "22 Aralık - 20 Ocak",
+      "month_name": "Dey دی jaddi جدی",
+      "zodiac": "Oğlak",
+      "days": "30",
+      "notes": "Kışın başlangıcı"
+    },
+    {
+      "period": "21 Ocak - 19 Şubat",
+      "month_name": "Behmen بهمن Dalav دلو",
+      "zodiac": "Kova",
+      "days": "30",
+      "notes": ""
+    },
+    {
+      "period": "20 Şubat - 20 Mart",
+      "month_name": "İsfendârmâz اسفند Hüt حوت",
+      "zodiac": "Balık",
+      "days": "29 ya da 30",
+      "notes": "Artık yıl düzenine göre"
+    }
+  ],
+  "meta": {
+    "title": "Celâlî takvimi ayları - Free Download",
+    "description": "Celâlî (Melikî) takviminin ayları: zaman aralığı, ay adı, burç, gün sayısı ve notlar. Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Celâlî takvimi ayları | ListBase",
+    "seo_description": "Download Celâlî takvimi ayları — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
