@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-20T02:24:52.356Z",
-  "total_datasets": 685,
-  "total_records": 618085,
+  "generated": "2026-12-20T02:25:21.535Z",
+  "total_datasets": 686,
+  "total_records": 618105,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "history",
@@ -12485,6 +12485,28 @@
         "xlsx": {
           "name": "tr-ibbs2-bolgelerine-gore-hekim-ve-hastane-yatagi_TR.xlsx",
           "size": 11063
+        }
+      }
+    },
+    {
+      "id": "tr-kaplicalar",
+      "name": "Türkiye'deki kaplıcalar",
+      "category": "health",
+      "record_count": 20,
+      "columns": [
+        "name"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 1958,
+      "files": {
+        "csv": {
+          "name": "tr-kaplicalar_TR.csv",
+          "size": 439
+        },
+        "xlsx": {
+          "name": "tr-kaplicalar_TR.xlsx",
+          "size": 6998
         }
       }
     },
