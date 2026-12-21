@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-21T02:22:56.016Z",
-  "total_datasets": 688,
-  "total_records": 618166,
+  "generated": "2026-12-21T02:23:04.373Z",
+  "total_datasets": 689,
+  "total_records": 618227,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "education",
@@ -921,6 +921,34 @@
         "xlsx": {
           "name": "tr-saatlik-asgari-ucret_TR.xlsx",
           "size": 7060
+        }
+      }
+    },
+    {
+      "id": "tr-savunma-sanayi-sirketleri",
+      "name": "Türk savunma sanayii şirketleri",
+      "category": "economy",
+      "record_count": 61,
+      "columns": [
+        "name",
+        "abbreviation",
+        "founded",
+        "headquarters",
+        "parent",
+        "subsidiaries",
+        "website"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 15632,
+      "files": {
+        "csv": {
+          "name": "tr-savunma-sanayi-sirketleri_TR.csv",
+          "size": 4944
+        },
+        "xlsx": {
+          "name": "tr-savunma-sanayi-sirketleri_TR.xlsx",
+          "size": 10538
         }
       }
     },

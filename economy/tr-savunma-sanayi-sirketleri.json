@@ -1,0 +1,610 @@
+{
+  "id": "tr-savunma-sanayi-sirketleri",
+  "name": "Türk savunma sanayii şirketleri",
+  "title": "Türk savunma sanayii şirketleri",
+  "description": "Türkiye'deki savunma sanayii şirketlerinin kuruluş yılı, merkezi, üst kuruluşu ve internet sitesiyle listesi.",
+  "category": "economy",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 61,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "abbreviation",
+      "label": "Abbreviation",
+      "type": "string"
+    },
+    {
+      "key": "founded",
+      "label": "Founded",
+      "type": "number"
+    },
+    {
+      "key": "headquarters",
+      "label": "Headquarters",
+      "type": "string"
+    },
+    {
+      "key": "parent",
+      "label": "Parent",
+      "type": "string"
+    },
+    {
+      "key": "subsidiaries",
+      "label": "Subsidiaries",
+      "type": "string"
+    },
+    {
+      "key": "website",
+      "label": "Website",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Alp Havacılık",
+      "abbreviation": "ALP",
+      "founded": "1998",
+      "headquarters": "Eskişehir",
+      "parent": "",
+      "subsidiaries": "",
+      "website": "alp.com.tr"
+    },
+    {
+      "name": "Baykar Teknoloji",
+      "abbreviation": "BAYKAR",
+      "founded": "1984",
+      "headquarters": "İstanbul",
+      "parent": "",
+      "subsidiaries": "Piaggio Aerospace",
+      "website": "baykartech.com"
+    },
+    {
+      "name": "Kaskaş Kalıpçılık",
+      "abbreviation": "KASKAŞ",
+      "founded": "1987",
+      "headquarters": "İstanbul",
+      "parent": "",
+      "subsidiaries": "",
+      "website": "kaskas.com.tr"
+    },
+    {
+      "name": "Kale Aero",
+      "abbreviation": "",
+      "founded": "2008",
+      "headquarters": "İstanbul",
+      "parent": "Kale Grubu",
+      "subsidiaries": "",
+      "website": "kaleaero.com"
+    },
+    {
+      "name": "Türk Havacılık ve Uzay Sanayii",
+      "abbreviation": "TUSAŞ (TAI)",
+      "founded": "1973",
+      "headquarters": "Ankara",
+      "parent": "Sanayi ve Teknoloji Bakanlığı",
+      "subsidiaries": "",
+      "website": "tusas.com.tr"
+    },
+    {
+      "name": "Turkish Technic",
+      "abbreviation": "",
+      "founded": "2006",
+      "headquarters": "İstanbul",
+      "parent": "Turkish Airlines",
+      "subsidiaries": "",
+      "website": "turkishtechnic.com/tr"
+    },
+    {
+      "name": "TUSAŞ Motor Sanayii",
+      "abbreviation": "TEI",
+      "founded": "1985",
+      "headquarters": "Eskişehir",
+      "parent": "TUSAŞ (%50,5) GE (%46,2) TSKGV & THK (%3,3)",
+      "subsidiaries": "Gür Metal",
+      "website": "tei.com.tr"
+    },
+    {
+      "name": "Asisguard Savunma",
+      "abbreviation": "",
+      "founded": "2019",
+      "headquarters": "İstanbul",
+      "parent": "",
+      "subsidiaries": "",
+      "website": "asisguard.com.tr"
+    },
+    {
+      "name": "Uzay Teknolojileri Araştırma Enstitüsü",
+      "abbreviation": "TÜBİTAK-UZAY",
+      "founded": "2001",
+      "headquarters": "Ankara",
+      "parent": "TÜBİTAK",
+      "subsidiaries": "",
+      "website": "uzay.tubitak.gov.tr"
+    },
+    {
+      "name": "Lentatek",
+      "abbreviation": "",
+      "founded": "2003",
+      "headquarters": "Ankara",
+      "parent": "Zorlu Holding",
+      "subsidiaries": "",
+      "website": "lentatek.com"
+    },
+    {
+      "name": "ASPİLSAN",
+      "abbreviation": "",
+      "founded": "1981, Kayseri",
+      "headquarters": "Ankara/İstanbul",
+      "parent": "TSKGV (%98,32)",
+      "subsidiaries": "",
+      "website": "aspilsan.com"
+    },
+    {
+      "name": "İŞBİR Elektrik",
+      "abbreviation": "İŞBİR",
+      "founded": "1977",
+      "headquarters": "Balıkesir",
+      "parent": "TSKGV",
+      "subsidiaries": "",
+      "website": "isbirelektrik.com.tr"
+    },
+    {
+      "name": "Genpower",
+      "abbreviation": "",
+      "founded": "1999",
+      "headquarters": "Ankara",
+      "parent": "",
+      "subsidiaries": "",
+      "website": "genpower.com.tr"
+    },
+    {
+      "name": "ASELSAN elektronik Sanayi",
+      "abbreviation": "ASELSAN",
+      "founded": "1975",
+      "headquarters": "Ankara",
+      "parent": "TSKGV (%74,2) Halka açık (%25,8)",
+      "subsidiaries": "EHSİM",
+      "website": "aselsan.com.tr"
+    },
+    {
+      "name": "Arke Telekom",
+      "abbreviation": "Arketel",
+      "founded": "2014",
+      "headquarters": "Ankara",
+      "parent": "",
+      "subsidiaries": "",
+      "website": "arketel.com"
+    },
+    {
+      "name": "Profen",
+      "abbreviation": "",
+      "founded": "1995",
+      "headquarters": "İstanbul",
+      "parent": "",
+      "subsidiaries": "",
+      "website": "profen.com.tr"
+    },
+    {
+      "name": "Aydın Yazılım ve Elektronik",
+      "abbreviation": "AYESAŞ",
+      "founded": "1990",
+      "headquarters": "Ankara",
+      "parent": "",
+      "subsidiaries": "",
+      "website": "ayesas.com"
+    },
+    {
+      "name": "Altay Yazılım",
+      "abbreviation": "",
+      "founded": "1957",
+      "headquarters": "Ankara",
+      "parent": "",
+      "subsidiaries": "",
+      "website": "altay.com.tr"
+    },
+    {
+      "name": "EHSİM Elektronik Harp Sistemleri",
+      "abbreviation": "EHSİM",
+      "founded": "1998",
+      "headquarters": "Ankara",
+      "parent": "ASELSAN (%50) HAVELSAN (%49) SSTEK (%1)",
+      "subsidiaries": "",
+      "website": "ehsim.com.tr"
+    },
+    {
+      "name": "Electra IC",
+      "abbreviation": "",
+      "founded": "2014",
+      "headquarters": "İstanbul",
+      "parent": "",
+      "subsidiaries": "",
+      "website": "electraic.com"
+    },
+    {
+      "name": "MaM High Tech",
+      "abbreviation": "",
+      "founded": "2018",
+      "headquarters": "Kayseri & Londra",
+      "parent": "",
+      "subsidiaries": "",
+      "website": "mamhightech.com"
+    },
+    {
+      "name": "Tualcom Elektronik",
+      "abbreviation": "TUALCOM",
+      "founded": "2013",
+      "headquarters": "Ankara",
+      "parent": "",
+      "subsidiaries": "",
+      "website": "tualcom.com"
+    },
+    {
+      "name": "Meteksan",
+      "abbreviation": "",
+      "founded": "2006",
+      "headquarters": "Ankara",
+      "parent": "Bilkent Holding",
+      "subsidiaries": "",
+      "website": "meteksan.com"
+    },
+    {
+      "name": "Elektronik Sistemler Destek Sanayi ve Ticaret A.Ş.",
+      "abbreviation": "ESDAŞ",
+      "founded": "1991",
+      "headquarters": "Ankara",
+      "parent": "HAVELSAN SERCO GmbH",
+      "subsidiaries": "",
+      "website": ""
+    },
+    {
+      "name": "HAVELSAN Teknoloji Radar",
+      "abbreviation": "HTR",
+      "founded": "1990",
+      "headquarters": "Ankara",
+      "parent": "HAVELSAN",
+      "subsidiaries": "",
+      "website": "htr.com.tr"
+    },
+    {
+      "name": "NETAŞ",
+      "abbreviation": "",
+      "founded": "1967",
+      "headquarters": "İstanbul",
+      "parent": "ZTE Cooperatif U.A. (%48,5) TSKGV (%15) Halka açık (%36,95)",
+      "subsidiaries": "BDH Bilişim",
+      "website": "netas.com.tr"
+    },
+    {
+      "name": "Savronik",
+      "abbreviation": "",
+      "founded": "1986",
+      "headquarters": "Ankara",
+      "parent": "",
+      "subsidiaries": "",
+      "website": "savronik.com.tr"
+    },
+    {
+      "name": "SDT Uzay & Savunma Teknolojileri",
+      "abbreviation": "SDT",
+      "founded": "2005",
+      "headquarters": "Ankara",
+      "parent": "",
+      "subsidiaries": "CEY Defence and Simulation Systems Sirius Design Laboratory",
+      "website": "sdt.com.tr"
+    },
+    {
+      "name": "TÜBİTAK Bilişim ve Bilgi Güvenliği İleri Teknolojiler Araştırma Merkezi",
+      "abbreviation": "TÜBİTAK BİLGEM",
+      "founded": "1968",
+      "headquarters": "Ankara",
+      "parent": "TÜBİTAK",
+      "subsidiaries": "",
+      "website": "bilgem.tubitak.gov.tr"
+    },
+    {
+      "name": "YALTES Elektronik ve Bilgi Sistemleri",
+      "abbreviation": "YALTES",
+      "founded": "2002",
+      "headquarters": "İstanbul",
+      "parent": "",
+      "subsidiaries": "",
+      "website": "yaltes.com"
+    },
+    {
+      "name": "BİTES",
+      "abbreviation": "",
+      "founded": "2005",
+      "headquarters": "Ankara",
+      "parent": "ASELSAN",
+      "subsidiaries": "",
+      "website": "bites.com.tr"
+    },
+    {
+      "name": "CTech",
+      "abbreviation": "",
+      "founded": "2005",
+      "headquarters": "İstanbul",
+      "parent": "TUSAŞ",
+      "subsidiaries": "",
+      "website": "ctech.com.tr"
+    },
+    {
+      "name": "Hava Elektronik Sanayii",
+      "abbreviation": "HAVELSAN",
+      "founded": "1982",
+      "headquarters": "Ankara",
+      "parent": "TSKGV (%98,4875)",
+      "subsidiaries": "",
+      "website": "havelsan.com.tr"
+    },
+    {
+      "name": "KoçSistem",
+      "abbreviation": "",
+      "founded": "1945",
+      "headquarters": "İstanbul",
+      "parent": "Koç Holding",
+      "subsidiaries": "",
+      "website": "kocsistem.com.tr"
+    },
+    {
+      "name": "KaTron",
+      "abbreviation": "",
+      "founded": "1996 2009 (KaTron olarak)",
+      "headquarters": "Ankara",
+      "parent": "Koç Holding",
+      "subsidiaries": "",
+      "website": "katron.com.tr/turkce"
+    },
+    {
+      "name": "MilSOFT",
+      "abbreviation": "",
+      "founded": "1998",
+      "headquarters": "Ankara",
+      "parent": "",
+      "subsidiaries": "",
+      "website": "milsoft.com.tr"
+    },
+    {
+      "name": "Onur Yüksek Teknoloji",
+      "abbreviation": "OYT",
+      "founded": "1980",
+      "headquarters": "Ankara",
+      "parent": "",
+      "subsidiaries": "",
+      "website": "onur.net"
+    },
+    {
+      "name": "STM Savunma Tekolojileri",
+      "abbreviation": "STM",
+      "founded": "1991",
+      "headquarters": "Ankara",
+      "parent": "",
+      "subsidiaries": "",
+      "website": "stm.com.tr"
+    },
+    {
+      "name": "ASMAŞ Ağır Sanayi A.Ş.",
+      "abbreviation": "ASMAŞ",
+      "founded": "1978",
+      "headquarters": "İzmir",
+      "parent": "",
+      "subsidiaries": "",
+      "website": "asmas.com"
+    },
+    {
+      "name": "BMC Otomotiv",
+      "abbreviation": "BMC",
+      "founded": "1964",
+      "headquarters": "İzmir",
+      "parent": "TMSF",
+      "subsidiaries": "",
+      "website": "bmc.com.tr"
+    },
+    {
+      "name": "FNSS Savunma Sistemleri",
+      "abbreviation": "FNSS",
+      "founded": "1985",
+      "headquarters": "Ankara",
+      "parent": "Nurol Holding",
+      "subsidiaries": "",
+      "website": "fnss.com.tr"
+    },
+    {
+      "name": "Hema Endüstri",
+      "abbreviation": "HEMA",
+      "founded": "1973",
+      "headquarters": "Tekirdağ",
+      "parent": "",
+      "subsidiaries": "",
+      "website": "hemaendustri.com"
+    },
+    {
+      "name": "Koluman",
+      "abbreviation": "",
+      "founded": "1965",
+      "headquarters": "Ankara",
+      "parent": "",
+      "subsidiaries": "",
+      "website": "koluman.com.tr"
+    },
+    {
+      "name": "Nurol Holding",
+      "abbreviation": "",
+      "founded": "1966",
+      "headquarters": "Ankara",
+      "parent": "",
+      "subsidiaries": "FNSS",
+      "website": "nurol.com.tr"
+    },
+    {
+      "name": "Otokar",
+      "abbreviation": "",
+      "founded": "1963",
+      "headquarters": "Sakarya",
+      "parent": "Koç Holding",
+      "subsidiaries": "",
+      "website": "otokar.com.tr"
+    },
+    {
+      "name": "ŞINLAK Holding",
+      "abbreviation": "",
+      "founded": "1951",
+      "headquarters": "İstanbul",
+      "parent": "",
+      "subsidiaries": "UZEL-ŞINLAK Savunma",
+      "website": "sinlak.com"
+    },
+    {
+      "name": "Anadolu Tersanesi",
+      "abbreviation": "ADİK",
+      "founded": "1982",
+      "headquarters": "Tuzla",
+      "parent": "Furtrans Denizcilik",
+      "subsidiaries": "",
+      "website": "anadolushipyard.com"
+    },
+    {
+      "name": "DEARSAN",
+      "abbreviation": "",
+      "founded": "1980",
+      "headquarters": "Tuzla",
+      "parent": "",
+      "subsidiaries": "",
+      "website": "dearsan.com"
+    },
+    {
+      "name": "Gölcük Donanma Tersanesi",
+      "abbreviation": "",
+      "founded": "1926",
+      "headquarters": "Gölcük",
+      "parent": "Millî Savunma Bakanlığı",
+      "subsidiaries": "",
+      "website": ""
+    },
+    {
+      "name": "İstanbul Tersanesi",
+      "abbreviation": "",
+      "founded": "1982",
+      "headquarters": "Tuzla",
+      "parent": "",
+      "subsidiaries": "",
+      "website": "i̇stanbulshipyard.com"
+    },
+    {
+      "name": "RMK Marine",
+      "abbreviation": "RMK",
+      "founded": "1997",
+      "headquarters": "Tuzla",
+      "parent": "Koç Holding",
+      "subsidiaries": "",
+      "website": "rmkmarine.com.tr"
+    },
+    {
+      "name": "SEDEF Shipyard",
+      "abbreviation": "SEDEF",
+      "founded": "1972",
+      "headquarters": "Tuzla & Orhanlı",
+      "parent": "Turkon Holding",
+      "subsidiaries": "",
+      "website": "sedefshipyard.com"
+    },
+    {
+      "name": "Yonca-Onuk Tersanesi",
+      "abbreviation": "",
+      "founded": "1986",
+      "headquarters": "Tuzla",
+      "parent": "",
+      "subsidiaries": "",
+      "website": "yoncashipyard.com"
+    },
+    {
+      "name": "Yıldız Gemi",
+      "abbreviation": "",
+      "founded": "",
+      "headquarters": "Tuzla",
+      "parent": "",
+      "subsidiaries": "",
+      "website": "yildizgemi.com.tr"
+    },
+    {
+      "name": "BARIŞ",
+      "abbreviation": "",
+      "founded": "1979",
+      "headquarters": "Ankara",
+      "parent": "",
+      "subsidiaries": "",
+      "website": "bariselektrik.com.tr"
+    },
+    {
+      "name": "Girsan",
+      "abbreviation": "",
+      "founded": "1994",
+      "headquarters": "Giresun",
+      "parent": "",
+      "subsidiaries": "",
+      "website": "girsan.com"
+    },
+    {
+      "name": "Makine ve Kimya Endüstrisi",
+      "abbreviation": "MKE",
+      "founded": "1950",
+      "headquarters": "Ankara",
+      "parent": "Millî Savunma Bakanlığı",
+      "subsidiaries": "",
+      "website": "mke.gov.tr"
+    },
+    {
+      "name": "ROKETSAN",
+      "abbreviation": "",
+      "founded": "1988",
+      "headquarters": "Ankara",
+      "parent": "TSKGV (%55,34) MKE (%15,17) ASELSAN (%14,90) VakıfBank (%9,93) HAVELSAN (%4,5) STM (%0,15) İşbir (%0,01)",
+      "subsidiaries": "",
+      "website": "roketsan.com.tr"
+    },
+    {
+      "name": "Sarsılmaz",
+      "abbreviation": "",
+      "founded": "1880",
+      "headquarters": "Düzce",
+      "parent": "",
+      "subsidiaries": "",
+      "website": "sarsilmaz.com"
+    },
+    {
+      "name": "Trabzon Silah Sanayi",
+      "abbreviation": "TİSAŞ",
+      "founded": "1993",
+      "headquarters": "Trabzon",
+      "parent": "",
+      "subsidiaries": "",
+      "website": "tisas.com.tr"
+    },
+    {
+      "name": "Savunma Sanayii Araştırma ve Geliştirme Enstitüsü",
+      "abbreviation": "TÜBİTAK-SAGE",
+      "founded": "1972",
+      "headquarters": "Ankara",
+      "parent": "TÜBİTAK",
+      "subsidiaries": "",
+      "website": "sage.tubitak.gov.tr"
+    }
+  ],
+  "meta": {
+    "title": "Türk savunma sanayii şirketleri - Free Download",
+    "description": "Türkiye'deki savunma sanayii şirketlerinin kuruluş yılı, merkezi, üst kuruluşu ve internet sitesiyle listesi. Contains 61 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Türk savunma sanayii şirketleri | ListBase",
+    "seo_description": "Download Türk savunma sanayii şirketleri — 61 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 61 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
