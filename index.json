@@ -1,12 +1,12 @@
 {
   "lang": "tr",
-  "generated": "2026-12-20T02:25:35.242Z",
-  "total_datasets": 687,
-  "total_records": 618139,
+  "generated": "2026-12-21T02:22:56.016Z",
+  "total_datasets": 688,
+  "total_records": 618166,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "culture",
@@ -373,6 +373,29 @@
         "xlsx": {
           "name": "tr-turkiyede-yetistirilen-uzum-cesitleri_TR.xlsx",
           "size": 7766
+        }
+      }
+    },
+    {
+      "id": "tr-yetistirilen-tarim-urunleri",
+      "name": "Türkiye'de yetiştirilen tarım ürünleri",
+      "category": "agriculture",
+      "record_count": 27,
+      "columns": [
+        "group",
+        "crop"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 3275,
+      "files": {
+        "csv": {
+          "name": "tr-yetistirilen-tarim-urunleri_TR.csv",
+          "size": 835
+        },
+        "xlsx": {
+          "name": "tr-yetistirilen-tarim-urunleri_TR.xlsx",
+          "size": 7251
         }
       }
     },
