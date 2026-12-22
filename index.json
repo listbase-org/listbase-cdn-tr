@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-22T02:30:43.350Z",
-  "total_datasets": 691,
-  "total_records": 618261,
+  "generated": "2026-12-22T02:30:47.035Z",
+  "total_datasets": 692,
+  "total_records": 618295,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "language",
@@ -12972,6 +12972,33 @@
         "xlsx": {
           "name": "tr-olu-sayisina-gore-felaketler_TR.xlsx",
           "size": 10118
+        }
+      }
+    },
+    {
+      "id": "tr-osmanli-padisah-anneleri",
+      "name": "Osmanlı padişahlarının anneleri",
+      "category": "history",
+      "record_count": 34,
+      "columns": [
+        "name",
+        "son_sultan",
+        "husband_sultan",
+        "original_name",
+        "ethnic_origin",
+        "death"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 9042,
+      "files": {
+        "csv": {
+          "name": "tr-osmanli-padisah-anneleri_TR.csv",
+          "size": 2822
+        },
+        "xlsx": {
+          "name": "tr-osmanli-padisah-anneleri_TR.xlsx",
+          "size": 8735
         }
       }
     },
