@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-23T02:31:29.830Z",
-  "total_datasets": 694,
-  "total_records": 618337,
+  "generated": "2026-12-23T02:31:39.361Z",
+  "total_datasets": 695,
+  "total_records": 618366,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "history",
@@ -12689,6 +12689,31 @@
         "xlsx": {
           "name": "tr-saglik-bakanlari_TR.xlsx",
           "size": 9915
+        }
+      }
+    },
+    {
+      "id": "tr-saglik-bakanligi-mustesarlari",
+      "name": "Sağlık Bakanlığı Müsteşarları",
+      "category": "health",
+      "record_count": 29,
+      "columns": [
+        "sıra",
+        "müsteşar",
+        "görev_başlangıcı",
+        "görev_bitişi"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 6212,
+      "files": {
+        "csv": {
+          "name": "tr-saglik-bakanligi-mustesarlari_TR.csv",
+          "size": 1859
+        },
+        "xlsx": {
+          "name": "tr-saglik-bakanligi-mustesarlari_TR.xlsx",
+          "size": 8148
         }
       }
     },
