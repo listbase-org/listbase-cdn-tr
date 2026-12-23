@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-22T02:30:47.035Z",
-  "total_datasets": 692,
-  "total_records": 618295,
+  "generated": "2026-12-23T02:31:19.764Z",
+  "total_datasets": 693,
+  "total_records": 618318,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "math",
@@ -13461,6 +13461,31 @@
         "xlsx": {
           "name": "tr-anayasa-mahkemesi-baskanlari_TR.xlsx",
           "size": 7633
+        }
+      }
+    },
+    {
+      "id": "tr-anayasa-mahkemesi-baskanvekilleri",
+      "name": "Anayasa Mahkemesi Başkanvekilleri",
+      "category": "law",
+      "record_count": 23,
+      "columns": [
+        "sıra",
+        "başkan_vekili",
+        "görev_başlangıcı",
+        "görev_bitişi"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 5162,
+      "files": {
+        "csv": {
+          "name": "tr-anayasa-mahkemesi-baskanvekilleri_TR.csv",
+          "size": 1339
+        },
+        "xlsx": {
+          "name": "tr-anayasa-mahkemesi-baskanvekilleri_TR.xlsx",
+          "size": 7831
         }
       }
     },
