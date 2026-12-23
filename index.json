@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-23T02:31:19.764Z",
-  "total_datasets": 693,
-  "total_records": 618318,
+  "generated": "2026-12-23T02:31:29.830Z",
+  "total_datasets": 694,
+  "total_records": 618337,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "math",
@@ -13619,6 +13619,31 @@
         "xlsx": {
           "name": "tr-danistay-baskanlari_TR.xlsx",
           "size": 7895
+        }
+      }
+    },
+    {
+      "id": "tr-danistay-bassavcilari",
+      "name": "Danıştay Başsavcıları",
+      "category": "law",
+      "record_count": 19,
+      "columns": [
+        "sıra",
+        "başsavcı",
+        "görev_başlangıcı",
+        "görev_bitişi"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4322,
+      "files": {
+        "csv": {
+          "name": "tr-danistay-bassavcilari_TR.csv",
+          "size": 1125
+        },
+        "xlsx": {
+          "name": "tr-danistay-bassavcilari_TR.xlsx",
+          "size": 7667
         }
       }
     },
