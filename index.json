@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-23T02:31:39.361Z",
-  "total_datasets": 695,
-  "total_records": 618366,
+  "generated": "2026-12-24T02:16:04.711Z",
+  "total_datasets": 696,
+  "total_records": 618382,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "math",
-      "dataset_count": 3
+      "dataset_count": 4
     },
     {
       "id": "music",
@@ -13849,6 +13849,30 @@
         "xlsx": {
           "name": "math-laplace-transform_TR.xlsx",
           "size": 8547
+        }
+      }
+    },
+    {
+      "id": "tr-turk-matematikciler",
+      "name": "Türk matematikçiler",
+      "category": "math",
+      "record_count": 16,
+      "columns": [
+        "name",
+        "field",
+        "years"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Türk_bilim_insanları_listesi",
+      "updated": "2026-12",
+      "size": 3178,
+      "files": {
+        "csv": {
+          "name": "tr-turk-matematikciler_TR.csv",
+          "size": 863
+        },
+        "xlsx": {
+          "name": "tr-turk-matematikciler_TR.xlsx",
+          "size": 7333
         }
       }
     },
