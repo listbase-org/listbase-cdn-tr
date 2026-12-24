@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-24T02:16:13.970Z",
-  "total_datasets": 697,
-  "total_records": 618389,
+  "generated": "2026-12-24T02:16:22.475Z",
+  "total_datasets": 698,
+  "total_records": 618394,
   "categories": [
     {
       "id": "agriculture",
@@ -102,7 +102,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 10
+      "dataset_count": 11
     }
   ],
   "datasets": [
@@ -19200,6 +19200,29 @@
         "xlsx": {
           "name": "tr-cumhuriyet-altini-agirliklari_TR.xlsx",
           "size": 6847
+        }
+      }
+    },
+    {
+      "id": "tr-halk-kulturunde-zaman-olcu-birimleri",
+      "name": "Türk halk kültüründe zaman ölçü birimleri",
+      "category": "units",
+      "record_count": 5,
+      "columns": [
+        "birim",
+        "karsiligi"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Halk_takvimi",
+      "updated": "2026-12",
+      "size": 1752,
+      "files": {
+        "csv": {
+          "name": "tr-halk-kulturunde-zaman-olcu-birimleri_TR.csv",
+          "size": 107
+        },
+        "xlsx": {
+          "name": "tr-halk-kulturunde-zaman-olcu-birimleri_TR.xlsx",
+          "size": 6766
         }
       }
     },
