@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-24T02:16:04.711Z",
-  "total_datasets": 696,
-  "total_records": 618382,
+  "generated": "2026-12-24T02:16:13.970Z",
+  "total_datasets": 697,
+  "total_records": 618389,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tourism",
@@ -17284,6 +17284,29 @@
         "xlsx": {
           "name": "tr-halk-takvimi-gunun-vakitleri_TR.xlsx",
           "size": 7243
+        }
+      }
+    },
+    {
+      "id": "tr-halk-takvimi-haftanin-gunleri",
+      "name": "Anadolu'da Türk halk takvimine göre haftanın günlerinin adları",
+      "category": "time",
+      "record_count": 7,
+      "columns": [
+        "gun",
+        "halk_takvimi_adlari"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Halk_takvimi",
+      "updated": "2026-12",
+      "size": 2150,
+      "files": {
+        "csv": {
+          "name": "tr-halk-takvimi-haftanin-gunleri_TR.csv",
+          "size": 314
+        },
+        "xlsx": {
+          "name": "tr-halk-takvimi-haftanin-gunleri_TR.xlsx",
+          "size": 6919
         }
       }
     },
