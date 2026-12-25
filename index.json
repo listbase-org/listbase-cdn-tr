@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-25T02:40:55.013Z",
-  "total_datasets": 699,
-  "total_records": 618412,
+  "generated": "2026-12-25T02:41:03.585Z",
+  "total_datasets": 700,
+  "total_records": 620049,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "politics",
@@ -14152,6 +14152,35 @@
         "xlsx": {
           "name": "tr-turk-muzigi-usulleri_TR.xlsx",
           "size": 7650
+        }
+      }
+    },
+    {
+      "id": "tr-turk-pop-muzigi-kronolojisi",
+      "name": "Türk pop müziği kronolojisi",
+      "category": "music",
+      "record_count": 1637,
+      "columns": [
+        "artist",
+        "birth_or_formation",
+        "death_or_disbandment",
+        "musical_title",
+        "first_recording",
+        "first_recording_date",
+        "last_recording",
+        "last_recording_date"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/T%C3%BCrk_pop_m%C3%BCzi%C4%9Fi_kronolojisi",
+      "updated": "2026-12",
+      "size": 662357,
+      "files": {
+        "csv": {
+          "name": "tr-turk-pop-muzigi-kronolojisi_TR.csv",
+          "size": 292011
+        },
+        "xlsx": {
+          "name": "tr-turk-pop-muzigi-kronolojisi_TR.xlsx",
+          "size": 135858
         }
       }
     },
