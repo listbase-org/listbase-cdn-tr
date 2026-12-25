@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-25T02:41:03.585Z",
-  "total_datasets": 700,
-  "total_records": 620049,
+  "generated": "2026-12-25T02:41:12.841Z",
+  "total_datasets": 701,
+  "total_records": 621100,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "economy",
@@ -419,6 +419,32 @@
         "xlsx": {
           "name": "tr-zeytin-cesitleri_TR.xlsx",
           "size": 8466
+        }
+      }
+    },
+    {
+      "id": "tr-antik-kentler",
+      "name": "Türkiye'deki antik kentler",
+      "category": "culture",
+      "record_count": 1051,
+      "columns": [
+        "name",
+        "other_names",
+        "first_settlement",
+        "historical_region",
+        "modern_location"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_antik_kentler_listesi",
+      "updated": "2026-12",
+      "size": 248436,
+      "files": {
+        "csv": {
+          "name": "tr-antik-kentler_TR.csv",
+          "size": 110114
+        },
+        "xlsx": {
+          "name": "tr-antik-kentler_TR.xlsx",
+          "size": 66433
         }
       }
     },
