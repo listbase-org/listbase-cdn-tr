@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-24T02:16:22.475Z",
-  "total_datasets": 698,
-  "total_records": 618394,
+  "generated": "2026-12-25T02:40:55.013Z",
+  "total_datasets": 699,
+  "total_records": 618412,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "law",
@@ -13322,6 +13322,29 @@
         "xlsx": {
           "name": "tr-arapca-kokenli-sozcukler-turkce-karsiliklari_TR.xlsx",
           "size": 40155
+        }
+      }
+    },
+    {
+      "id": "tr-en-uzun-turkce-kelimeler",
+      "name": "En uzun Türkçe kelimeler",
+      "category": "language",
+      "record_count": 18,
+      "columns": [
+        "word",
+        "meaning"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/En_uzun_T%C3%BCrk%C3%A7e_kelime",
+      "updated": "2026-12",
+      "size": 4058,
+      "files": {
+        "csv": {
+          "name": "tr-en-uzun-turkce-kelimeler_TR.csv",
+          "size": 1984
+        },
+        "xlsx": {
+          "name": "tr-en-uzun-turkce-kelimeler_TR.xlsx",
+          "size": 7204
         }
       }
     },
