@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-26T02:25:57.927Z",
-  "total_datasets": 703,
-  "total_records": 621216,
+  "generated": "2026-12-26T02:26:07.288Z",
+  "total_datasets": 704,
+  "total_records": 621252,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "sports",
@@ -16285,6 +16285,31 @@
         "xlsx": {
           "name": "tr-dusunce-kuruluslari_TR.xlsx",
           "size": 9798
+        }
+      }
+    },
+    {
+      "id": "tr-hahambasilar",
+      "name": "Türkiye hahambaşıları listesi",
+      "category": "society",
+      "record_count": 36,
+      "columns": [
+        "name",
+        "term",
+        "notes",
+        "period"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 7141,
+      "files": {
+        "csv": {
+          "name": "tr-hahambasilar_TR.csv",
+          "size": 3101
+        },
+        "xlsx": {
+          "name": "tr-hahambasilar_TR.xlsx",
+          "size": 8053
         }
       }
     },
