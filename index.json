@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-25T02:41:12.841Z",
-  "total_datasets": 701,
-  "total_records": 621100,
+  "generated": "2026-12-26T02:25:48.935Z",
+  "total_datasets": 702,
+  "total_records": 621174,
   "categories": [
     {
       "id": "agriculture",
@@ -66,7 +66,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "reference",
@@ -14558,6 +14558,32 @@
         "xlsx": {
           "name": "tr-tbmm-baskanlari_TR.xlsx",
           "size": 8484
+        }
+      }
+    },
+    {
+      "id": "tr-yasal-gerekcelerle-kapatilan-siyasi-partiler",
+      "name": "Yasal gerekçeler ile kapatılan siyasi partiler (Türkiye)",
+      "category": "politics",
+      "record_count": 74,
+      "columns": [
+        "no",
+        "party",
+        "founded",
+        "closed",
+        "closure_decision"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 15654,
+      "files": {
+        "csv": {
+          "name": "tr-yasal-gerekcelerle-kapatilan-siyasi-partiler_TR.csv",
+          "size": 6419
+        },
+        "xlsx": {
+          "name": "tr-yasal-gerekcelerle-kapatilan-siyasi-partiler_TR.xlsx",
+          "size": 10066
         }
       }
     },
