@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-26T02:25:48.935Z",
-  "total_datasets": 702,
-  "total_records": 621174,
+  "generated": "2026-12-26T02:25:57.927Z",
+  "total_datasets": 703,
+  "total_records": 621216,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tech",
@@ -16714,6 +16714,32 @@
         "xlsx": {
           "name": "tr-kirkpinar-baspehlivanlari_TR.xlsx",
           "size": 10166
+        }
+      }
+    },
+    {
+      "id": "tr-kurtdereli-baspehlivanlari",
+      "name": "Kurtdereli başpehlivanları listesi",
+      "category": "sports",
+      "record_count": 42,
+      "columns": [
+        "year",
+        "baspehlivan",
+        "second",
+        "third",
+        "notes"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 8046,
+      "files": {
+        "csv": {
+          "name": "tr-kurtdereli-baspehlivanlari_TR.csv",
+          "size": 2475
+        },
+        "xlsx": {
+          "name": "tr-kurtdereli-baspehlivanlari_TR.xlsx",
+          "size": 8361
         }
       }
     },
