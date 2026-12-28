@@ -1,0 +1,240 @@
+{
+  "id": "tr-altin-madenleri",
+  "name": "Türkiye'deki altın madenleri listesi",
+  "title": "Türkiye'deki altın madenleri listesi",
+  "description": "Türkiye'deki altın madenleri: bulunduğu şehir, işleten şirket, kuruluş tarihi ve üretim miktarı.",
+  "category": "economy",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 27,
+  "columns": [
+    {
+      "key": "maden",
+      "label": "Maden",
+      "type": "string"
+    },
+    {
+      "key": "sehir",
+      "label": "Sehir",
+      "type": "string"
+    },
+    {
+      "key": "sirket",
+      "label": "Sirket",
+      "type": "string"
+    },
+    {
+      "key": "kurulus_tarihi",
+      "label": "Kurulus Tarihi",
+      "type": "number"
+    },
+    {
+      "key": "uretim_miktari",
+      "label": "Uretim Miktari",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "maden": "Kışladağ altın madeni",
+      "sehir": "Uşak",
+      "sirket": "Tüprag",
+      "kurulus_tarihi": "2006",
+      "uretim_miktari": "13 Ton Altın"
+    },
+    {
+      "maden": "Çöpler altın madeni",
+      "sehir": "Erzincan",
+      "sirket": "Anagold",
+      "kurulus_tarihi": "2010",
+      "uretim_miktari": "6.5 Ton"
+    },
+    {
+      "maden": "Ovacık altın madeni",
+      "sehir": "İzmir",
+      "sirket": "Koza Altın",
+      "kurulus_tarihi": "2001",
+      "uretim_miktari": "?"
+    },
+    {
+      "maden": "Sart altın madeni",
+      "sehir": "Manisa",
+      "sirket": "Pomza",
+      "kurulus_tarihi": "2002",
+      "uretim_miktari": "?"
+    },
+    {
+      "maden": "Mastra altın madeni",
+      "sehir": "Gümüşhane",
+      "sirket": "Koza Altın",
+      "kurulus_tarihi": "2009",
+      "uretim_miktari": "?"
+    },
+    {
+      "maden": "Çukuralan altın madeni",
+      "sehir": "İzmir",
+      "sirket": "Koza Altın",
+      "kurulus_tarihi": "2009",
+      "uretim_miktari": "?"
+    },
+    {
+      "maden": "Efemçukuru altın madeni",
+      "sehir": "İzmir",
+      "sirket": "Tüprag",
+      "kurulus_tarihi": "2011",
+      "uretim_miktari": "4 ton"
+    },
+    {
+      "maden": "Kaymaz altın madeni",
+      "sehir": "Eskişehir",
+      "sirket": "Koza Altın",
+      "kurulus_tarihi": "2011",
+      "uretim_miktari": "?"
+    },
+    {
+      "maden": "Bolkardağ altın madeni",
+      "sehir": "Niğde",
+      "sirket": "Gümüştaş Madencilik",
+      "kurulus_tarihi": "2012",
+      "uretim_miktari": "?"
+    },
+    {
+      "maden": "Midi altın madeni",
+      "sehir": "Gümüşhane",
+      "sirket": "Yıldızbakır",
+      "kurulus_tarihi": "2012",
+      "uretim_miktari": "?"
+    },
+    {
+      "maden": "Himmetdede altın madeni",
+      "sehir": "Kayseri",
+      "sirket": "Koza Altın",
+      "kurulus_tarihi": "2013",
+      "uretim_miktari": "2 ton"
+    },
+    {
+      "maden": "Çoraklık altın madeni",
+      "sehir": "Balıkesir",
+      "sirket": "Koza Altın",
+      "kurulus_tarihi": "2021+",
+      "uretim_miktari": "?"
+    },
+    {
+      "maden": "Kubaşlar altın madeni",
+      "sehir": "Balıkesir",
+      "sirket": "Koza Altın",
+      "kurulus_tarihi": "2021+",
+      "uretim_miktari": "?"
+    },
+    {
+      "maden": "Altıntepe madencilik",
+      "sehir": "Ordu",
+      "sirket": "Stratex",
+      "kurulus_tarihi": "2015",
+      "uretim_miktari": "4.8 ton"
+    },
+    {
+      "maden": "Bakırtepe altın işletmesi",
+      "sehir": "Sivas",
+      "sirket": "Demirexport",
+      "kurulus_tarihi": "2015",
+      "uretim_miktari": "0.8 Ton"
+    },
+    {
+      "maden": "Kaş altın madeni",
+      "sehir": "Kayseri",
+      "sirket": "Demirexport",
+      "kurulus_tarihi": "2016",
+      "uretim_miktari": "?"
+    },
+    {
+      "maden": "İnlice altın madeni",
+      "sehir": "Konya",
+      "sirket": "Esan",
+      "kurulus_tarihi": "2016",
+      "uretim_miktari": "?"
+    },
+    {
+      "maden": "Kızıltepe altın madeni",
+      "sehir": "Balıkesir",
+      "sirket": "Zenit Altın",
+      "kurulus_tarihi": "2017",
+      "uretim_miktari": "0.8 Ton"
+    },
+    {
+      "maden": "Lapseki altın madeni",
+      "sehir": "Çanakkale",
+      "sirket": "Tümad Madencilik",
+      "kurulus_tarihi": "2018",
+      "uretim_miktari": "1.3 Ton"
+    },
+    {
+      "maden": "İvrindi altın madeni",
+      "sehir": "Balıkesir",
+      "sirket": "Tümad Madencilik",
+      "kurulus_tarihi": "2019",
+      "uretim_miktari": "2.8 Ton"
+    },
+    {
+      "maden": "Öksüt altın madeni",
+      "sehir": "Kayseri",
+      "sirket": "Öksüt Madencilik Centerra",
+      "kurulus_tarihi": "2020",
+      "uretim_miktari": "?"
+    },
+    {
+      "maden": "Küçükdere altın madeni",
+      "sehir": "Çanakkale",
+      "sirket": "Pasif",
+      "kurulus_tarihi": "",
+      "uretim_miktari": "?"
+    },
+    {
+      "maden": "Madendağ altın madeni",
+      "sehir": "Çanakkale",
+      "sirket": "Pasif",
+      "kurulus_tarihi": "",
+      "uretim_miktari": "?"
+    },
+    {
+      "maden": "Hot altın madeni",
+      "sehir": "Artvin",
+      "sirket": "Hot Maden",
+      "kurulus_tarihi": "?",
+      "uretim_miktari": "?"
+    },
+    {
+      "maden": "Gicik altın madeni",
+      "sehir": "Ankara",
+      "sirket": "Pasif",
+      "kurulus_tarihi": "",
+      "uretim_miktari": "?"
+    },
+    {
+      "maden": "Kisecikköy / Akıllıçay madenleri",
+      "sehir": "Hatay",
+      "sirket": "Pasif",
+      "kurulus_tarihi": "",
+      "uretim_miktari": "?"
+    },
+    {
+      "maden": "Söğüt maden sahası",
+      "sehir": "Bilecik",
+      "sirket": "Gübretaş Maden AŞ",
+      "kurulus_tarihi": "",
+      "uretim_miktari": "?"
+    }
+  ],
+  "meta": {
+    "title": "Türkiye'deki altın madenleri listesi - Free Download",
+    "description": "Türkiye'deki altın madenleri: bulunduğu şehir, işleten şirket, kuruluş tarihi ve üretim miktarı. Contains 27 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Türkiye'deki altın madenleri listesi | ListBase",
+    "seo_description": "Download Türkiye'deki altın madenleri listesi — 27 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 27 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

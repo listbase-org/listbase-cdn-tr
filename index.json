@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-28T02:36:06.607Z",
-  "total_datasets": 705,
-  "total_records": 621316,
+  "generated": "2026-12-28T02:36:16.237Z",
+  "total_datasets": 706,
+  "total_records": 621343,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "education",
@@ -762,6 +762,32 @@
         "xlsx": {
           "name": "tr-alisveris-merkezleri_TR.xlsx",
           "size": 10648
+        }
+      }
+    },
+    {
+      "id": "tr-altin-madenleri",
+      "name": "Türkiye'deki altın madenleri listesi",
+      "category": "economy",
+      "record_count": 27,
+      "columns": [
+        "maden",
+        "sehir",
+        "sirket",
+        "kurulus_tarihi",
+        "uretim_miktari"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 6180,
+      "files": {
+        "csv": {
+          "name": "tr-altin-madenleri_TR.csv",
+          "size": 1745
+        },
+        "xlsx": {
+          "name": "tr-altin-madenleri_TR.xlsx",
+          "size": 7957
         }
       }
     },
