@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-28T02:36:25.877Z",
-  "total_datasets": 707,
-  "total_records": 621366,
+  "generated": "2026-12-28T02:36:54.114Z",
+  "total_datasets": 708,
+  "total_records": 621420,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "finance",
@@ -6698,6 +6698,33 @@
         "xlsx": {
           "name": "tr-kisi-basina-belediye-atiklari_TR.xlsx",
           "size": 7640
+        }
+      }
+    },
+    {
+      "id": "tr-komur-yakitli-elektrik-santralleri",
+      "name": "Türkiye'deki kömür yakıtlı elektrik santralleri listesi",
+      "category": "environment",
+      "record_count": 54,
+      "columns": [
+        "santral",
+        "kapasite",
+        "hizmete_girisi",
+        "sahibi",
+        "konum_koordinatlari",
+        "uretim_lisansi"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 15703,
+      "files": {
+        "csv": {
+          "name": "tr-komur-yakitli-elektrik-santralleri_TR.csv",
+          "size": 6093
+        },
+        "xlsx": {
+          "name": "tr-komur-yakitli-elektrik-santralleri_TR.xlsx",
+          "size": 10564
         }
       }
     },
