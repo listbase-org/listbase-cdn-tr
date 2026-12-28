@@ -1,0 +1,775 @@
+{
+  "id": "tr-alisveris-merkezleri",
+  "name": "Türkiye'deki alışveriş merkezleri listesi",
+  "title": "Türkiye'deki alışveriş merkezleri listesi",
+  "description": "Türkiye'deki alışveriş merkezleri: il, ilçe, açılış tarihi, mağaza sayısı, kiralanabilir alan, sahibi/işletmecisi ve ulaşım bilgileri.",
+  "category": "economy",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 64,
+  "columns": [
+    {
+      "key": "il",
+      "label": "Il",
+      "type": "string"
+    },
+    {
+      "key": "adi",
+      "label": "Adi",
+      "type": "string"
+    },
+    {
+      "key": "ilce",
+      "label": "Ilce",
+      "type": "string"
+    },
+    {
+      "key": "acilis_tarihi",
+      "label": "Acilis Tarihi",
+      "type": "number"
+    },
+    {
+      "key": "magaza_sayisi",
+      "label": "Magaza Sayisi",
+      "type": "number"
+    },
+    {
+      "key": "kiralanabilir_alan",
+      "label": "Kiralanabilir Alan",
+      "type": "string"
+    },
+    {
+      "key": "sahibi_isletmecisi",
+      "label": "Sahibi Isletmecisi",
+      "type": "string"
+    },
+    {
+      "key": "ulasim",
+      "label": "Ulasim",
+      "type": "string"
+    },
+    {
+      "key": "notlar",
+      "label": "Notlar",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "il": "Ankara",
+      "adi": "Atakule",
+      "ilce": "Çankaya",
+      "acilis_tarihi": "1989",
+      "magaza_sayisi": "",
+      "kiralanabilir_alan": "50.000 m²",
+      "sahibi_isletmecisi": "Tarman Group - Atakule GYO",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "Ankara",
+      "adi": "ANKAmall",
+      "ilce": "Yenimahalle",
+      "acilis_tarihi": "1999",
+      "magaza_sayisi": "330",
+      "kiralanabilir_alan": "120.000 m²",
+      "sahibi_isletmecisi": "",
+      "ulasim": "Akköprü Metro İstasyonu",
+      "notlar": ""
+    },
+    {
+      "il": "Ankara",
+      "adi": "Armada Alışveriş ve İş Merkezi",
+      "ilce": "Yenimahalle",
+      "acilis_tarihi": "2002",
+      "magaza_sayisi": "250",
+      "kiralanabilir_alan": "125.000 m²",
+      "sahibi_isletmecisi": "",
+      "ulasim": "Söğütözü Metro İstasyonu",
+      "notlar": ""
+    },
+    {
+      "il": "Ankara",
+      "adi": "Arcadium Alışveriş Merkezi",
+      "ilce": "Çankaya",
+      "acilis_tarihi": "2003",
+      "magaza_sayisi": "",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "Koru Metro İstasyonu",
+      "notlar": ""
+    },
+    {
+      "il": "Ankara",
+      "adi": "Karum Alışveriş Merkezi",
+      "ilce": "Çankaya",
+      "acilis_tarihi": "1991",
+      "magaza_sayisi": "",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "Ankara",
+      "adi": "Kızılay AVM",
+      "ilce": "Çankaya",
+      "acilis_tarihi": "2011",
+      "magaza_sayisi": "120",
+      "kiralanabilir_alan": "44.000 m²",
+      "sahibi_isletmecisi": "",
+      "ulasim": "Kızılay Metro İstasyonu",
+      "notlar": ""
+    },
+    {
+      "il": "Ankara",
+      "adi": "Metromall AVM",
+      "ilce": "Etimesgut",
+      "acilis_tarihi": "2017",
+      "magaza_sayisi": "",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "Devlet Mahallesi Metro İstasyonu",
+      "notlar": ""
+    },
+    {
+      "il": "Antalya",
+      "adi": "MarkAntalya AVM",
+      "ilce": "Muratpaşa",
+      "acilis_tarihi": "29 Ağustos 2013",
+      "magaza_sayisi": "155",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "(Muratpaşa) AntRay Otobüs",
+      "notlar": ""
+    },
+    {
+      "il": "Antalya",
+      "adi": "Antalya Migros AVM",
+      "ilce": "Konyaaltı",
+      "acilis_tarihi": "6 Haziran 2001",
+      "magaza_sayisi": "130",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "Migros",
+      "ulasim": "(AVM) AntRay Otobüs",
+      "notlar": ""
+    },
+    {
+      "il": "Antalya",
+      "adi": "TerraCity Antalya AVM",
+      "ilce": "Muratpaşa",
+      "acilis_tarihi": "1 Haziran 2011",
+      "magaza_sayisi": "180",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "Otobüs",
+      "notlar": ""
+    },
+    {
+      "il": "Antalya",
+      "adi": "Agora Antalya AVM",
+      "ilce": "Kepez",
+      "acilis_tarihi": "Kasım 2017",
+      "magaza_sayisi": "182",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "Otobüs",
+      "notlar": ""
+    },
+    {
+      "il": "Antalya",
+      "adi": "Mall of Antalya AVM",
+      "ilce": "Kepez",
+      "acilis_tarihi": "28 Nisan 2017",
+      "magaza_sayisi": "234",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "(Sinan) AntRay Otobüs",
+      "notlar": ""
+    },
+    {
+      "il": "Antalya",
+      "adi": "ÖzdilekPark Antalya AVM",
+      "ilce": "Kepez",
+      "acilis_tarihi": "2009",
+      "magaza_sayisi": "114",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "Özdilek Holding",
+      "ulasim": "(Dokuma) AntRay Otobüs",
+      "notlar": ""
+    },
+    {
+      "il": "Antalya",
+      "adi": "Erasta AVM Antalya",
+      "ilce": "Kepez",
+      "acilis_tarihi": "2013",
+      "magaza_sayisi": "55",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "(Kültür) AntRay Otobüs",
+      "notlar": ""
+    },
+    {
+      "il": "Antalya",
+      "adi": "Antalium Premium Mall",
+      "ilce": "Aksu",
+      "acilis_tarihi": "2008",
+      "magaza_sayisi": "60",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "Otobüs",
+      "notlar": ""
+    },
+    {
+      "il": "Antalya",
+      "adi": "Novamall Manavgat AVM",
+      "ilce": "Manavgat",
+      "acilis_tarihi": "14 Nisan 2016",
+      "magaza_sayisi": "120",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "Otobüs",
+      "notlar": ""
+    },
+    {
+      "il": "Antalya",
+      "adi": "Alanyum AVM",
+      "ilce": "Alanya",
+      "acilis_tarihi": "21 Temmuz 2006",
+      "magaza_sayisi": "79",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "Otobüs",
+      "notlar": ""
+    },
+    {
+      "il": "Balıkesir",
+      "adi": "Esas 10 Burda Avm",
+      "ilce": "Altıeylül",
+      "acilis_tarihi": "2019",
+      "magaza_sayisi": "+150",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "Otobüs",
+      "notlar": ""
+    },
+    {
+      "il": "Bursa",
+      "adi": "Zafer Plaza",
+      "ilce": "Osmangazi",
+      "acilis_tarihi": "1999",
+      "magaza_sayisi": "",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "Osmangazi (Bursa metrosu)",
+      "notlar": ""
+    },
+    {
+      "il": "Eskişehir",
+      "adi": "Espark",
+      "ilce": "Tepebaşı",
+      "acilis_tarihi": "2007",
+      "magaza_sayisi": "150",
+      "kiralanabilir_alan": "45.000 m2",
+      "sahibi_isletmecisi": "ECE Türkiye",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "Eskişehir",
+      "adi": "Esnaf Sarayı",
+      "ilce": "Odunpazarı",
+      "acilis_tarihi": "1985",
+      "magaza_sayisi": "",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "Gaziantep",
+      "adi": "Primemall",
+      "ilce": "Şehitkamil",
+      "acilis_tarihi": "13 Eylül 2013",
+      "magaza_sayisi": "174",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "Prime Development",
+      "ulasim": "Otobüs; Dolmuş",
+      "notlar": ""
+    },
+    {
+      "il": "Gaziantep",
+      "adi": "Sanko Park",
+      "ilce": "Şehitkamil",
+      "acilis_tarihi": "2009",
+      "magaza_sayisi": "180",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "Sanko Holding",
+      "ulasim": "Tramvay; Otobüs; Dolmuş",
+      "notlar": ""
+    },
+    {
+      "il": "Gaziantep",
+      "adi": "Forum Gaziantep",
+      "ilce": "Şehitkamil",
+      "acilis_tarihi": "3 Ekim 2013",
+      "magaza_sayisi": "200",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "Multi Development",
+      "ulasim": "Gaziray; Tramvay; Otobüs; Dolmuş",
+      "notlar": ""
+    },
+    {
+      "il": "Gaziantep",
+      "adi": "M1 Gaziantep",
+      "ilce": "Şehitkamil",
+      "acilis_tarihi": "1998",
+      "magaza_sayisi": "",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "Gaziantep Market Yatırım ve Ticaret A.Ş.",
+      "ulasim": "Otobüs; Dolmuş",
+      "notlar": ""
+    },
+    {
+      "il": "İçel (Mersin)",
+      "adi": "Mersin Marina",
+      "ilce": "Yenişehir",
+      "acilis_tarihi": "2011",
+      "magaza_sayisi": "",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İstanbul",
+      "adi": "Akmerkez",
+      "ilce": "Beşiktaş",
+      "acilis_tarihi": "1993",
+      "magaza_sayisi": "160",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İstanbul",
+      "adi": "ArmoniPark Outlet Center",
+      "ilce": "Küçükçekmece",
+      "acilis_tarihi": "2008",
+      "magaza_sayisi": "110+",
+      "kiralanabilir_alan": "25.376 m²",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İstanbul",
+      "adi": "Asitane Historia",
+      "ilce": "Fatih",
+      "acilis_tarihi": "2008",
+      "magaza_sayisi": "",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İstanbul",
+      "adi": "Astoria AVM",
+      "ilce": "Şişli",
+      "acilis_tarihi": "2008",
+      "magaza_sayisi": "110",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İstanbul",
+      "adi": "Bon Marché",
+      "ilce": "Beyoğlu",
+      "acilis_tarihi": "",
+      "magaza_sayisi": "",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İstanbul",
+      "adi": "Capacity",
+      "ilce": "Bakırköy",
+      "acilis_tarihi": "2007",
+      "magaza_sayisi": "200+",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İstanbul",
+      "adi": "Capitol Alışveriş Merkezi",
+      "ilce": "Üsküdar",
+      "acilis_tarihi": "1993",
+      "magaza_sayisi": "",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İstanbul",
+      "adi": "Carousel",
+      "ilce": "Bakırköy",
+      "acilis_tarihi": "1995",
+      "magaza_sayisi": "115+",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İstanbul",
+      "adi": "Cevahir Alışveriş Merkezi",
+      "ilce": "Şişli",
+      "acilis_tarihi": "2005",
+      "magaza_sayisi": "200+",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İstanbul",
+      "adi": "Forum İstanbul",
+      "ilce": "Bayrampaşa",
+      "acilis_tarihi": "2009",
+      "magaza_sayisi": "286",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İstanbul",
+      "adi": "Galleria",
+      "ilce": "Bakırköy",
+      "acilis_tarihi": "1988",
+      "magaza_sayisi": "",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": "Türkiye'nin ilk alışveriş merkezi"
+    },
+    {
+      "il": "İstanbul",
+      "adi": "Grand Pera",
+      "ilce": "Beyoğlu",
+      "acilis_tarihi": "",
+      "magaza_sayisi": "",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İstanbul",
+      "adi": "İstinye Park",
+      "ilce": "Sarıyer",
+      "acilis_tarihi": "2007",
+      "magaza_sayisi": "280",
+      "kiralanabilir_alan": "87.000 m²",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İstanbul",
+      "adi": "Kanyon Alışveriş Merkezi",
+      "ilce": "Şişli",
+      "acilis_tarihi": "2006",
+      "magaza_sayisi": "121",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İstanbul",
+      "adi": "Marmara Forum",
+      "ilce": "Bakırköy",
+      "acilis_tarihi": "2011",
+      "magaza_sayisi": "300",
+      "kiralanabilir_alan": "135.000 m²",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İstanbul",
+      "adi": "Marmara Park",
+      "ilce": "Esenyurt",
+      "acilis_tarihi": "2012",
+      "magaza_sayisi": "250",
+      "kiralanabilir_alan": "100.000 m²",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İstanbul",
+      "adi": "Metrocity",
+      "ilce": "Şişli",
+      "acilis_tarihi": "2003",
+      "magaza_sayisi": "175",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İstanbul",
+      "adi": "Meydan İstanbul AVM",
+      "ilce": "Ümraniye",
+      "acilis_tarihi": "2007",
+      "magaza_sayisi": "170",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İstanbul",
+      "adi": "Olivium Outlet Center",
+      "ilce": "Zeytinburnu",
+      "acilis_tarihi": "2000",
+      "magaza_sayisi": "132",
+      "kiralanabilir_alan": "35.000 m²",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İstanbul",
+      "adi": "ÖzdilekPark İstanbul",
+      "ilce": "Şişli",
+      "acilis_tarihi": "2014",
+      "magaza_sayisi": "140",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İstanbul",
+      "adi": "Profilo AVM",
+      "ilce": "Şişli",
+      "acilis_tarihi": "1998",
+      "magaza_sayisi": "232",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İstanbul",
+      "adi": "Tepe Nautilus",
+      "ilce": "Kadıköy",
+      "acilis_tarihi": "2002",
+      "magaza_sayisi": "116",
+      "kiralanabilir_alan": "52.582 m²",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İstanbul",
+      "adi": "Vadistanbul",
+      "ilce": "Sarıyer",
+      "acilis_tarihi": "2017",
+      "magaza_sayisi": "270+",
+      "kiralanabilir_alan": "103.000 m²",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İstanbul",
+      "adi": "Vialand",
+      "ilce": "Eyüpsultan ve Gaziosmanpaşa",
+      "acilis_tarihi": "2013",
+      "magaza_sayisi": "200+",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İstanbul",
+      "adi": "Zorlu Center",
+      "ilce": "Beşiktaş",
+      "acilis_tarihi": "2013",
+      "magaza_sayisi": "",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İstanbul",
+      "adi": "Beylikdüzü Migros AVM",
+      "ilce": "Beylikdüzü",
+      "acilis_tarihi": "1997",
+      "magaza_sayisi": "130",
+      "kiralanabilir_alan": "40.000 m²",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İzmir",
+      "adi": "Ege Park Mavişehir",
+      "ilce": "Karşıyaka",
+      "acilis_tarihi": "1999",
+      "magaza_sayisi": "115",
+      "kiralanabilir_alan": "44.000 m²",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": "Alışveriş merkezi günümüzde faaliyet göstermemektedir."
+    },
+    {
+      "il": "İzmir",
+      "adi": "Ege Perla",
+      "ilce": "Konak",
+      "acilis_tarihi": "2017",
+      "magaza_sayisi": "",
+      "kiralanabilir_alan": "23.197 m²",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İzmir",
+      "adi": "Forum Bornova",
+      "ilce": "Bornova",
+      "acilis_tarihi": "2006",
+      "magaza_sayisi": "128",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İzmir",
+      "adi": "Hilltown Karşıyaka",
+      "ilce": "Karşıyaka",
+      "acilis_tarihi": "2019",
+      "magaza_sayisi": "196",
+      "kiralanabilir_alan": "68.000m²",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İzmir",
+      "adi": "İstinyePark İzmir",
+      "ilce": "Balçova",
+      "acilis_tarihi": "2021",
+      "magaza_sayisi": "270",
+      "kiralanabilir_alan": "86.000m²",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İzmir",
+      "adi": "İzmir Optimum",
+      "ilce": "Gaziemir",
+      "acilis_tarihi": "2012",
+      "magaza_sayisi": "252",
+      "kiralanabilir_alan": "86.000m²",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İzmir",
+      "adi": "Konak Pier",
+      "ilce": "Konak",
+      "acilis_tarihi": "2002",
+      "magaza_sayisi": "",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İzmir",
+      "adi": "MaviBahçe",
+      "ilce": "Karşıyaka",
+      "acilis_tarihi": "2015",
+      "magaza_sayisi": "220+",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İzmir",
+      "adi": "Park Bornova Outlet Center",
+      "ilce": "Bornova",
+      "acilis_tarihi": "1997 (EGS Park Bornova Alışveriş Merkezi olarak); 2004 (Park Bornova olarak)",
+      "magaza_sayisi": "52",
+      "kiralanabilir_alan": "13.000m²",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": "İzmir'in ilk alışveriş merkezi ve outleti"
+    },
+    {
+      "il": "İzmir",
+      "adi": "Point Bornova",
+      "ilce": "Bornova",
+      "acilis_tarihi": "2015",
+      "magaza_sayisi": "",
+      "kiralanabilir_alan": "",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "İzmir",
+      "adi": "Westpark Outlet",
+      "ilce": "Bayraklı",
+      "acilis_tarihi": "2018",
+      "magaza_sayisi": "170",
+      "kiralanabilir_alan": "60.000m²",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    },
+    {
+      "il": "Trabzon",
+      "adi": "Forum Trabzon",
+      "ilce": "Ortahisar",
+      "acilis_tarihi": "2008",
+      "magaza_sayisi": "157",
+      "kiralanabilir_alan": "51.300m²",
+      "sahibi_isletmecisi": "",
+      "ulasim": "",
+      "notlar": ""
+    }
+  ],
+  "meta": {
+    "title": "Türkiye'deki alışveriş merkezleri listesi - Free Download",
+    "description": "Türkiye'deki alışveriş merkezleri: il, ilçe, açılış tarihi, mağaza sayısı, kiralanabilir alan, sahibi/işletmecisi ve ulaşım bilgileri. Contains 64 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Türkiye'deki alışveriş merkezleri listesi | ListBase",
+    "seo_description": "Download Türkiye'deki alışveriş merkezleri listesi — 64 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 64 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

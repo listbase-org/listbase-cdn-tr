@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-26T02:26:07.288Z",
-  "total_datasets": 704,
-  "total_records": 621252,
+  "generated": "2026-12-28T02:36:06.607Z",
+  "total_datasets": 705,
+  "total_records": 621316,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "education",
@@ -732,6 +732,36 @@
         "xlsx": {
           "name": "tr-ulu-camiler_TR.xlsx",
           "size": 10996
+        }
+      }
+    },
+    {
+      "id": "tr-alisveris-merkezleri",
+      "name": "Türkiye'deki alışveriş merkezleri listesi",
+      "category": "economy",
+      "record_count": 64,
+      "columns": [
+        "il",
+        "adi",
+        "ilce",
+        "acilis_tarihi",
+        "magaza_sayisi",
+        "kiralanabilir_alan",
+        "sahibi_isletmecisi",
+        "ulasim",
+        "notlar"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 19675,
+      "files": {
+        "csv": {
+          "name": "tr-alisveris-merkezleri_TR.csv",
+          "size": 5378
+        },
+        "xlsx": {
+          "name": "tr-alisveris-merkezleri_TR.xlsx",
+          "size": 10648
         }
       }
     },
