@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-28T02:36:16.237Z",
-  "total_datasets": 706,
-  "total_records": 621343,
+  "generated": "2026-12-28T02:36:25.877Z",
+  "total_datasets": 707,
+  "total_records": 621366,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "transport",
@@ -17840,6 +17840,31 @@
         "xlsx": {
           "name": "tr-selaleler_TR.xlsx",
           "size": 13582
+        }
+      }
+    },
+    {
+      "id": "tr-teleferik-hatlari",
+      "name": "Türkiye'deki teleferik hatları listesi",
+      "category": "tourism",
+      "record_count": 23,
+      "columns": [
+        "ad",
+        "bulundugu_il",
+        "acilis_tarihi",
+        "durum"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4734,
+      "files": {
+        "csv": {
+          "name": "tr-teleferik-hatlari_TR.csv",
+          "size": 1385
+        },
+        "xlsx": {
+          "name": "tr-teleferik-hatlari_TR.xlsx",
+          "size": 7732
         }
       }
     },
