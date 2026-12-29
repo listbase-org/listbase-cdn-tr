@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-29T02:18:35.038Z",
-  "total_datasets": 709,
-  "total_records": 621485,
+  "generated": "2026-12-29T02:18:55.612Z",
+  "total_datasets": 710,
+  "total_records": 621527,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "geography",
@@ -7530,6 +7530,29 @@
         "xlsx": {
           "name": "tr-turk-mutfagi-yemekleri_TR.xlsx",
           "size": 10728
+        }
+      }
+    },
+    {
+      "id": "tr-turk-mutfagindaki-ekmekler",
+      "name": "Türk mutfağındaki ekmekler",
+      "category": "food",
+      "record_count": 42,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Kategori:T%C3%BCrk_mutfa%C4%9F%C4%B1ndaki_ekmekler",
+      "updated": "2026-12",
+      "size": 7918,
+      "files": {
+        "csv": {
+          "name": "tr-turk-mutfagindaki-ekmekler_TR.csv",
+          "size": 4464
+        },
+        "xlsx": {
+          "name": "tr-turk-mutfagindaki-ekmekler_TR.xlsx",
+          "size": 8940
         }
       }
     },
