@@ -1,0 +1,646 @@
+{
+  "id": "tr-herbaryumlar",
+  "name": "Türkiye'deki herbaryumlar",
+  "title": "Türkiye'deki herbaryumlar",
+  "description": "Türkiye'deki herbaryumların örnek sayıları, kodları, bağlı oldukları kurumlar, bulundukları iller ve durumları.",
+  "category": "science",
+  "source": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye'deki_herbaryumlar_listesi",
+  "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye'deki_herbaryumlar_listesi",
+  "updated": "2026-12",
+  "record_count": 65,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "specimen_count",
+      "label": "Specimen Count",
+      "type": "number"
+    },
+    {
+      "key": "code",
+      "label": "Code",
+      "type": "string"
+    },
+    {
+      "key": "institution",
+      "label": "Institution",
+      "type": "string"
+    },
+    {
+      "key": "province",
+      "label": "Province",
+      "type": "string"
+    },
+    {
+      "key": "opened",
+      "label": "Opened",
+      "type": "number"
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Kırıkkale Üniversitesi Fen Edebiyat Fakültesi Herbaryumu",
+      "specimen_count": "10.000",
+      "code": "ADO",
+      "institution": "Kırıkkale Üniversitesi",
+      "province": "Kırıkkale",
+      "opened": "2000",
+      "status": "Aktif"
+    },
+    {
+      "name": "Ankara Üniversitesi Eczacılık Fakültesi Herbaryumu",
+      "specimen_count": "25.000",
+      "code": "AEF",
+      "institution": "Ankara Üniversitesi",
+      "province": "Ankara",
+      "opened": "1978",
+      "status": "Aktif"
+    },
+    {
+      "name": "Abant İzzet Baysal Üniversitesi Herbaryumu",
+      "specimen_count": "14.300",
+      "code": "AIBU",
+      "institution": "Abant İzzet Baysal Üniversitesi",
+      "province": "Bolu",
+      "opened": "1994",
+      "status": "Aktif"
+    },
+    {
+      "name": "Akdeniz Üniversitesi Eğitim Fakültesi Herbaryumu",
+      "specimen_count": "2.218",
+      "code": "AKDE",
+      "institution": "Akdeniz Üniversitesi",
+      "province": "Antalya",
+      "opened": "2019",
+      "status": "Aktif"
+    },
+    {
+      "name": "Akdeniz Üniversitesi Herbaryumu",
+      "specimen_count": "5.400",
+      "code": "AKDU",
+      "institution": "Akdeniz Üniversitesi",
+      "province": "Antalya",
+      "opened": "2011",
+      "status": "Aktif"
+    },
+    {
+      "name": "Aksaray Üniversitesi Herbaryumu",
+      "specimen_count": "5.000",
+      "code": "AKSU",
+      "institution": "Aksaray Üniversitesi",
+      "province": "Aksaray",
+      "opened": "2006",
+      "status": "Aktif"
+    },
+    {
+      "name": "Anadolu Üniversitesi Fen Fakültesi Herbaryumu",
+      "specimen_count": "19.525",
+      "code": "ANES",
+      "institution": "Anadolu Üniversitesi",
+      "province": "Eskişehir",
+      "opened": "1994",
+      "status": "Aktif"
+    },
+    {
+      "name": "Ankara Üniversitesi Fen Fakültesi Herbaryumu",
+      "specimen_count": "200.000",
+      "code": "ANK",
+      "institution": "Ankara Üniversitesi",
+      "province": "Ankara",
+      "opened": "1933",
+      "status": "Aktif"
+    },
+    {
+      "name": "İç Anadolu Ormancılık Araştırma Enstitüsü Herbaryumu",
+      "specimen_count": "5.830",
+      "code": "ANKO",
+      "institution": "Orman Genel Müdürlüğü",
+      "province": "Ankara",
+      "opened": "1959",
+      "status": "Aktif"
+    },
+    {
+      "name": "Artvin Çoruh Üniversitesi Herbaryumu",
+      "specimen_count": "30.000",
+      "code": "ARTH",
+      "institution": "Çoruh Üniversitesi",
+      "province": "Artvin",
+      "opened": "2013",
+      "status": "Aktif"
+    },
+    {
+      "name": "Atatürk Üniversitesi Fen Fakültesi Herbaryumu",
+      "specimen_count": "3.000",
+      "code": "ATA",
+      "institution": "Atatürk Üniversitesi",
+      "province": "Erzurum",
+      "opened": "1969",
+      "status": "Kapalı"
+    },
+    {
+      "name": "Adnan Menderes Üniversitesi Botanik Bahçesi ve / Herbaryum Uygulama ve Araştırma Merkezi",
+      "specimen_count": "10.120",
+      "code": "AYDN",
+      "institution": "Adnan Menderes Üniversitesi",
+      "province": "Aydın",
+      "opened": "1998",
+      "status": "Aktif"
+    },
+    {
+      "name": "Ankara İngiliz Arkeoloji Enstitüsü Herbaryumu",
+      "specimen_count": "6.000",
+      "code": "BIA",
+      "institution": "Ankara İngiliz Arkeoloji Enstitüsü",
+      "province": "Ankara",
+      "opened": "1970",
+      "status": "Aktif"
+    },
+    {
+      "name": "Bingöl Üniversitesi Herbaryumu",
+      "specimen_count": "11.597",
+      "code": "BIN",
+      "institution": "Bingöl Üniversitesi",
+      "province": "Bingöl",
+      "opened": "2022",
+      "status": "Aktif"
+    },
+    {
+      "name": "Uludağ Üniversitesi Fen Edebiyat Fakültesi Herbaryumu",
+      "specimen_count": "55.000",
+      "code": "BULU",
+      "institution": "Uludağ Üniversitesi",
+      "province": "Bursa",
+      "opened": "1984",
+      "status": "Aktif"
+    },
+    {
+      "name": "Çanakkale Botanik Bahçesi Herbaryumu",
+      "specimen_count": "25.000",
+      "code": "CBB",
+      "institution": "Onsekiz Mart Üniversitesi",
+      "province": "Çanakkale",
+      "opened": "2015",
+      "status": "Aktif"
+    },
+    {
+      "name": "Çanakkale Onsekiz Mart Üniversitesi Herbaryumu",
+      "specimen_count": "5.468",
+      "code": "CNH",
+      "institution": "Onsekiz Mart Üniversitesi",
+      "province": "Çanakkale",
+      "opened": "1999",
+      "status": "Bilinmiyor"
+    },
+    {
+      "name": "Çukurova Üniversitesi Eczacılık Fakültesi Herbaryumu",
+      "specimen_count": "2.000",
+      "code": "CUEF",
+      "institution": "Çukurova Üniversitesi",
+      "province": "Adana",
+      "opened": "2015",
+      "status": "Aktif"
+    },
+    {
+      "name": "Çukurova Üniversitesi Doğu Akdeniz Bölgesi Herbaryumu",
+      "specimen_count": "7.500",
+      "code": "CUFEFB",
+      "institution": "Çukurova Üniversitesi",
+      "province": "Adana",
+      "opened": "1983",
+      "status": "Aktif"
+    },
+    {
+      "name": "Cumhuriyet Üniversitesi Herbaryumu",
+      "specimen_count": "25.000",
+      "code": "CUFH",
+      "institution": "Cumhuriyet Üniversitesi",
+      "province": "Sivas",
+      "opened": "1983",
+      "status": "Aktif"
+    },
+    {
+      "name": "Dicle Üniversitesi Herbaryumu",
+      "specimen_count": "4.804",
+      "code": "DUF",
+      "institution": "Dicle Üniversitesi",
+      "province": "Diyarbakır",
+      "opened": "1974",
+      "status": "Aktif"
+    },
+    {
+      "name": "Düzce Üniversitesi Orman Fakültesi Herbaryumu",
+      "specimen_count": "10000",
+      "code": "DUOF",
+      "institution": "Düzce Üniversitesi",
+      "province": "Düzce",
+      "opened": "2009",
+      "status": "Aktif"
+    },
+    {
+      "name": "Dumlupınar Üniversitesi Herbaryumu",
+      "specimen_count": "11.000",
+      "code": "DUP",
+      "institution": "Dumlupınar Üniversitesi",
+      "province": "Kütahya",
+      "opened": "1992",
+      "status": "Aktif"
+    },
+    {
+      "name": "Erzincan Binali Yıldırım Üniversitesi Herbaryumu",
+      "specimen_count": "13.628",
+      "code": "EBYU",
+      "institution": "Erzincan Binali Yıldırım Üniversitesi",
+      "province": "Erzincan",
+      "opened": "2006",
+      "status": "Aktif"
+    },
+    {
+      "name": "Trakya Üniversitesi Fen Edebiyat Fakültesi Herbaryumu",
+      "specimen_count": "5.790",
+      "code": "EDTU",
+      "institution": "Trakya Üniversitesi",
+      "province": "Edirne",
+      "opened": "1983",
+      "status": "Aktif"
+    },
+    {
+      "name": "Ege Üniversitesi Fen Fakültesi Herbaryumu",
+      "specimen_count": "35.000",
+      "code": "EGE",
+      "institution": "Ege Üniversitesi",
+      "province": "İzmir",
+      "opened": "1964",
+      "status": "Aktif"
+    },
+    {
+      "name": "Erciyes Üniversitesi Herbaryumu",
+      "specimen_count": "7.308",
+      "code": "ERCH",
+      "institution": "Erciyes Üniversitesi",
+      "province": "Kayseri",
+      "opened": "1996",
+      "status": "Aktif"
+    },
+    {
+      "name": "Şeker Enstitüsü Herbaryumu",
+      "specimen_count": "725",
+      "code": "ESK",
+      "institution": "Ankara Şeker Fabrikası",
+      "province": "Ankara",
+      "opened": "1956",
+      "status": "Kapalı"
+    },
+    {
+      "name": "Anadolu Üniversitesi Herbaryumu",
+      "specimen_count": "13.983",
+      "code": "ESSE",
+      "institution": "Anadolu Üniversitesi",
+      "province": "Eskişehir",
+      "opened": "1979",
+      "status": "Aktif"
+    },
+    {
+      "name": "Fırat Üniversitesi Fen Fakültesi Herbaryumu",
+      "specimen_count": "6.750",
+      "code": "FUH",
+      "institution": "Fırat Üniversitesi",
+      "province": "Elazığ",
+      "opened": "1987",
+      "status": "Aktif"
+    },
+    {
+      "name": "Gazi Üniversitesi Herbaryumu",
+      "specimen_count": "30.929",
+      "code": "GAZI",
+      "institution": "Gazi Üniversitesi",
+      "province": "Ankara",
+      "opened": "1985",
+      "status": "Aktif"
+    },
+    {
+      "name": "Gaziosmanpaşa Üniversitesi Herbaryumu",
+      "specimen_count": "8.300",
+      "code": "GOPU",
+      "institution": "Gaziosmanpaşa Üniversitesi",
+      "province": "Tokat",
+      "opened": "Bilinmiyor",
+      "status": "Aktif"
+    },
+    {
+      "name": "Gül Herbaryumu",
+      "specimen_count": "25.000",
+      "code": "GUL",
+      "institution": "Süleyman Demirel Üniversitesi",
+      "province": "Isparta",
+      "opened": "2009",
+      "status": "Aktif"
+    },
+    {
+      "name": "Harran Üniversitesi Herbaryumu",
+      "specimen_count": "7.000",
+      "code": "HARRAN",
+      "institution": "Harran Üniversitesi",
+      "province": "Şanlıurfa",
+      "opened": "2017",
+      "status": "Aktif"
+    },
+    {
+      "name": "Hacettepe Üniversitesi Biyolojik Çeşitlilik / Araştırma ve Uygulama Merkezi Herbaryumu",
+      "specimen_count": "5.000",
+      "code": "HBH",
+      "institution": "Hacettepe Üniversitesi BIOM",
+      "province": "Ankara",
+      "opened": "2008",
+      "status": "Aktif"
+    },
+    {
+      "name": "Altınbaş Üniversitesi Eczacılık Fakültesi Herbaryumu",
+      "specimen_count": "500",
+      "code": "HERA",
+      "institution": "Altınbaş Üniversitesi",
+      "province": "İstanbul",
+      "opened": "2018",
+      "status": "Aktif"
+    },
+    {
+      "name": "Hacettepe Üniversitesi Herbaryumu",
+      "specimen_count": "42.000",
+      "code": "HUB",
+      "institution": "Hacettepe Üniversitesi",
+      "province": "Ankara",
+      "opened": "1977",
+      "status": "Aktif"
+    },
+    {
+      "name": "Hacettepe Üniversitesi Eczacılık Fakültesi Herbaryumu",
+      "specimen_count": "6.000",
+      "code": "HUEF",
+      "institution": "Hacettepe Üniversitesi",
+      "province": "Ankara",
+      "opened": "1975",
+      "status": "Aktif"
+    },
+    {
+      "name": "İnönü Üniversitesi Herbaryumu",
+      "specimen_count": "8.000",
+      "code": "INU",
+      "institution": "İnönü Üniversitesi",
+      "province": "Malatya",
+      "opened": "2008",
+      "status": "Aktif"
+    },
+    {
+      "name": "İstanbul Üniversitesi Eczacılık Fakültesi Herbaryumu",
+      "specimen_count": "90.000",
+      "code": "ISTE",
+      "institution": "İstanbul Üniversitesi",
+      "province": "İstanbul",
+      "opened": "1956",
+      "status": "Aktif"
+    },
+    {
+      "name": "İstanbul Üniversitesi Fen Fakültesi Herbaryumu",
+      "specimen_count": "40.000",
+      "code": "ISTF",
+      "institution": "İstanbul Üniversitesi",
+      "province": "İstanbul",
+      "opened": "1956",
+      "status": "Aktif"
+    },
+    {
+      "name": "İstanbul Üniversitesi Orman Fakültesi Herbaryumu",
+      "specimen_count": "41.500",
+      "code": "ISTO",
+      "institution": "İstanbul Üniversitesi",
+      "province": "İstanbul",
+      "opened": "1956",
+      "status": "Aktif"
+    },
+    {
+      "name": "Aegean Agricultural Research Institute Herbaryumu",
+      "specimen_count": "21.500",
+      "code": "IZ",
+      "institution": "Ege Tarımsal Araştırmalar Enstitüsü",
+      "province": "İzmir",
+      "opened": "1964",
+      "status": "Aktif"
+    },
+    {
+      "name": "Ege Üniversitesi Eczacılık Fakültesi Herbaryumu",
+      "specimen_count": "6.051",
+      "code": "IZEF",
+      "institution": "Ege Üniversitesi",
+      "province": "İzmir",
+      "opened": "1990",
+      "status": "Kapalı"
+    },
+    {
+      "name": "Kahramanmaraş Sütçü İmam Herbaryumu",
+      "specimen_count": "2.500",
+      "code": "KASOF",
+      "institution": "Kahramanmaraş Sütçü İmam Üniversitesi",
+      "province": "Kahramanmaraş",
+      "opened": "2011",
+      "status": "Aktif"
+    },
+    {
+      "name": "Karadeniz Teknik Üniversitesi Herbaryumu",
+      "specimen_count": "23.240",
+      "code": "KATO",
+      "institution": "Karadeniz Teknik Üniversitesi",
+      "province": "Trabzon",
+      "opened": "1973",
+      "status": "Aktif"
+    },
+    {
+      "name": "Selçuk Üniversitesi Fen Fakültesi Herbaryumu",
+      "specimen_count": "24.000",
+      "code": "KNYA",
+      "institution": "Selçuk Üniversitesi",
+      "province": "Konya",
+      "opened": "1975",
+      "status": "Aktif"
+    },
+    {
+      "name": "Marmara Üniversitesi Eczacılık Fakültesi Herbaryumu",
+      "specimen_count": "16.575",
+      "code": "MARE",
+      "institution": "Marmara Üniversitesi",
+      "province": "İstanbul",
+      "opened": "1985",
+      "status": "Aktif"
+    },
+    {
+      "name": "Mersin Üniversitesi Herbaryumu",
+      "specimen_count": "7.810",
+      "code": "MERA",
+      "institution": "Mersin Üniversitesi",
+      "province": "Mersin",
+      "opened": "1996",
+      "status": "Aktif"
+    },
+    {
+      "name": "Bitki Sağlığı Kliniği Uygulama ve Araştırma Merkezi Herbaryumu",
+      "specimen_count": "250",
+      "code": "MKUBK",
+      "institution": "Hatay Mustafa Kemal Üniversitesi",
+      "province": "Hatay",
+      "opened": "2020",
+      "status": "Aktif"
+    },
+    {
+      "name": "Marmara Üniversitesi Herbaryumu",
+      "specimen_count": "19.984",
+      "code": "MUFE",
+      "institution": "Marmara Üniversitesi",
+      "province": "İstanbul",
+      "opened": "1984",
+      "status": "Aktif"
+    },
+    {
+      "name": "Tekirdağ Namık Kemal Üniversitesi Herbaryumu",
+      "specimen_count": "6.000",
+      "code": "NAKU",
+      "institution": "Namık Kemal Üniversitesi",
+      "province": "Tekirdağ",
+      "opened": "2012",
+      "status": "Aktif"
+    },
+    {
+      "name": "Nezahat Gökyiğit Botanik Bahçesi Herbaryumu",
+      "specimen_count": "8.500",
+      "code": "NGBB",
+      "institution": "Ali Nihat Gökyiğit Vakfı",
+      "province": "İstanbul",
+      "opened": "2010",
+      "status": "Aktif"
+    },
+    {
+      "name": "Ondokuz Mayıs Üniversitesi Herbaryumu",
+      "specimen_count": "7.500",
+      "code": "OMUB",
+      "institution": "Ondokuz Mayıs Üniversitesi",
+      "province": "Samsun",
+      "opened": "1985",
+      "status": "Aktif"
+    },
+    {
+      "name": "Pamukkale Üniversitesi Herbaryumu",
+      "specimen_count": "5.000",
+      "code": "PAMUH",
+      "institution": "Pamukkale Üniversitesi",
+      "province": "Denizli",
+      "opened": "2008",
+      "status": "Aktif"
+    },
+    {
+      "name": "Sakarya Üniversitesi Herbaryumu",
+      "specimen_count": "11.200",
+      "code": "SAKU",
+      "institution": "Sakarya Üniversitesi",
+      "province": "Sakarya",
+      "opened": "2007",
+      "status": "Aktif"
+    },
+    {
+      "name": "Siirt Üniversitesi Herbaryumu",
+      "specimen_count": "2.000",
+      "code": "SIIRT",
+      "institution": "Siirt Üniversitesi",
+      "province": "Siirt",
+      "opened": "2015",
+      "status": "Aktif"
+    },
+    {
+      "name": "Siirt Üniversitesi Flora ve Fauna Merkezi Herbaryumu",
+      "specimen_count": "2.000",
+      "code": "SUFAF",
+      "institution": "Siirt Üniversitesi",
+      "province": "Siirt",
+      "opened": "2015",
+      "status": "Aktif"
+    },
+    {
+      "name": "Türkiye Milli Botanik Bahçesi Herbaryumu",
+      "specimen_count": "1.350",
+      "code": "TC",
+      "institution": "TC Tarım ve Orman Bakanlığı",
+      "province": "Ankara",
+      "opened": "2020",
+      "status": "Aktif"
+    },
+    {
+      "name": "Gaziantep Üniversitesi Herbaryumu",
+      "specimen_count": "1",
+      "code": "TRGFGA",
+      "institution": "Gaziantep Üniversitesi",
+      "province": "Gaziantep",
+      "opened": "2022",
+      "status": "Aktif"
+    },
+    {
+      "name": "Zeytincilik Araştırma Enstitüsü Müdürlüğü Herbaryumu",
+      "specimen_count": "1",
+      "code": "TRZYNT",
+      "institution": "TC Tarım ve Orman Bakanlığı",
+      "province": "İzmir",
+      "opened": "2022",
+      "status": "Aktif"
+    },
+    {
+      "name": "Yüzüncü Yıl Üniversitesi Herbaryumu",
+      "specimen_count": "23.500",
+      "code": "VANF",
+      "institution": "Yüzüncü Yıl Üniversitesi",
+      "province": "Van",
+      "opened": "1982",
+      "status": "Aktif"
+    },
+    {
+      "name": "Van Gölü Havzası Sanal Herbaryumu",
+      "specimen_count": "22.996",
+      "code": "VHLV",
+      "institution": "Yüzüncü Yıl Üniversitesi",
+      "province": "Van",
+      "opened": "1982",
+      "status": "Aktif"
+    },
+    {
+      "name": "Yüzüncü Yıl Üniversitesi Eczacılık Fakültesi Herbaryumu",
+      "specimen_count": "1.200",
+      "code": "VPH",
+      "institution": "Yüzüncü Yıl Üniversitesi",
+      "province": "Van",
+      "opened": "2015",
+      "status": "Aktif"
+    },
+    {
+      "name": "Bülent Ecevit Üniversitesi Bryofit Herbaryumu",
+      "specimen_count": "10.500",
+      "code": "ZNG",
+      "institution": "Bülent Ecevit Üniversitesi",
+      "province": "Zonguldak",
+      "opened": "2009",
+      "status": "Aktif"
+    }
+  ],
+  "meta": {
+    "title": "Türkiye'deki herbaryumlar - Free Download",
+    "description": "Türkiye'deki herbaryumların örnek sayıları, kodları, bağlı oldukları kurumlar, bulundukları iller ve durumları. Contains 65 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Türkiye'deki herbaryumlar | ListBase",
+    "seo_description": "Download Türkiye'deki herbaryumlar — 65 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 65 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tr.wikipedia.org/wiki/T%C3%BCrkiye'deki_herbaryumlar_listesi"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-28T02:36:54.114Z",
-  "total_datasets": 708,
-  "total_records": 621420,
+  "generated": "2026-12-29T02:18:35.038Z",
+  "total_datasets": 709,
+  "total_records": 621485,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "society",
@@ -16292,6 +16292,34 @@
         "xlsx": {
           "name": "tr-gozlemevleri_TR.xlsx",
           "size": 7612
+        }
+      }
+    },
+    {
+      "id": "tr-herbaryumlar",
+      "name": "Türkiye'deki herbaryumlar",
+      "category": "science",
+      "record_count": 65,
+      "columns": [
+        "name",
+        "specimen_count",
+        "code",
+        "institution",
+        "province",
+        "opened",
+        "status"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye'deki_herbaryumlar_listesi",
+      "updated": "2026-12",
+      "size": 18615,
+      "files": {
+        "csv": {
+          "name": "tr-herbaryumlar_TR.csv",
+          "size": 7634
+        },
+        "xlsx": {
+          "name": "tr-herbaryumlar_TR.xlsx",
+          "size": 10744
         }
       }
     },
