@@ -1,0 +1,336 @@
+{
+  "id": "tr-osmanli-alfabesi-harfleri",
+  "name": "Osmanlı alfabesinin harfleri",
+  "title": "Osmanlı alfabesinin harfleri",
+  "description": "Osmanlı Türkçesinde kullanılan alfabenin harfleri, kelime içindeki yazılış biçimleri, adları ve günümüz Türkçesindeki karşılıkları.",
+  "category": "language",
+  "source": "https://tr.wikipedia.org/wiki/Osmanl%C4%B1_alfabesi",
+  "source_url": "https://tr.wikipedia.org/wiki/Osmanl%C4%B1_alfabesi",
+  "updated": "2026-12",
+  "record_count": 35,
+  "columns": [
+    {
+      "key": "isolated",
+      "label": "Isolated",
+      "type": "string"
+    },
+    {
+      "key": "final",
+      "label": "Final",
+      "type": "string"
+    },
+    {
+      "key": "medial",
+      "label": "Medial",
+      "type": "string"
+    },
+    {
+      "key": "initial",
+      "label": "Initial",
+      "type": "string"
+    },
+    {
+      "key": "letter_name",
+      "label": "Letter Name",
+      "type": "string"
+    },
+    {
+      "key": "modern_turkish",
+      "label": "Modern Turkish",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "isolated": "ﺍ",
+      "final": "ﺎ",
+      "medial": "ﺎ",
+      "initial": "ﺍ",
+      "letter_name": "elif",
+      "modern_turkish": "a, e, â"
+    },
+    {
+      "isolated": "ﺀ",
+      "final": "ﺀ",
+      "medial": "ﺀ",
+      "initial": "ﺀ",
+      "letter_name": "hemze",
+      "modern_turkish": "', a, e, i, u, ü"
+    },
+    {
+      "isolated": "ﺏ",
+      "final": "ﺐ",
+      "medial": "ﺒ",
+      "initial": "ﺑ",
+      "letter_name": "be",
+      "modern_turkish": "b"
+    },
+    {
+      "isolated": "ﭖ",
+      "final": "ﭗ",
+      "medial": "ﭙ",
+      "initial": "ﭘ",
+      "letter_name": "pe",
+      "modern_turkish": "p"
+    },
+    {
+      "isolated": "ﺕ",
+      "final": "ﺖ",
+      "medial": "ﺘ",
+      "initial": "ﺗ",
+      "letter_name": "te",
+      "modern_turkish": "t"
+    },
+    {
+      "isolated": "ﺙ",
+      "final": "ﺚ",
+      "medial": "ﺜ",
+      "initial": "ﺛ",
+      "letter_name": "se",
+      "modern_turkish": "s"
+    },
+    {
+      "isolated": "ﺝ",
+      "final": "ﺞ",
+      "medial": "ﺠ",
+      "initial": "ﺟ",
+      "letter_name": "cim",
+      "modern_turkish": "c"
+    },
+    {
+      "isolated": "ﭺ",
+      "final": "ﭻ",
+      "medial": "ﭽ",
+      "initial": "ﭼ",
+      "letter_name": "çim",
+      "modern_turkish": "ç"
+    },
+    {
+      "isolated": "ﺡ",
+      "final": "ﺢ",
+      "medial": "ﺤ",
+      "initial": "ﺣ",
+      "letter_name": "ha",
+      "modern_turkish": "h"
+    },
+    {
+      "isolated": "ﺥ",
+      "final": "ﺦ",
+      "medial": "ﺨ",
+      "initial": "ﺧ",
+      "letter_name": "hı",
+      "modern_turkish": "h"
+    },
+    {
+      "isolated": "ﺩ",
+      "final": "ﺪ",
+      "medial": "ﺪ",
+      "initial": "ﺪ",
+      "letter_name": "dal",
+      "modern_turkish": "d"
+    },
+    {
+      "isolated": "ﺫ",
+      "final": "ﺬ",
+      "medial": "ﺬ",
+      "initial": "ﺬ",
+      "letter_name": "zel",
+      "modern_turkish": "z"
+    },
+    {
+      "isolated": "ﺭ",
+      "final": "ﺮ",
+      "medial": "ﺮ",
+      "initial": "ﺮ",
+      "letter_name": "re",
+      "modern_turkish": "r"
+    },
+    {
+      "isolated": "ﺯ",
+      "final": "ﺰ",
+      "medial": "ﺰ",
+      "initial": "ﺰ",
+      "letter_name": "ze",
+      "modern_turkish": "z"
+    },
+    {
+      "isolated": "ﮊ",
+      "final": "ﮋ",
+      "medial": "ﮋ",
+      "initial": "ﮋ",
+      "letter_name": "je",
+      "modern_turkish": "j"
+    },
+    {
+      "isolated": "ﺱ",
+      "final": "ﺲ",
+      "medial": "ﺴ",
+      "initial": "ﺳ",
+      "letter_name": "sin",
+      "modern_turkish": "s"
+    },
+    {
+      "isolated": "ﺵ",
+      "final": "ﺶ",
+      "medial": "ﺸ",
+      "initial": "ﺷ",
+      "letter_name": "şın",
+      "modern_turkish": "ş"
+    },
+    {
+      "isolated": "ﺹ",
+      "final": "ﺺ",
+      "medial": "ﺼ",
+      "initial": "ﺻ",
+      "letter_name": "sat, sad",
+      "modern_turkish": "s"
+    },
+    {
+      "isolated": "ﺽ",
+      "final": "ﺾ",
+      "medial": "ﻀ",
+      "initial": "ﺿ",
+      "letter_name": "dat, dad",
+      "modern_turkish": "d, z"
+    },
+    {
+      "isolated": "ﻁ",
+      "final": "ﻂ",
+      "medial": "ﻄ",
+      "initial": "ﻃ",
+      "letter_name": "tı",
+      "modern_turkish": "t"
+    },
+    {
+      "isolated": "ﻅ",
+      "final": "ﻆ",
+      "medial": "ﻈ",
+      "initial": "ﻇ",
+      "letter_name": "zı",
+      "modern_turkish": "z"
+    },
+    {
+      "isolated": "ﻉ",
+      "final": "ﻊ",
+      "medial": "ﻌ",
+      "initial": "ﻋ",
+      "letter_name": "ayın",
+      "modern_turkish": "'a, h"
+    },
+    {
+      "isolated": "ﻍ",
+      "final": "ﻎ",
+      "medial": "ﻐ",
+      "initial": "ﻏ",
+      "letter_name": "gayın",
+      "modern_turkish": "g, ğ"
+    },
+    {
+      "isolated": "ﻑ",
+      "final": "ﻒ",
+      "medial": "ﻔ",
+      "initial": "ﻓ",
+      "letter_name": "fe",
+      "modern_turkish": "f"
+    },
+    {
+      "isolated": "ﻕ",
+      "final": "ﻖ",
+      "medial": "ﻘ",
+      "initial": "ﻗ",
+      "letter_name": "kaf",
+      "modern_turkish": "k"
+    },
+    {
+      "isolated": "ﻙ",
+      "final": "ﻚ",
+      "medial": "ﻜ",
+      "initial": "ﻛ",
+      "letter_name": "kef",
+      "modern_turkish": "k, g, ğ, n, y"
+    },
+    {
+      "isolated": "ﮒ",
+      "final": "ﮓ",
+      "medial": "ﮕ",
+      "initial": "ﮔ",
+      "letter_name": "gef",
+      "modern_turkish": "g, ğ"
+    },
+    {
+      "isolated": "ﯓ",
+      "final": "ﯔ",
+      "medial": "ﯖ",
+      "initial": "ﯕ",
+      "letter_name": "nef, sağır kef, nazal ne",
+      "modern_turkish": "n"
+    },
+    {
+      "isolated": "ﻝ",
+      "final": "ﻞ",
+      "medial": "ﻠ",
+      "initial": "ﻟ",
+      "letter_name": "lam",
+      "modern_turkish": "l"
+    },
+    {
+      "isolated": "ﻡ",
+      "final": "ﻢ",
+      "medial": "ﻤ",
+      "initial": "ﻣ",
+      "letter_name": "mim",
+      "modern_turkish": "m"
+    },
+    {
+      "isolated": "ﻥ",
+      "final": "ﻦ",
+      "medial": "ﻨ",
+      "initial": "ﻧ",
+      "letter_name": "nun",
+      "modern_turkish": "n"
+    },
+    {
+      "isolated": "ﻭ",
+      "final": "ﻮ",
+      "medial": "ﻭ",
+      "initial": "ﻭ",
+      "letter_name": "vav",
+      "modern_turkish": "v, o, ö, u, ü, û"
+    },
+    {
+      "isolated": "ﻩ",
+      "final": "ﻪ",
+      "medial": "ﻬ",
+      "initial": "ﻫ",
+      "letter_name": "he",
+      "modern_turkish": "h, e, a"
+    },
+    {
+      "isolated": "ﻻ",
+      "final": "ﻼ",
+      "medial": "ﻼ",
+      "initial": "ﻻ",
+      "letter_name": "lamelif",
+      "modern_turkish": "la"
+    },
+    {
+      "isolated": "ﻯ",
+      "final": "ﻰ",
+      "medial": "ﻴ",
+      "initial": "ﻳ",
+      "letter_name": "ye",
+      "modern_turkish": "y, ı, i, î"
+    }
+  ],
+  "meta": {
+    "title": "Osmanlı alfabesinin harfleri - Free Download",
+    "description": "Osmanlı Türkçesinde kullanılan alfabenin harfleri, kelime içindeki yazılış biçimleri, adları ve günümüz Türkçesindeki karşılıkları. Contains 35 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Osmanlı alfabesinin harfleri | ListBase",
+    "seo_description": "Download Osmanlı alfabesinin harfleri — 35 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 35 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tr.wikipedia.org/wiki/Osmanl%C4%B1_alfabesi"
+    ]
+  }
+}

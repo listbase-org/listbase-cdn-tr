@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-29T02:18:55.612Z",
-  "total_datasets": 710,
-  "total_records": 621527,
+  "generated": "2026-12-29T02:19:07.278Z",
+  "total_datasets": 711,
+  "total_records": 621562,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "law",
@@ -13526,6 +13526,33 @@
         "xlsx": {
           "name": "tr-fransizca-kokenli-sozcukler-turkce-karsiliklari_TR.xlsx",
           "size": 17973
+        }
+      }
+    },
+    {
+      "id": "tr-osmanli-alfabesi-harfleri",
+      "name": "Osmanlı alfabesinin harfleri",
+      "category": "language",
+      "record_count": 35,
+      "columns": [
+        "isolated",
+        "final",
+        "medial",
+        "initial",
+        "letter_name",
+        "modern_turkish"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Osmanl%C4%B1_alfabesi",
+      "updated": "2026-12",
+      "size": 7616,
+      "files": {
+        "csv": {
+          "name": "tr-osmanli-alfabesi-harfleri_TR.csv",
+          "size": 1387
+        },
+        "xlsx": {
+          "name": "tr-osmanli-alfabesi-harfleri_TR.xlsx",
+          "size": 8348
         }
       }
     },
