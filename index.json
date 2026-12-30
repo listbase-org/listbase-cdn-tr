@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-30T02:23:07.134Z",
-  "total_datasets": 712,
-  "total_records": 621572,
+  "generated": "2026-12-30T02:23:16.250Z",
+  "total_datasets": 713,
+  "total_records": 621578,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "geography",
@@ -7492,6 +7492,32 @@
         "xlsx": {
           "name": "tr-sanliurfa-mutfagi-yemekleri_TR.xlsx",
           "size": 7704
+        }
+      }
+    },
+    {
+      "id": "tr-sarap-tuketimi-ihracat-ithalat",
+      "name": "Türkiye şarap tüketimi, ihracatı ve ithalatı (2010–2023)",
+      "category": "food",
+      "record_count": 6,
+      "columns": [
+        "year",
+        "domestic_supply_litres",
+        "exports_litres",
+        "imports_litres",
+        "notes"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/T%C3%BCrk_%C5%9Farab%C4%B1",
+      "updated": "2026-12",
+      "size": 3096,
+      "files": {
+        "csv": {
+          "name": "tr-sarap-tuketimi-ihracat-ithalat_TR.csv",
+          "size": 559
+        },
+        "xlsx": {
+          "name": "tr-sarap-tuketimi-ihracat-ithalat_TR.xlsx",
+          "size": 7128
         }
       }
     },

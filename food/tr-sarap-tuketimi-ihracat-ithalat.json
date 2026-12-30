@@ -1,0 +1,93 @@
+{
+  "id": "tr-sarap-tuketimi-ihracat-ithalat",
+  "name": "Türkiye şarap tüketimi, ihracatı ve ithalatı (2010–2023)",
+  "title": "Türkiye şarap tüketimi, ihracatı ve ithalatı (2010–2023)",
+  "description": "Türkiye'de seçilmiş yıllarda litre cinsinden iç piyasaya arz edilen, ihraç edilen ve ithal edilen şarap miktarları.",
+  "category": "food",
+  "source": "https://tr.wikipedia.org/wiki/T%C3%BCrk_%C5%9Farab%C4%B1",
+  "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrk_%C5%9Farab%C4%B1",
+  "updated": "2026-12",
+  "record_count": 6,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "domestic_supply_litres",
+      "label": "Domestic Supply Litres",
+      "type": "string"
+    },
+    {
+      "key": "exports_litres",
+      "label": "Exports Litres",
+      "type": "string"
+    },
+    {
+      "key": "imports_litres",
+      "label": "Imports Litres",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": "2010",
+      "domestic_supply_litres": "55.456.000",
+      "exports_litres": "3.466.000",
+      "imports_litres": "1.800.000",
+      "notes": "İhracatta hacimsel zirve yılları"
+    },
+    {
+      "year": "2015",
+      "domestic_supply_litres": "63.200.000",
+      "exports_litres": "2.800.000",
+      "imports_litres": "2.100.000",
+      "notes": "Butik üreticilerin artışı"
+    },
+    {
+      "year": "2018",
+      "domestic_supply_litres": "66.500.000",
+      "exports_litres": "2.950.000",
+      "imports_litres": "2.300.000",
+      "notes": "Turizmde toparlanma süreci"
+    },
+    {
+      "year": "2020",
+      "domestic_supply_litres": "71.200.000",
+      "exports_litres": "2.200.000",
+      "imports_litres": "1.500.000",
+      "notes": "Pandemi etkisi (Ev tüketimi artışı)"
+    },
+    {
+      "year": "2022",
+      "domestic_supply_litres": "78.400.000",
+      "exports_litres": "3.100.000",
+      "imports_litres": "2.200.000",
+      "notes": "Turizm rekoru ve restoran tüketimi"
+    },
+    {
+      "year": "2023",
+      "domestic_supply_litres": "82.000.000 (Tahmini)",
+      "exports_litres": "3.250.000",
+      "imports_litres": "2.400.000",
+      "notes": "Sektörün büyüme trendi"
+    }
+  ],
+  "meta": {
+    "title": "Türkiye şarap tüketimi, ihracatı ve ithalatı (2010–2023) - Free Download",
+    "description": "Türkiye'de seçilmiş yıllarda litre cinsinden iç piyasaya arz edilen, ihraç edilen ve ithal edilen şarap miktarları. Contains 6 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Türkiye şarap tüketimi, ihracatı ve ithalatı (2010–2023) | ListBase",
+    "seo_description": "Download Türkiye şarap tüketimi, ihracatı ve ithalatı (2010–2023) — 6 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 6 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tr.wikipedia.org/wiki/T%C3%BCrk_%C5%9Farab%C4%B1"
+    ]
+  }
+}
