@@ -1,12 +1,12 @@
 {
   "lang": "tr",
-  "generated": "2026-12-29T02:19:07.278Z",
-  "total_datasets": 711,
-  "total_records": 621562,
+  "generated": "2026-12-30T02:23:07.134Z",
+  "total_datasets": 712,
+  "total_records": 621572,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "culture",
@@ -270,6 +270,36 @@
         "xlsx": {
           "name": "tr-koyun-irklari_TR.xlsx",
           "size": 7123
+        }
+      }
+    },
+    {
+      "id": "tr-su-urunleri-uretimi-2002-2011",
+      "name": "Türkiye su ürünleri üretimi (2002–2011)",
+      "category": "agriculture",
+      "record_count": 10,
+      "columns": [
+        "year",
+        "marine_catch",
+        "marine_catch_percent",
+        "inland_catch",
+        "inland_catch_percent",
+        "aquaculture",
+        "aquaculture_percent",
+        "total",
+        "consumption_per_capita_kg"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_bal%C4%B1k%C3%A7%C4%B1l%C4%B1k",
+      "updated": "2026-12",
+      "size": 5417,
+      "files": {
+        "csv": {
+          "name": "tr-su-urunleri-uretimi-2002-2011_TR.csv",
+          "size": 873
+        },
+        "xlsx": {
+          "name": "tr-su-urunleri-uretimi-2002-2011_TR.xlsx",
+          "size": 7578
         }
       }
     },
