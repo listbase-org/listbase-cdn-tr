@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-30T02:23:16.250Z",
-  "total_datasets": 713,
-  "total_records": 621578,
+  "generated": "2026-12-30T02:23:24.289Z",
+  "total_datasets": 714,
+  "total_records": 621584,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "food",
@@ -7243,6 +7243,30 @@
         "xlsx": {
           "name": "tr-merkez-bankasi-baskanlari_TR.xlsx",
           "size": 7992
+        }
+      }
+    },
+    {
+      "id": "tr-merkez-bankasi-para-politikasi-kurulu",
+      "name": "TCMB Para Politikası Kurulu üyeleri",
+      "category": "finance",
+      "record_count": 6,
+      "columns": [
+        "name",
+        "position",
+        "start_date"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_Cumhuriyet_Merkez_Bankas%C4%B1",
+      "updated": "2026-12",
+      "size": 2354,
+      "files": {
+        "csv": {
+          "name": "tr-merkez-bankasi-para-politikasi-kurulu_TR.csv",
+          "size": 439
+        },
+        "xlsx": {
+          "name": "tr-merkez-bankasi-para-politikasi-kurulu_TR.xlsx",
+          "size": 6978
         }
       }
     },
