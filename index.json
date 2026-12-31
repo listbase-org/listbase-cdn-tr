@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-31T02:26:35.584Z",
-  "total_datasets": 716,
-  "total_records": 621630,
+  "generated": "2026-12-31T02:26:47.324Z",
+  "total_datasets": 717,
+  "total_records": 621642,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tourism",
@@ -17775,6 +17775,33 @@
         "xlsx": {
           "name": "tr-hicri-takvim-aylari_TR.xlsx",
           "size": 7541
+        }
+      }
+    },
+    {
+      "id": "tr-kapadokya-takvimi-aylari",
+      "name": "Kapadokya takviminin ayları",
+      "category": "time",
+      "record_count": 12,
+      "columns": [
+        "month_number",
+        "cappadocian_name",
+        "younger_avestan",
+        "early_middle_persian",
+        "middle_persian_pahlavi",
+        "new_persian"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Kapadokya_takvimi",
+      "updated": "2026-12",
+      "size": 4699,
+      "files": {
+        "csv": {
+          "name": "tr-kapadokya-takvimi-aylari_TR.csv",
+          "size": 924
+        },
+        "xlsx": {
+          "name": "tr-kapadokya-takvimi-aylari_TR.xlsx",
+          "size": 7603
         }
       }
     },
