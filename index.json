@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-30T02:23:24.289Z",
-  "total_datasets": 714,
-  "total_records": 621584,
+  "generated": "2026-12-31T02:26:22.960Z",
+  "total_datasets": 715,
+  "total_records": 621613,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "politics",
@@ -14391,6 +14391,29 @@
         "xlsx": {
           "name": "tr-turk-muzigi-usulleri_TR.xlsx",
           "size": 7650
+        }
+      }
+    },
+    {
+      "id": "tr-turk-muzik-aletleri",
+      "name": "Türk müzik aletleri",
+      "category": "music",
+      "record_count": 29,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Kategori:Türk_müzik_aletleri",
+      "updated": "2026-12",
+      "size": 6266,
+      "files": {
+        "csv": {
+          "name": "tr-turk-muzik-aletleri_TR.csv",
+          "size": 3591
+        },
+        "xlsx": {
+          "name": "tr-turk-muzik-aletleri_TR.xlsx",
+          "size": 8651
         }
       }
     },
