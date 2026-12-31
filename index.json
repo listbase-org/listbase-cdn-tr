@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-31T02:26:22.960Z",
-  "total_datasets": 715,
-  "total_records": 621613,
+  "generated": "2026-12-31T02:26:35.584Z",
+  "total_datasets": 716,
+  "total_records": 621630,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "economy",
@@ -736,6 +736,29 @@
         "xlsx": {
           "name": "tr-somut-olmayan-kulturel-miras_TR.xlsx",
           "size": 8305
+        }
+      }
+    },
+    {
+      "id": "tr-turkiyedeki-tarihi-hamamlar",
+      "name": "Türkiye'deki hamamlar",
+      "category": "culture",
+      "record_count": 17,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Kategori:Türkiye'deki_hamamlar",
+      "updated": "2026-12",
+      "size": 4003,
+      "files": {
+        "csv": {
+          "name": "tr-turkiyedeki-tarihi-hamamlar_TR.csv",
+          "size": 1890
+        },
+        "xlsx": {
+          "name": "tr-turkiyedeki-tarihi-hamamlar_TR.xlsx",
+          "size": 7611
         }
       }
     },
