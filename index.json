@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2026-12-31T02:26:47.324Z",
-  "total_datasets": 717,
-  "total_records": 621642,
+  "generated": "2027-01-01T02:26:19.970Z",
+  "total_datasets": 718,
+  "total_records": 621670,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "language",
@@ -13076,6 +13076,30 @@
         "xlsx": {
           "name": "tr-anadolu-selcuklu-sultanlari_TR.xlsx",
           "size": 9066
+        }
+      }
+    },
+    {
+      "id": "tr-ataturk-doneminde-kurulan-kurumlar",
+      "name": "Atatürk döneminde kurulan kurumlar",
+      "category": "history",
+      "record_count": 28,
+      "columns": [
+        "institution",
+        "founding_date",
+        "location"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Mustafa_Kemal_Atat%C3%BCrk",
+      "updated": "2027-01",
+      "size": 5108,
+      "files": {
+        "csv": {
+          "name": "tr-ataturk-doneminde-kurulan-kurumlar_TR.csv",
+          "size": 1540
+        },
+        "xlsx": {
+          "name": "tr-ataturk-doneminde-kurulan-kurumlar_TR.xlsx",
+          "size": 7794
         }
       }
     },
