@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2027-01-01T02:26:19.970Z",
-  "total_datasets": 718,
-  "total_records": 621670,
+  "generated": "2027-01-01T02:26:29.160Z",
+  "total_datasets": 719,
+  "total_records": 621712,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tech",
@@ -17076,6 +17076,29 @@
         "xlsx": {
           "name": "tr-kurtdereli-baspehlivanlari_TR.xlsx",
           "size": 8361
+        }
+      }
+    },
+    {
+      "id": "tr-sultanlar-ligi-sampiyonlari",
+      "name": "Sultanlar Ligi şampiyonları (1984–2026)",
+      "category": "sports",
+      "record_count": 42,
+      "columns": [
+        "season",
+        "champion"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Sultanlar_Ligi",
+      "updated": "2027-01",
+      "size": 4490,
+      "files": {
+        "csv": {
+          "name": "tr-sultanlar-ligi-sampiyonlari_TR.csv",
+          "size": 1158
+        },
+        "xlsx": {
+          "name": "tr-sultanlar-ligi-sampiyonlari_TR.xlsx",
+          "size": 7524
         }
       }
     },
