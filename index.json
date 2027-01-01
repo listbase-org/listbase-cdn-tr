@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2027-01-01T02:26:29.160Z",
-  "total_datasets": 719,
-  "total_records": 621712,
+  "generated": "2027-01-01T02:26:37.489Z",
+  "total_datasets": 720,
+  "total_records": 621731,
   "categories": [
     {
       "id": "agriculture",
@@ -66,7 +66,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "reference",
@@ -14841,6 +14841,30 @@
         "xlsx": {
           "name": "tr-tbmm-baskanlari_TR.xlsx",
           "size": 8484
+        }
+      }
+    },
+    {
+      "id": "tr-tbmm-ihtisas-komisyonlari",
+      "name": "TBMM ihtisas komisyonları ve başkanları",
+      "category": "politics",
+      "record_count": 19,
+      "columns": [
+        "committee",
+        "chair",
+        "chair_party"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_B%C3%BCy%C3%BCk_Millet_Meclisi",
+      "updated": "2027-01",
+      "size": 4472,
+      "files": {
+        "csv": {
+          "name": "tr-tbmm-ihtisas-komisyonlari_TR.csv",
+          "size": 1622
+        },
+        "xlsx": {
+          "name": "tr-tbmm-ihtisas-komisyonlari_TR.xlsx",
+          "size": 7550
         }
       }
     },
