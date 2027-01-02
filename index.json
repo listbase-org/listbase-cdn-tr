@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2027-01-02T02:21:22.124Z",
-  "total_datasets": 721,
-  "total_records": 621760,
+  "generated": "2027-01-02T02:21:34.449Z",
+  "total_datasets": 722,
+  "total_records": 621773,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "environment",
@@ -6665,6 +6665,31 @@
         "xlsx": {
           "name": "tr-turk-korku-filmleri_TR.xlsx",
           "size": 13955
+        }
+      }
+    },
+    {
+      "id": "tr-turkiyede-gelistirilen-video-oyunlari",
+      "name": "Türkiye'de geliştirilen video oyunları",
+      "category": "entertainment",
+      "record_count": 13,
+      "columns": [
+        "name",
+        "platforms",
+        "release",
+        "developer"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Türkiye'de_geliştirilen_video_oyunlarının_listesi",
+      "updated": "2027-01",
+      "size": 3657,
+      "files": {
+        "csv": {
+          "name": "tr-turkiyede-gelistirilen-video-oyunlari_TR.csv",
+          "size": 923
+        },
+        "xlsx": {
+          "name": "tr-turkiyede-gelistirilen-video-oyunlari_TR.xlsx",
+          "size": 7402
         }
       }
     },
