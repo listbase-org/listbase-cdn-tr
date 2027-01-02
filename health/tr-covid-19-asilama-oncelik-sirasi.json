@@ -1,0 +1,220 @@
+{
+  "id": "tr-covid-19-asilama-oncelik-sirasi",
+  "name": "Türkiye'de COVID-19 aşılamasının öncelik sıralaması",
+  "title": "Türkiye'de COVID-19 aşılamasının öncelik sıralaması",
+  "description": "Türkiye'de COVID-19 aşılama programında aşı uygulanacak gruplar ve alt grupların aşamalara göre öncelik sıralaması.",
+  "category": "health",
+  "source": "https://tr.wikipedia.org/wiki/Türkiye'de_COVID-19_aşılaması",
+  "source_url": "https://tr.wikipedia.org/wiki/Türkiye'de_COVID-19_aşılaması",
+  "updated": "2027-01",
+  "record_count": 29,
+  "columns": [
+    {
+      "key": "phase",
+      "label": "Phase",
+      "type": "string"
+    },
+    {
+      "key": "group",
+      "label": "Group",
+      "type": "string"
+    },
+    {
+      "key": "order",
+      "label": "Order",
+      "type": "string"
+    },
+    {
+      "key": "subgroup",
+      "label": "Subgroup",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "phase": "1.",
+      "group": "A. Sağlık kurumlarında çalışanlar, eczane çalışanları",
+      "order": "A",
+      "subgroup": "-"
+    },
+    {
+      "phase": "1.",
+      "group": "B. Yaşlı, engelli, koruma evleri gibi yerlerde kalan ve çalışanlar",
+      "order": "B",
+      "subgroup": "-"
+    },
+    {
+      "phase": "1.",
+      "group": "C. 65 yaş üstü bireyler",
+      "order": "C1",
+      "subgroup": "90 yaş üstü bireyler"
+    },
+    {
+      "phase": "1.",
+      "group": "C. 65 yaş üstü bireyler",
+      "order": "C2",
+      "subgroup": "85-89 yaş arası bireyler"
+    },
+    {
+      "phase": "1.",
+      "group": "C. 65 yaş üstü bireyler",
+      "order": "C3",
+      "subgroup": "80-84 yaş arası bireyler"
+    },
+    {
+      "phase": "1.",
+      "group": "C. 65 yaş üstü bireyler",
+      "order": "C4",
+      "subgroup": "75-79 yaş arası bireyler"
+    },
+    {
+      "phase": "1.",
+      "group": "C. 65 yaş üstü bireyler",
+      "order": "C5",
+      "subgroup": "70-74 yaş arası bireyler"
+    },
+    {
+      "phase": "1.",
+      "group": "C. 65 yaş üstü bireyler",
+      "order": "C6",
+      "subgroup": "65-69 yaş arası bireyler"
+    },
+    {
+      "phase": "2.",
+      "group": "A. Hizmetin sürdürülebilmesi için öncelikli sektörler",
+      "order": "A1",
+      "subgroup": "Millî Savunma Bakanlığı"
+    },
+    {
+      "phase": "2.",
+      "group": "A. Hizmetin sürdürülebilmesi için öncelikli sektörler",
+      "order": "A2",
+      "subgroup": "İçişleri Bakanlığı"
+    },
+    {
+      "phase": "2.",
+      "group": "A. Hizmetin sürdürülebilmesi için öncelikli sektörler",
+      "order": "A3",
+      "subgroup": "Kritik görevlerdeki kişiler"
+    },
+    {
+      "phase": "2.",
+      "group": "A. Hizmetin sürdürülebilmesi için öncelikli sektörler",
+      "order": "A4",
+      "subgroup": "Zabıta , özel güvenlik"
+    },
+    {
+      "phase": "2.",
+      "group": "A. Hizmetin sürdürülebilmesi için öncelikli sektörler",
+      "order": "A5",
+      "subgroup": "Adalet Bakanlığı"
+    },
+    {
+      "phase": "2.",
+      "group": "A. Hizmetin sürdürülebilmesi için öncelikli sektörler",
+      "order": "A6",
+      "subgroup": "Cezaevleri"
+    },
+    {
+      "phase": "2.",
+      "group": "A. Hizmetin sürdürülebilmesi için öncelikli sektörler",
+      "order": "A7",
+      "subgroup": "Eğitim sektörü"
+    },
+    {
+      "phase": "2.",
+      "group": "A. Hizmetin sürdürülebilmesi için öncelikli sektörler",
+      "order": "A8",
+      "subgroup": "Gıda sektörü çalışanları"
+    },
+    {
+      "phase": "2.",
+      "group": "A. Hizmetin sürdürülebilmesi için öncelikli sektörler",
+      "order": "A9",
+      "subgroup": "Taşımacılık sektöründe çalışanlar"
+    },
+    {
+      "phase": "2.",
+      "group": "B. 50-64 yaş arası bireyler",
+      "order": "B1",
+      "subgroup": "60-64 yaş arası bireyler"
+    },
+    {
+      "phase": "2.",
+      "group": "B. 50-64 yaş arası bireyler",
+      "order": "B2",
+      "subgroup": "55-59 yaş arası bireyler"
+    },
+    {
+      "phase": "2.",
+      "group": "B. 50-64 yaş arası bireyler",
+      "order": "B3",
+      "subgroup": "50-54 yaş arası bireyler"
+    },
+    {
+      "phase": "3.",
+      "group": "A. Kronik hastalığı olan kişiler",
+      "order": "A1",
+      "subgroup": "45-49 yaş arası bireyler"
+    },
+    {
+      "phase": "3.",
+      "group": "A. Kronik hastalığı olan kişiler",
+      "order": "A2",
+      "subgroup": "40-44 yaş arası bireyler"
+    },
+    {
+      "phase": "3.",
+      "group": "A. Kronik hastalığı olan kişiler",
+      "order": "A3",
+      "subgroup": "18-29 yaş arası bireyler"
+    },
+    {
+      "phase": "3.",
+      "group": "B. Diğer gruplar",
+      "order": "B1",
+      "subgroup": "45-49 yaş arası bireyler"
+    },
+    {
+      "phase": "3.",
+      "group": "B. Diğer gruplar",
+      "order": "B2",
+      "subgroup": "40-44 yaş arası bireyler"
+    },
+    {
+      "phase": "3.",
+      "group": "B. Diğer gruplar",
+      "order": "B3",
+      "subgroup": "35-39 yaş arası bireyler"
+    },
+    {
+      "phase": "3.",
+      "group": "B. Diğer gruplar",
+      "order": "B4",
+      "subgroup": "30-34 yaş arası bireyler"
+    },
+    {
+      "phase": "3.",
+      "group": "B. Diğer gruplar",
+      "order": "B5",
+      "subgroup": "25-29 yaş arası bireyler"
+    },
+    {
+      "phase": "3.",
+      "group": "B. Diğer gruplar",
+      "order": "B6",
+      "subgroup": "17-24 yaş arası bireyler"
+    }
+  ],
+  "meta": {
+    "title": "Türkiye'de COVID-19 aşılamasının öncelik sıralaması - Free Download",
+    "description": "Türkiye'de COVID-19 aşılama programında aşı uygulanacak gruplar ve alt grupların aşamalara göre öncelik sıralaması. Contains 29 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Türkiye'de COVID-19 aşılamasının öncelik sıralaması | ListBase",
+    "seo_description": "Download Türkiye'de COVID-19 aşılamasının öncelik sıralaması — 29 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 29 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tr.wikipedia.org/wiki/Türkiye'de_COVID-19_aşılaması"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2027-01-01T02:26:37.489Z",
-  "total_datasets": 720,
-  "total_records": 621731,
+  "generated": "2027-01-02T02:21:22.124Z",
+  "total_datasets": 721,
+  "total_records": 621760,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "history",
@@ -12731,6 +12731,31 @@
         "xlsx": {
           "name": "tr-zonguldak-neighbourhoods_TR.xlsx",
           "size": 50164
+        }
+      }
+    },
+    {
+      "id": "tr-covid-19-asilama-oncelik-sirasi",
+      "name": "Türkiye'de COVID-19 aşılamasının öncelik sıralaması",
+      "category": "health",
+      "record_count": 29,
+      "columns": [
+        "phase",
+        "group",
+        "order",
+        "subgroup"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Türkiye'de_COVID-19_aşılaması",
+      "updated": "2027-01",
+      "size": 6291,
+      "files": {
+        "csv": {
+          "name": "tr-covid-19-asilama-oncelik-sirasi_TR.csv",
+          "size": 2308
+        },
+        "xlsx": {
+          "name": "tr-covid-19-asilama-oncelik-sirasi_TR.xlsx",
+          "size": 7704
         }
       }
     },
