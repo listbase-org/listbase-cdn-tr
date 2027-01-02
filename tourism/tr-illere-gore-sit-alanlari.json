@@ -1,0 +1,446 @@
+{
+  "id": "tr-illere-gore-sit-alanlari",
+  "name": "Türkiye'de illere göre sit alanı sayıları",
+  "title": "Türkiye'de illere göre sit alanı sayıları",
+  "description": "Türkiye'nin illerindeki tescilli sit alanlarının sayısını plaka kodlarıyla birlikte gösteren liste.",
+  "category": "tourism",
+  "source": "https://tr.wikipedia.org/wiki/Türkiye'deki_sit_alanları",
+  "source_url": "https://tr.wikipedia.org/wiki/Türkiye'deki_sit_alanları",
+  "updated": "2027-01",
+  "record_count": 81,
+  "columns": [
+    {
+      "key": "province_code",
+      "label": "Province Code",
+      "type": "number"
+    },
+    {
+      "key": "province",
+      "label": "Province",
+      "type": "string"
+    },
+    {
+      "key": "protected_sites",
+      "label": "Protected Sites",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "province_code": "01",
+      "province": "Adana",
+      "protected_sites": "346"
+    },
+    {
+      "province_code": "02",
+      "province": "Adıyaman",
+      "protected_sites": "149"
+    },
+    {
+      "province_code": "03",
+      "province": "Afyonkarahisar",
+      "protected_sites": "419"
+    },
+    {
+      "province_code": "04",
+      "province": "Ağrı",
+      "protected_sites": "47"
+    },
+    {
+      "province_code": "05",
+      "province": "Amasya",
+      "protected_sites": "239"
+    },
+    {
+      "province_code": "06",
+      "province": "Ankara",
+      "protected_sites": "527"
+    },
+    {
+      "province_code": "07",
+      "province": "Antalya",
+      "protected_sites": "761"
+    },
+    {
+      "province_code": "08",
+      "province": "Artvin",
+      "protected_sites": "7"
+    },
+    {
+      "province_code": "09",
+      "province": "Aydın",
+      "protected_sites": "205"
+    },
+    {
+      "province_code": "10",
+      "province": "Balıkesir",
+      "protected_sites": "232"
+    },
+    {
+      "province_code": "11",
+      "province": "Bilecik",
+      "protected_sites": "83"
+    },
+    {
+      "province_code": "12",
+      "province": "Bingöl",
+      "protected_sites": "14"
+    },
+    {
+      "province_code": "13",
+      "province": "Bitlis",
+      "protected_sites": "34"
+    },
+    {
+      "province_code": "14",
+      "province": "Bolu",
+      "protected_sites": "82"
+    },
+    {
+      "province_code": "15",
+      "province": "Burdur",
+      "protected_sites": "210"
+    },
+    {
+      "province_code": "16",
+      "province": "Bursa",
+      "protected_sites": "241"
+    },
+    {
+      "province_code": "17",
+      "province": "Çanakkale",
+      "protected_sites": "339"
+    },
+    {
+      "province_code": "18",
+      "province": "Çankırı",
+      "protected_sites": "109"
+    },
+    {
+      "province_code": "19",
+      "province": "Çorum",
+      "protected_sites": "92"
+    },
+    {
+      "province_code": "20",
+      "province": "Denizli",
+      "protected_sites": "217"
+    },
+    {
+      "province_code": "21",
+      "province": "Diyarbakır",
+      "protected_sites": "287"
+    },
+    {
+      "province_code": "22",
+      "province": "Edirne",
+      "protected_sites": "191"
+    },
+    {
+      "province_code": "23",
+      "province": "Elazığ",
+      "protected_sites": "82"
+    },
+    {
+      "province_code": "24",
+      "province": "Erzincan",
+      "protected_sites": "61"
+    },
+    {
+      "province_code": "25",
+      "province": "Erzurum",
+      "protected_sites": "107"
+    },
+    {
+      "province_code": "26",
+      "province": "Eskişehir",
+      "protected_sites": "513"
+    },
+    {
+      "province_code": "27",
+      "province": "Gaziantep",
+      "protected_sites": "279"
+    },
+    {
+      "province_code": "28",
+      "province": "Giresun",
+      "protected_sites": "10"
+    },
+    {
+      "province_code": "29",
+      "province": "Gümüşhane",
+      "protected_sites": "22"
+    },
+    {
+      "province_code": "30",
+      "province": "Hakkâri",
+      "protected_sites": "4"
+    },
+    {
+      "province_code": "31",
+      "province": "Hatay",
+      "protected_sites": "368"
+    },
+    {
+      "province_code": "32",
+      "province": "Isparta",
+      "protected_sites": "211"
+    },
+    {
+      "province_code": "33",
+      "province": "Mersin",
+      "protected_sites": "533"
+    },
+    {
+      "province_code": "34",
+      "province": "İstanbul",
+      "protected_sites": "98"
+    },
+    {
+      "province_code": "35",
+      "province": "İzmir",
+      "protected_sites": "654"
+    },
+    {
+      "province_code": "36",
+      "province": "Kars",
+      "protected_sites": "44"
+    },
+    {
+      "province_code": "37",
+      "province": "Kastamonu",
+      "protected_sites": "97"
+    },
+    {
+      "province_code": "38",
+      "province": "Kayseri",
+      "protected_sites": "389"
+    },
+    {
+      "province_code": "39",
+      "province": "Kırklareli",
+      "protected_sites": "211"
+    },
+    {
+      "province_code": "40",
+      "province": "Kırşehir",
+      "protected_sites": "127"
+    },
+    {
+      "province_code": "41",
+      "province": "Kocaeli",
+      "protected_sites": "82"
+    },
+    {
+      "province_code": "42",
+      "province": "Konya",
+      "protected_sites": "851"
+    },
+    {
+      "province_code": "43",
+      "province": "Kütahya",
+      "protected_sites": "291"
+    },
+    {
+      "province_code": "44",
+      "province": "Malatya",
+      "protected_sites": "126"
+    },
+    {
+      "province_code": "45",
+      "province": "Manisa",
+      "protected_sites": "321"
+    },
+    {
+      "province_code": "46",
+      "province": "Kahramanmaraş",
+      "protected_sites": "217"
+    },
+    {
+      "province_code": "47",
+      "province": "Mardin",
+      "protected_sites": "168"
+    },
+    {
+      "province_code": "48",
+      "province": "Muğla",
+      "protected_sites": "864"
+    },
+    {
+      "province_code": "49",
+      "province": "Muş",
+      "protected_sites": "56"
+    },
+    {
+      "province_code": "50",
+      "province": "Nevşehir",
+      "protected_sites": "154"
+    },
+    {
+      "province_code": "51",
+      "province": "Niğde",
+      "protected_sites": "139"
+    },
+    {
+      "province_code": "52",
+      "province": "Ordu",
+      "protected_sites": "36"
+    },
+    {
+      "province_code": "53",
+      "province": "Rize",
+      "protected_sites": "10"
+    },
+    {
+      "province_code": "54",
+      "province": "Sakarya",
+      "protected_sites": "34"
+    },
+    {
+      "province_code": "55",
+      "province": "Samsun",
+      "protected_sites": "129"
+    },
+    {
+      "province_code": "56",
+      "province": "Siirt",
+      "protected_sites": "22"
+    },
+    {
+      "province_code": "57",
+      "province": "Sinop",
+      "protected_sites": "128"
+    },
+    {
+      "province_code": "58",
+      "province": "Sivas",
+      "protected_sites": "290"
+    },
+    {
+      "province_code": "59",
+      "province": "Tekirdağ",
+      "protected_sites": "181"
+    },
+    {
+      "province_code": "60",
+      "province": "Tokat",
+      "protected_sites": "149"
+    },
+    {
+      "province_code": "61",
+      "province": "Trabzon",
+      "protected_sites": "18"
+    },
+    {
+      "province_code": "62",
+      "province": "Tunceli",
+      "protected_sites": "21"
+    },
+    {
+      "province_code": "63",
+      "province": "Şanlıurfa",
+      "protected_sites": "634"
+    },
+    {
+      "province_code": "64",
+      "province": "Uşak",
+      "protected_sites": "165"
+    },
+    {
+      "province_code": "65",
+      "province": "Van",
+      "protected_sites": "80"
+    },
+    {
+      "province_code": "66",
+      "province": "Yozgat",
+      "protected_sites": "234"
+    },
+    {
+      "province_code": "67",
+      "province": "Zonguldak",
+      "protected_sites": "65"
+    },
+    {
+      "province_code": "68",
+      "province": "Aksaray",
+      "protected_sites": "164"
+    },
+    {
+      "province_code": "69",
+      "province": "Bayburt",
+      "protected_sites": "18"
+    },
+    {
+      "province_code": "70",
+      "province": "Karaman",
+      "protected_sites": "116"
+    },
+    {
+      "province_code": "71",
+      "province": "Kırıkkale",
+      "protected_sites": "64"
+    },
+    {
+      "province_code": "72",
+      "province": "Batman",
+      "protected_sites": "26"
+    },
+    {
+      "province_code": "73",
+      "province": "Şırnak",
+      "protected_sites": "19"
+    },
+    {
+      "province_code": "74",
+      "province": "Bartın",
+      "protected_sites": "45"
+    },
+    {
+      "province_code": "75",
+      "province": "Ardahan",
+      "protected_sites": "31"
+    },
+    {
+      "province_code": "76",
+      "province": "Iğdır",
+      "protected_sites": "9"
+    },
+    {
+      "province_code": "77",
+      "province": "Yalova",
+      "protected_sites": "17"
+    },
+    {
+      "province_code": "78",
+      "province": "Karabük",
+      "protected_sites": "67"
+    },
+    {
+      "province_code": "79",
+      "province": "Kilis",
+      "protected_sites": "40"
+    },
+    {
+      "province_code": "80",
+      "province": "Osmaniye",
+      "protected_sites": "111"
+    },
+    {
+      "province_code": "81",
+      "province": "Düzce",
+      "protected_sites": "28"
+    }
+  ],
+  "meta": {
+    "title": "Türkiye'de illere göre sit alanı sayıları - Free Download",
+    "description": "Türkiye'nin illerindeki tescilli sit alanlarının sayısını plaka kodlarıyla birlikte gösteren liste. Contains 81 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Türkiye'de illere göre sit alanı sayıları | ListBase",
+    "seo_description": "Download Türkiye'de illere göre sit alanı sayıları — 81 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 81 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://tr.wikipedia.org/wiki/Türkiye'deki_sit_alanları"
+    ]
+  }
+}

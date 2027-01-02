@@ -1,8 +1,8 @@
 {
   "lang": "tr",
-  "generated": "2027-01-02T02:21:34.449Z",
-  "total_datasets": 722,
-  "total_records": 621773,
+  "generated": "2027-01-02T02:21:45.502Z",
+  "total_datasets": 723,
+  "total_records": 621854,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "transport",
@@ -18112,6 +18112,30 @@
         "xlsx": {
           "name": "tr-ibbs2-bolgelerine-gore-turistik-tesislerde-geceleme-2015-2025_TR.xlsx",
           "size": 9889
+        }
+      }
+    },
+    {
+      "id": "tr-illere-gore-sit-alanlari",
+      "name": "Türkiye'de illere göre sit alanı sayıları",
+      "category": "tourism",
+      "record_count": 81,
+      "columns": [
+        "province_code",
+        "province",
+        "protected_sites"
+      ],
+      "source": "https://tr.wikipedia.org/wiki/Türkiye'deki_sit_alanları",
+      "updated": "2027-01",
+      "size": 9789,
+      "files": {
+        "csv": {
+          "name": "tr-illere-gore-sit-alanlari_TR.csv",
+          "size": 1721
+        },
+        "xlsx": {
+          "name": "tr-illere-gore-sit-alanlari_TR.xlsx",
+          "size": 8921
         }
       }
     },
